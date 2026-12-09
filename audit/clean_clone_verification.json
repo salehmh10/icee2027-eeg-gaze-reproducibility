@@ -1,8 +1,176 @@
 {
-  "stage": "public export prepared; fresh public-history clone check follows initial commit",
-  "previous_private_snapshot_checked": "ef87b6a31b0e86c32a3eea58817e64d72c62d0f4",
-  "previous_private_build": "passed",
-  "current_public_working_copy_pdf_build": "passed without template",
-  "current_public_working_copy_optional_word_build": "passed with external verified template",
-  "research_executed": false
+  "checked_commit": "a9ab4049b7388e23344f240cb2571e4d468c4145",
+  "clone_type": "fresh --no-local clone of clean public root history",
+  "checks": [
+    {
+      "command": [
+        "python",
+        "-B",
+        "-S",
+        "tools/verify_package.py"
+      ],
+      "exit_code": 0,
+      "result": {
+        "ok": true,
+        "files": 806,
+        "source_copies": 756,
+        "source_comparison": false,
+        "python_syntax_files": 336,
+        "local_document_links": 217,
+        "research_executed": false,
+        "errors": []
+      }
+    },
+    {
+      "command": [
+        "python",
+        "-B",
+        "-S",
+        "tools/verify_numbers.py"
+      ],
+      "exit_code": 0,
+      "result": {
+        "status": "passed",
+        "main_runs": 132,
+        "supplemental_runs": 8,
+        "main_groups": 44,
+        "supplemental_groups": 8,
+        "table_I_cells": 32,
+        "table_II_numeric_cells": 10,
+        "figure_2_points": 36,
+        "source_files_sha256_checked": 292,
+        "seed_sd_ddof": 1,
+        "new_test_evaluations": 0,
+        "new_model_inferences": 0,
+        "new_eeg_reads": 0
+      }
+    },
+    {
+      "command": [
+        "python",
+        "-B",
+        "-S",
+        "tools/export_results.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "result": {
+        "status": "passed",
+        "table_I_rows": 32,
+        "seeds_per_row": 3,
+        "mean_and_sd_source": "exact stored final-summary values",
+        "new_test_evaluations": 0,
+        "new_model_inferences": 0,
+        "new_eeg_reads": 0
+      }
+    },
+    {
+      "command": [
+        "python",
+        "-B",
+        "-S",
+        "tools/verify_bank_conditions.py"
+      ],
+      "exit_code": 0,
+      "result": {
+        "status": "passed",
+        "scope": "saved audit and packaged metadata only",
+        "recorded_local_checks": 56,
+        "packaged_source_hashes_checked": 82,
+        "packaged_hash_references_checked": 135,
+        "references_to_external_documents": 0,
+        "external_arrays_opened": 0,
+        "model_inferences": 0,
+        "new_test_evaluations": 0
+      }
+    }
+  ],
+  "research_executed": false,
+  "paper_build": {
+    "commands": [
+      {
+        "command": [
+          "python.exe",
+          "make_tables.py"
+        ],
+        "exit_code": 0,
+        "log": "command-01.log"
+      },
+      {
+        "command": [
+          "python.exe",
+          "make_figures.py"
+        ],
+        "exit_code": 0,
+        "log": "command-02.log"
+      },
+      {
+        "command": [
+          "python.exe",
+          "make_architecture_detailed.py"
+        ],
+        "exit_code": 0,
+        "log": "command-03.log"
+      },
+      {
+        "command": [
+          "pdflatex",
+          "-interaction=nonstopmode",
+          "-halt-on-error",
+          "main.tex"
+        ],
+        "exit_code": 0,
+        "log": "command-04.log"
+      },
+      {
+        "command": [
+          "bibtex",
+          "main"
+        ],
+        "exit_code": 0,
+        "log": "command-05.log"
+      },
+      {
+        "command": [
+          "pdflatex",
+          "-interaction=nonstopmode",
+          "-halt-on-error",
+          "main.tex"
+        ],
+        "exit_code": 0,
+        "log": "command-06.log"
+      },
+      {
+        "command": [
+          "pdflatex",
+          "-interaction=nonstopmode",
+          "-halt-on-error",
+          "main.tex"
+        ],
+        "exit_code": 0,
+        "log": "command-07.log"
+      }
+    ],
+    "checks": {
+      "five_pages": true,
+      "same_page_text": true,
+      "a4": true,
+      "no_undefined_references": true,
+      "no_overfull_boxes": true,
+      "table_bytes_identical": true
+    },
+    "pages": 5,
+    "research_executed": false,
+    "figures_regenerated": true,
+    "word_regenerated": false,
+    "external_word_template_sha256": null,
+    "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+    "packages": {
+      "pypdf": "6.21.4"
+    },
+    "pdf_sha256": "eb13212fc7f3bccf00b6c4168da452cbf1316d58986c3a39088f6c0378dfc2e7"
+  },
+  "working_tree_clean_after_checks_and_build": true,
+  "external_word_template_needed": false,
+  "stage": "passed"
 }

@@ -63,5 +63,18 @@
   "bank_condition_audit": "provenance/bank_conditions_audit.json",
   "bank_audit_checks": 56,
   "private_history_bundle_sha256": "d2796b66fc174dee75bd8d4090fc772150e99fe050b6946807ce0baa783e1fc4",
-  "public_commit_contact_policy": "GitHub verified account id198814091 + salehmh10 noreply address; manuscript author contacts retained unchanged"
+  "public_commit_contact_policy": "GitHub verified account id198814091 + salehmh10 noreply address; manuscript author contacts retained unchanged",
+  "public_history_scan": {
+    "root_commit": "a9ab4049b7388e23344f240cb2571e4d468c4145",
+    "commits": 1,
+    "tracked_files": 808,
+    "standalone_template_reachable": false,
+    "excluded_private_paths_reachable": false,
+    "raw_arrays_or_weights_present": false,
+    "largest_file_bytes": 1974990,
+    "private_history_preserved": true,
+    "research_executed": false
+  },
+  "private_archive": "https://github.com/salehmh10/icee2027-eeg-gaze-reproducibility-private-archive",
+  "private_archive_visibility_verified": "PRIVATE"
 }

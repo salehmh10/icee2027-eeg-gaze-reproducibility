@@ -1976,8 +1976,8 @@
     },
     {
       "path": "audit/clean_clone_verification.json",
-      "bytes": 421,
-      "sha256": "0587c3a7512b7fa2a63d9c5dd0cd4b1462d62660827d441a6ee804adaa2ef1a3"
+      "bytes": 4341,
+      "sha256": "776f4db5224dfaea7e4409932b11aced4ea32d7ac89421a74abc9e77d54f7c90"
     },
     {
       "path": "audit/dependencies.json",
@@ -1996,8 +1996,8 @@
     },
     {
       "path": "audit/GITHUB_VERIFICATION.json",
-      "bytes": 344,
-      "sha256": "76b36177017fdd5263b6db805a56bba5cd8c32943fac72943245eba7a54e0534"
+      "bytes": 9663,
+      "sha256": "0a4a21cc91b870250656a070eea490ec00bd71d50ae405de40546c2ce87b31c4"
     },
     {
       "path": "audit/NUMERICAL_AUDIT.md",
@@ -2526,8 +2526,8 @@
     },
     {
       "path": "provenance/public_export.json",
-      "bytes": 4039,
-      "sha256": "1df21cf5eaf6eee9689e7eb2f4c4df8640900cce5f2324bdb470050a74d17889"
+      "bytes": 4586,
+      "sha256": "c6ee54f88a7f16fb12e5902893845bcbe4ee66bf96d1026d97582ec5b519f41a"
     },
     {
       "path": "provenance/reference_sources/c_generator/GSN-HydroCel-128.sfp",

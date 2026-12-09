@@ -1,8 +1,259 @@
 {
-  "stage": "public export prepared; remote readback follows deployment",
+  "stage": "public release verified",
+  "checked_at_utc": "2026-12-09T19:36:22.469396+00:00",
   "url": "https://github.com/salehmh10/icee2027-eeg-gaze-reproducibility",
-  "private_source_commit": "13dd9d932ca73d56a64a5d29618d1bf8c6cfb4c3",
-  "prior_private_ci": "success on Linux and Windows",
-  "new_public_ci": "pending",
-  "research_executed": false
+  "repository_id": 1490363466,
+  "visibility": "public",
+  "default_branch": "main",
+  "license": "MIT",
+  "checked_commit": "a9ab4049b7388e23344f240cb2571e4d468c4145",
+  "ci": {
+    "conclusion": "success",
+    "headSha": "a9ab4049b7388e23344f240cb2571e4d468c4145",
+    "jobs": [
+      {
+        "completedAt": "2026-12-09T19:34:28Z",
+        "conclusion": "success",
+        "databaseId": 148601573050,
+        "name": "Saved evidence (windows-latest)",
+        "startedAt": "2026-12-09T19:34:06Z",
+        "status": "completed",
+        "steps": [
+          {
+            "completedAt": "2026-12-09T19:34:07Z",
+            "conclusion": "success",
+            "name": "Set up job",
+            "number": 1,
+            "startedAt": "2026-12-09T19:34:07Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-09T19:34:16Z",
+            "conclusion": "success",
+            "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+            "number": 2,
+            "startedAt": "2026-12-09T19:34:07Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-09T19:34:17Z",
+            "conclusion": "success",
+            "name": "Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+            "number": 3,
+            "startedAt": "2026-12-09T19:34:16Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-09T19:34:20Z",
+            "conclusion": "success",
+            "name": "Verify package hashes, source copies, syntax and document links",
+            "number": 4,
+            "startedAt": "2026-12-09T19:34:17Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-09T19:34:22Z",
+            "conclusion": "success",
+            "name": "Verify saved results and evidence mapping",
+            "number": 5,
+            "startedAt": "2026-12-09T19:34:20Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-09T19:34:23Z",
+            "conclusion": "success",
+            "name": "Verify reader-facing CSV exports",
+            "number": 6,
+            "startedAt": "2026-12-09T19:34:22Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-09T19:34:24Z",
+            "conclusion": "success",
+            "name": "Verify saved bank conditions and production identity",
+            "number": 7,
+            "startedAt": "2026-12-09T19:34:23Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-09T19:34:24Z",
+            "conclusion": "success",
+            "name": "Check that verification left tracked files untouched",
+            "number": 8,
+            "startedAt": "2026-12-09T19:34:24Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-09T19:34:25Z",
+            "conclusion": "success",
+            "name": "Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+            "number": 15,
+            "startedAt": "2026-12-09T19:34:24Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-09T19:34:27Z",
+            "conclusion": "success",
+            "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+            "number": 16,
+            "startedAt": "2026-12-09T19:34:25Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-09T19:34:27Z",
+            "conclusion": "success",
+            "name": "Complete job",
+            "number": 17,
+            "startedAt": "2026-12-09T19:34:27Z",
+            "status": "completed"
+          }
+        ],
+        "url": "https://github.com/salehmh10/icee2027-eeg-gaze-reproducibility/actions/runs/48387417153/job/148601573050"
+      },
+      {
+        "completedAt": "2026-12-09T19:34:16Z",
+        "conclusion": "success",
+        "databaseId": 148601573594,
+        "name": "Saved evidence (ubuntu-latest)",
+        "startedAt": "2026-12-09T19:34:06Z",
+        "status": "completed",
+        "steps": [
+          {
+            "completedAt": "2026-12-09T19:34:08Z",
+            "conclusion": "success",
+            "name": "Set up job",
+            "number": 1,
+            "startedAt": "2026-12-09T19:34:07Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-09T19:34:09Z",
+            "conclusion": "success",
+            "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+            "number": 2,
+            "startedAt": "2026-12-09T19:34:08Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-09T19:34:09Z",
+            "conclusion": "success",
+            "name": "Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+            "number": 3,
+            "startedAt": "2026-12-09T19:34:09Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-09T19:34:11Z",
+            "conclusion": "success",
+            "name": "Verify package hashes, source copies, syntax and document links",
+            "number": 4,
+            "startedAt": "2026-12-09T19:34:09Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-09T19:34:11Z",
+            "conclusion": "success",
+            "name": "Verify saved results and evidence mapping",
+            "number": 5,
+            "startedAt": "2026-12-09T19:34:11Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-09T19:34:12Z",
+            "conclusion": "success",
+            "name": "Verify reader-facing CSV exports",
+            "number": 6,
+            "startedAt": "2026-12-09T19:34:11Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-09T19:34:12Z",
+            "conclusion": "success",
+            "name": "Verify saved bank conditions and production identity",
+            "number": 7,
+            "startedAt": "2026-12-09T19:34:12Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-09T19:34:12Z",
+            "conclusion": "success",
+            "name": "Check that verification left tracked files untouched",
+            "number": 8,
+            "startedAt": "2026-12-09T19:34:12Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-09T19:34:12Z",
+            "conclusion": "success",
+            "name": "Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+            "number": 15,
+            "startedAt": "2026-12-09T19:34:12Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-09T19:34:13Z",
+            "conclusion": "success",
+            "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+            "number": 16,
+            "startedAt": "2026-12-09T19:34:12Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-09T19:34:13Z",
+            "conclusion": "success",
+            "name": "Complete job",
+            "number": 17,
+            "startedAt": "2026-12-09T19:34:13Z",
+            "status": "completed"
+          }
+        ],
+        "url": "https://github.com/salehmh10/icee2027-eeg-gaze-reproducibility/actions/runs/48387417153/job/148601573594"
+      }
+    ],
+    "url": "https://github.com/salehmh10/icee2027-eeg-gaze-reproducibility/actions/runs/48387417153"
+  },
+  "anonymous_readback": [
+    {
+      "path": "README.md",
+      "http_status": 200,
+      "sha256": "64c237724b1bfb3dd7b7553836f41df01830d37083ffd830050afcbbe7bf5c78",
+      "matches_reviewed_payload": true
+    },
+    {
+      "path": "paper/icee2027_manuscript_v5/ICEE2027_Manuscript.pdf",
+      "http_status": 200,
+      "sha256": "6c906963708558735929096ab8e97953b22863f1317ae61b110bea93f32da2a9",
+      "matches_reviewed_payload": true
+    },
+    {
+      "path": "audit/BANK_CONDITIONS_AUDIT.md",
+      "http_status": 200,
+      "sha256": "4ee4200125e11405cd20d64f73341276c0e9e9bb3bc9ab1b14b9111cdbd1098f",
+      "matches_reviewed_payload": true
+    },
+    {
+      "path": "provenance/bank_conditions_audit.json",
+      "http_status": 200,
+      "sha256": "b74a759ad3db73fc59a1a6856a9187e45e3bf7057449c99b6e423a416284490a",
+      "matches_reviewed_payload": true
+    }
+  ],
+  "anonymous_exclusion_checks": [
+    {
+      "check": "private archive inaccessible without authentication",
+      "http_status": 404
+    },
+    {
+      "check": "private-history commit absent from public repository",
+      "http_status": 422,
+      "message": "No commit found for SHA: 13dd9d932ca73d56a64a5d29618d1bf8c6cfb4c3"
+    },
+    {
+      "check": "standalone template excluded",
+      "http_status": 404
+    }
+  ],
+  "private_archive_visibility": "PRIVATE (authenticated readback); 404 without authentication",
+  "research_executed": false,
+  "note": "The later receipt-only commit is independently checked by the same CI workflow; this receipt identifies the payload commit tested."
 }
