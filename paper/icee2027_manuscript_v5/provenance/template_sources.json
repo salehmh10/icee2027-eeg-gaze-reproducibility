@@ -1,0 +1,39 @@
+{
+  "source_urls": {
+    "submission": "https://iceeconf.ir/2027/en/Home/Content?id=324",
+    "ethics": "https://iceeconf.ir/2027/en/Home/Content?id=326",
+    "word_a4": "https://iceeconf.ir/Areas/Panel/Hamayesh/7/Files/a4_.docx"
+  },
+  "files": [
+    {
+      "path": "IEEEtran.cls",
+      "sha256": "c972aca108fda004c3514d63658e02816da2e54d9a1451e870b9bd970e003f55",
+      "bytes": 288304
+    },
+    {
+      "path": "IEEEtran.bst",
+      "sha256": "d83aa3c9b47fc120bb3d9d8e476216cb889c738f72ec950beeac3661c45ded24",
+      "bytes": 61632
+    },
+    {
+      "path": "provenance\\english_a4.docx",
+      "sha256": "9d0153f7121508f585eff77c6fc112234a9d289c0390bf54a5296d15d01b04d3",
+      "bytes": 30552
+    },
+    {
+      "path": "template\\english_a4_transitional.docx",
+      "sha256": "cdbc9750e1fcdcc490055e04751a00123b04702ab35803efdc7055cd83a0fcd7",
+      "bytes": 35285
+    },
+    {
+      "path": "provenance\\submission.html",
+      "sha256": "3b81aab97085e97a7bbe2e7ac7730d3fedae28aa595b8917baba4845ddd94b8a",
+      "bytes": 37820
+    },
+    {
+      "path": "provenance\\ethics.html",
+      "sha256": "f0f1c252c064c8206a972084506c8d9302853d115cfe33013f9b22b70861168a",
+      "bytes": 33318
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "seed": 20261130,
+  "cpu_threads": 4,
+  "batch_size": 32,
+  "chunk_size": 256,
+  "minimum_group_rows": 10,
+  "output": "artifacts/c_full_bank_signal_audit_v1",
+  "banks": ["g8", "zuna"],
+  "default_real_reference": "generator_inner_train_9656",
+  "full_estimator_train_is_explicit_option": true,
+  "training_steps": 0,
+  "model_inferences": 0,
+  "generated_samples": 0,
+  "outer_validation_access": false,
+  "outer_test_access": false
+}

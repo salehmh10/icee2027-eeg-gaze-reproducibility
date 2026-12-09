@@ -1,0 +1,21 @@
+{
+  "authors": [
+    {
+      "name": "Saleh Mohammadhasani",
+      "email": "saleh.hasani83@sharif.edu",
+      "corresponding": true
+    },
+    {
+      "name": "Mohammad Bagher Shamsollahi",
+      "email": "mbshams@sharif.edu",
+      "corresponding": false
+    }
+  ],
+  "department": "Department of Electrical Engineering",
+  "institution": "Sharif University of Technology",
+  "location": "Tehran, Iran",
+  "source": "User supplied metadata",
+  "funding": "No dedicated financial support",
+  "conflicts": "None declared",
+  "disclosure_source": "Explicit user response"
+}

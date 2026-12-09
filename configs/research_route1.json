@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "route": "route1",
+  "protocol_id": "research_routes_v1_route1",
+  "scope": "Paper-informed EEGViT/TCNet architectures on frozen clean A0 development data; not an exact historical split replication.",
+  "preprocessing": "raw",
+  "asset_dir": "assets/research_routes/vit_base_patch16_224",
+  "asset_repository": "google/vit-base-patch16-224",
+  "network_access": "Training and synthetic checks are offline. Only the separately invoked manual C0 asset helper may download the pinned config.json and model.safetensors before registration.",
+  "profiles": {
+    "paper": {"seeds": [11, 22], "max_epochs": 15, "patience": null, "split": "inner", "optimizer": "Adam", "learning_rate": 0.0001, "weight_decay": 0.0, "gradient_clip_norm": null, "amp": false},
+    "screen": {"seeds": [11, 22], "max_epochs": 150, "patience": 10, "split": "inner"},
+    "cv": {"seeds": [11, 22], "max_epochs": 150, "patience": 10, "split": "group_cv"},
+    "full": {"seeds": [11, 22, 33, 44, 55], "max_epochs": 500, "patience": 10, "split": "original_development"}
+  },
+  "training": {"optimizer": "AdamW", "learning_rate": 0.0001, "weight_decay": 0.0005, "gradient_clip_norm": 5.0, "effective_batch_size": 64, "micro_batch_size": 8, "amp": true, "amp_dtype": "float16", "amp_init_scale": 128.0, "cpu_threads": 4, "num_workers": 0},
+  "paper_schedule": {"pretrained_step_size": 6, "pretrained_gamma": 0.9, "scratch_constant_lr": true, "source": "ViT2EEG arXiv 2308.00454v1; text takes precedence over public runner gamma=0.1"},
+  "paper_deviations": ["128 verified channels instead of synthesizing a 129th channel", "Our subject/component-disjoint split, not recovered historical split", "Inner-training holdout for paper-setting reference runs; not the paper test set", "Physical microbatch 8 with accumulated effective batch 64 changes BatchNorm statistics from physical batch 64", "Report both last-epoch and best-checkpoint validation metrics; do not substitute validation for paper test"],
+  "experiments": {
+    "sf_control": {"family": "spatial_filter", "pretrained": false, "stage": 2},
+    "eegvit_pretrained": {"family": "eegvit", "pretrained": true, "token_layout": "original", "stage": 3},
+    "tcnet_pretrained": {"family": "eegvit_tcnet", "pretrained": true, "temporal_frontend": true, "token_layout": "compressed", "stage": 3},
+    "eegvit_scratch": {"family": "eegvit", "pretrained": false, "token_layout": "original", "stage": 4},
+    "eegvit_compact": {"family": "eegvit", "pretrained": true, "token_layout": "compressed", "stage": 4},
+    "tcnet_no_tcn": {"family": "eegvit_tcnet", "pretrained": true, "temporal_frontend": false, "token_layout": "compressed", "stage": 4}
+  },
+  "paper_experiments": ["eegvit_pretrained", "eegvit_scratch"],
+  "selection": {"mandatory_reference": "eegvit_pretrained", "candidate_experiments": ["tcnet_pretrained", "eegvit_compact"], "metric": "mean_best_validation_mse_px2", "finalist_count": 2},
+  "cv_policy": "Three deterministic folds of original-training source components; early stopping uses each fold holdout, so CV is development evidence, not an unbiased final test.",
+  "reporting": {"checkpoint": "best_validation_mse", "primary_metric": "coordinate_rmse_mm", "secondary_metrics": ["mean_euclidean_mm", "radial_rmse_mm"], "sd_ddof": 0, "no_test": true},
+  "cooling_seconds": 0,
+  "implementation_status": "Prepared without executing code. Runtime and numerical validation must be explicitly requested later."
+}

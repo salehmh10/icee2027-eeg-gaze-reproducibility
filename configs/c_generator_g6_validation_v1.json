@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "panel_count": 500,
+  "sampling_steps": 100,
+  "batch_size": 4,
+  "precision": "float32",
+  "sampler": "flow_explicit_euler",
+  "initial_seed": 20261111,
+  "rest_seconds": 0,
+  "training_steps": 0,
+  "candidates": [
+    {"epoch": 30, "file": "milestone_epoch_030.pt", "reason": "Earlier balanced checkpoint: amplitude error 6.42%, gaze association MAE 0.1072 and subject profile match 65% in the 100-case monitor."},
+    {"epoch": 48, "file": "best_flow.pt", "reason": "Best validation flow MSE; also the lowest monitored gaze association MAE, with subject profile match 90%."},
+    {"epoch": 58, "file": "terminal.pt", "reason": "Terminal checkpoint; lowest monitored absolute spectral error, with subject profile match 90%."}
+  ],
+  "purpose": "Three fixed development panels before any large-bank decision. No automatic winner, predictor training, test access or production generation."
+}

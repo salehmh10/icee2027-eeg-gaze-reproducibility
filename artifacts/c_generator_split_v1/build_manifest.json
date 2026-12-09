@@ -1,0 +1,59 @@
+{
+  "builder_path": "scripts/data/c_00a_build_generator_split.py",
+  "builder_sha256": "267fe06cd2d6e89a34399a288c383536fbda95b0179a9743f74023e97a0ffd41",
+  "input_sha256": {
+    "artifacts/a0_20261022/deduplication_certificate.json": "6c38740a9bae7a875fe76630377c70643292095de03aad81aba35d7a965f2f3c",
+    "artifacts/a0_20261022/overlap_summary.json": "60ece23c2f362cd02337e7de3a188b2f7399f621f86edef9596d698feff993aa",
+    "artifacts/a0_20261022/overlap_window_edges.npz": "771464def9ae7981573078d02e6c27ad59bd68e74ea3256d681de7a29db7b88a",
+    "artifacts/a0_20261022/sample_source_mapping.json": "4b6307805f0c931e2e353bbae0e20625d03259bfcf5e90b4aae2e212d6b57b7f",
+    "artifacts/a0_20261022/source_identity_evidence.json": "231fabcf718ce279d0fc26c5463f751ad17da7e2a22672fa74570a19f0bc9a0c",
+    "artifacts/a0_20261022/source_records.json": "851976890a3cb981e2952b8fc82d63d4fffc344294269e9f0404fe5efd9b13b1",
+    "artifacts/a0_20261022/split_indices.npz": "75e72eeb2e9ed6b64b132081cd509fa7f85a959bce73f7f3f44078bb50449922",
+    "artifacts/a0_20261022/split_manifest.json": "870b8ce2764866c6e67a792fe977bb630247270ec3ece2d250b6530b42161f9f",
+    "artifacts/a0_20261022/validation.json": "4a0952999a0ea0b699b7f8b2af352f6125e45016aee5df432e170682110b5510",
+    "src/eeg_gaze/research_bplus_sampling.py": "1aa2ae9d1285606ed1258893b65eddd648824fe7924a338de01f7f3a8bb6666f"
+  },
+  "output_sha256": {
+    "assignments.csv": "5f00fd9dbae525114a9a2cf7c0e6373600225a1a00baf594e63f4fb1c951b58b",
+    "coverage.json": "f0ade6d934d0c563c863b0712bb540857ff20b8bbcc5c683532c98f41a5ce7a2",
+    "indices.npz": "a263a4df9bffc19a4a9fd68f6d5700fefa9d5f8b2ef931bb915ca79685e548a4",
+    "summary.json": "06ccdb2026d363504e5ac4f57b085e394b7eda395e722edf112d1197b08f2c4a"
+  },
+  "policy": {
+    "EEG_used_for_allocation": false,
+    "future_model_condition": "Measured continuous gaze x,y and subject identity; nominal location is only split metadata",
+    "generalization": "New blocks of known published subjects; recordings may occur in multiple internal parts",
+    "generator_internal_test_policy": "No model/epoch/sampler selection using internal test; open after freezing choices",
+    "hard_known_cell_tolerance": "max(1 window, 10% of subject-position total) from each target count",
+    "hard_subject_total_tolerance_percentage_points": 3,
+    "identity_limit": "Conservative possible-identity/dependency unions before exclusions; not proof that all IDs denote one physical person",
+    "measured_gaze_used_for_allocation": false,
+    "minimum_distinct_block_groups_each_known_cell_each_partition": 2,
+    "normalization_fitted": false,
+    "optimization": "MILP normalized absolute count deviations; weights position1,total5,off0.1,block_rank0.15,recording0.1; SHA256(seed,group,role)*1e-6 tie penalty",
+    "outcomes_used_for_allocation": false,
+    "scope": "Only retained frozen outer TRAIN; original outer validation/test unchanged and excluded",
+    "seed": 20261103,
+    "solver_limit_note": "A feasible incumbent is allowed; optimality is not assumed. Stored assignment is authoritative.",
+    "solver_relative_gap_stop": 0.02,
+    "solver_time_limit_per_identity_component_seconds": 12,
+    "source_alias_audit_limit": true,
+    "stimulus_protocol_assumption": "Published Dots.m, Dots_2.m and Dots_3.m share this stimulus mapping; block/code compatibility is checked, but the acquisition software version of each recording is not independently established. Stimulus coordinates are not measured gaze coordinates.",
+    "stimulus_protocol_url": "https://github.com/ardkastrati/EEGEyeNet-DataAcquisition/blob/b7989bd5b5f0f6ec2e2b7dd51fe12cbf3cd46906/Dots.m",
+    "stratification": "Published subject ID and 25 unique nominal stimulus locations; code41 is separate stimulus-off stratum",
+    "target_ratios": {
+      "test": 0.15,
+      "train": 0.7,
+      "validation": 0.15
+    },
+    "training_started": false,
+    "unit": "Complete physical-source DOTS block; joined further if dependent intervals/events require it",
+    "unknown_target_policy": "Retain all97 stimulus-off windows with their block; never impute a nominal target"
+  },
+  "schema_version": 1,
+  "software": {
+    "numpy": "2.5.2",
+    "python": "3.12.3 (tags/v3.12.3:f6650f9, Apr  9 2024, 14:05:25) [MSC v.1938 64 bit (AMD64)]",
+    "scipy": "1.18.1"
+  }
+}

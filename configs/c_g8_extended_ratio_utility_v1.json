@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "protocol_id": "c_g8_memory_epoch032_extend_r40_r50_v1",
+  "new_jobs": 8,
+  "previous_g8_jobs": 16,
+  "seed": 11,
+  "predictors": [
+    "pyramidal_cnn",
+    "sf_raw",
+    "tcnet_no_tcn",
+    "population_readout"
+  ],
+  "arms_in_order": [
+    "mixed_r40_g8_memory_epoch032",
+    "mixed_r50_g8_memory_epoch032"
+  ],
+  "samples_per_arm": 13793,
+  "validation_samples": 3009,
+  "output_root": "artifacts/c_g8_extended_ratio_utility_v1",
+  "parent_output": "artifacts/c_g8_ratio_utility_v1",
+  "work_seconds": 3600,
+  "rest_seconds": 600,
+  "test_evaluation": false,
+  "calibration": false,
+  "selection_policy": "Preserve r10/r20/r30. Extend real nested prefixes to40/50; stratified nested synthetic subsets inside frozen r30. Measured xy labels, outer TRAIN only.",
+  "training_policy": "Fresh seed11 for each predictor/ratio. Same optimizer, preprocessing, stopping and reporting as completed G8 jobs; no EEG-trained predictor warm start.",
+  "comparison_policy": "Reuse16 completed G8 jobs and4 full-real baselines. Only8 new trainings; no generator sampling or final-test evaluation.",
+  "frozen_inputs_sha256": {
+    "configs/c_g8_ratio_utility_v1.json": "4edbd91bbeaee0459072eb96ae7453ef269131f8ef188cad91a005bf18f6a787",
+    "scripts/c_41_train_g8_all_predictors.py": "3c4a853c7eba5a2891531b49e1fdb36f124339873aba92629e967e399d63c786",
+    "src/eeg_gaze/c_g8_ratio_utility.py": "f09e8f192cdea88c0e1bd47fb90448e1f448d9fe0a74ec642b84d73f48a9b40e",
+    "src/eeg_gaze/c_g8_ratio_data.py": "aab0f3080a76425989297e5debdabd5000f0703fff89c707bf51e0b19cd6d590",
+    "src/eeg_gaze/c_g8_ratio_training.py": "c795af287d8abbe1eb671018fcea04b2df736b8fafeb6749319985930216f3b8",
+    "scripts/c_14_train_ratios_compatible.py": "162fa9862a3f12841caba9a22c8e3ec26056339443e78f340f27fda76a91604f",
+    "artifacts/c_g8_predictor_utility_v1/manifest.json": "adde89cf146eb4184d4e3a15439bd6d520018fee9faa63b6f2e8329419f9b866",
+    "artifacts/c_g8_predictor_utility_v1/summary.json": "d7ba3288ab7d75a3fb99623ffef524584ed428506c2e0296024bfd4010104252",
+    "artifacts/c_g8_ratio_utility_v1/manifest.json": "265b05e2091b70ad6f1abaec03946233d932d312a0d77ed4d46fbdc7f01e3b8d",
+    "artifacts/c_g8_ratio_utility_v1/summary.json": "6c882f639af72b2349ca1eb6661044d6e85b1e75c8618484621c87aa67bde71f"
+  }
+}

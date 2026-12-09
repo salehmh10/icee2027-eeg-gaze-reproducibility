@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "default_samples_per_model": 13793,
+  "allowed_samples_per_model": [9656, 13793],
+  "batch_size": 4,
+  "initial_seed": 20261117,
+  "condition_seed": 20261118,
+  "sampler": "ddim_velocity_eta0_no_clipping",
+  "precision": "float32",
+  "storage_units": "original_archive_eeg_units",
+  "condition_policy": "All inner TRAIN rows once; proportional subject/stimulus top-up without replacement; shuffle together. Actual measured continuous gaze, never nominal coordinates, conditions the model.",
+  "training_steps": 0,
+  "rest_seconds": 0,
+  "candidates": [
+    {"model": "g1", "epoch": 100, "sampling_steps": 100},
+    {"model": "g2", "epoch": 99, "sampling_steps": 100},
+    {"model": "g3", "epoch": 60, "sampling_steps": 250},
+    {"model": "g4", "epoch": 37, "sampling_steps": 250}
+  ],
+  "selection_rationale": {
+    "g1": "Epoch 100: strongest pooled spectrum, identity profile and gaze-association scores among the three evaluated G1 checkpoints.",
+    "g2": "Epoch 99: balanced choice with stronger pooled spectrum, amplitude and identity profile; not the winner of every metric.",
+    "g3": "Epoch 60: balanced identity/channel/gaze preservation; DDIM250 gives a useful spectrum/cost tradeoff.",
+    "g4": "Epoch 37: better mean per-subject spectral error, spectral shape and within-subject variance than G4 30/40; epoch 30 only wins pooled spectrum."
+  }
+}

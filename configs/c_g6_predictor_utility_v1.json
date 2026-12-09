@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "protocol_id": "c_g6_epoch030_four_predictors_synthetic_first_v1",
+  "seed": 11,
+  "predictors": [
+    "pyramidal_cnn",
+    "sf_raw",
+    "tcnet_no_tcn",
+    "population_readout"
+  ],
+  "arms_in_order": [
+    "synthetic_g6_epoch030",
+    "mixed_r10_g6_epoch030",
+    "mixed_r20_g6_epoch030",
+    "mixed_r30_g6_epoch030"
+  ],
+  "new_jobs": 16,
+  "samples_per_arm": 13793,
+  "validation_samples": 3009,
+  "test_evaluation": false,
+  "calibration": false,
+  "bank_root": "artifacts/c_generator_g6_sampling_v1/production/g6_epoch_030_euler_100/milestone_epoch_030",
+  "output_root": "artifacts/c_g6_predictor_utility_v1",
+  "work_seconds": 3600,
+  "rest_seconds": 600,
+  "reference_sources": [
+    {
+      "root": "artifacts/c_ratio_utility_v1",
+      "manifest_sha256": "0d30ebc8cbcebd22bcb2172c8479e7ab517058d6a5dcd7987250d7b13c1ff2e9",
+      "summary_sha256": "b977f33063fea7380a70e659fc896039a06e14824958e2a84d498e5370448118"
+    },
+    {
+      "root": "artifacts/c_g5_predictor_utility_v1",
+      "manifest_sha256": "765584eba9d3411a5b337b258bd87424c43db76672efdd9c44c77734f58c2ec1",
+      "summary_sha256": "9c6d9f509e94d3d136ffc71a012bec79a2ff2dc8568f4ff2ef2a1799ccc683f7"
+    },
+    {
+      "root": "artifacts/c_g5_synthetic_utility_v1",
+      "manifest_sha256": "283869b6af16ea7f9abfc8044a834478c8807c7ead613fcaa476f1296299202f",
+      "summary_sha256": "c264609ae4af131c691ae003bceb61354527da64f9a5bd98d84b0e5e6f1e3aaf"
+    }
+  ],
+  "selection_policy": "Exact historical nested subject/nominal-gaze ratio subsets; real rows from original outer TRAIN; same subset across all predictors. Synthetic-only uses the complete G6 epoch30 bank.",
+  "preprocessing_policy": "Original EEG units and all128 channels. Pyramidal/SF/TC raw; population fits RMS and gaze anchors on the current arm TRAIN only. No second inverse normalization.",
+  "stopping_policy": "Same completed references: maximum500, patience10 on strict real-validation MSE; SF minimum30 with stale counted from epoch1, others minimum0. Pyramidal reports last; others best.",
+  "queue_policy": "All four synthetic-only predictors first, followed by all four10/90, all four20/80, all four30/70. Existing real-only controls and other generators are references, never retrained."
+}

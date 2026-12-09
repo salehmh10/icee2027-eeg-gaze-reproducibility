@@ -1,0 +1,547 @@
+{
+  "nodes": {
+    "noise": {
+      "box": [
+        0.3,
+        6.62,
+        2.25,
+        0.89
+      ]
+    },
+    "state": {
+      "box": [
+        3.1,
+        6.62,
+        1.72,
+        0.89
+      ]
+    },
+    "velocity": {
+      "box": [
+        5.4,
+        6.62,
+        3.12,
+        0.89
+      ]
+    },
+    "euler": {
+      "box": [
+        9.1,
+        6.62,
+        3.2,
+        0.89
+      ]
+    },
+    "output": {
+      "box": [
+        13.08,
+        6.62,
+        2.61,
+        0.89
+      ]
+    },
+    "time_identity": {
+      "box": [
+        12.83,
+        3.72,
+        2.66,
+        0.7
+      ]
+    },
+    "gaze": {
+      "box": [
+        12.83,
+        2.62,
+        2.66,
+        0.82
+      ]
+    },
+    "spatial": {
+      "box": [
+        12.83,
+        1.53,
+        2.66,
+        0.82
+      ]
+    },
+    "fft": {
+      "box": [
+        2.29,
+        4.12,
+        2.3,
+        0.72
+      ]
+    },
+    "input": {
+      "box": [
+        0.3,
+        2.57,
+        1.45,
+        0.9
+      ]
+    },
+    "patch": {
+      "box": [
+        2.21,
+        2.57,
+        1.15,
+        0.9
+      ]
+    },
+    "block1": {
+      "box": [
+        3.75,
+        2.57,
+        0.7,
+        0.9
+      ]
+    },
+    "block2": {
+      "box": [
+        4.8,
+        2.57,
+        0.7,
+        0.9
+      ]
+    },
+    "block3": {
+      "box": [
+        5.85,
+        2.57,
+        0.7,
+        0.9
+      ]
+    },
+    "block4": {
+      "box": [
+        7.75,
+        2.57,
+        0.7,
+        0.9
+      ]
+    },
+    "block5": {
+      "box": [
+        8.8,
+        2.57,
+        0.7,
+        0.9
+      ]
+    },
+    "block6": {
+      "box": [
+        9.85,
+        2.57,
+        0.7,
+        0.9
+      ]
+    },
+    "decoder": {
+      "box": [
+        10.95,
+        2.57,
+        1.3,
+        0.9
+      ]
+    },
+    "memory": {
+      "box": [
+        5.38,
+        0.51,
+        3.03,
+        0.86
+      ]
+    },
+    "velocity_output": {
+      "box": [
+        10.73,
+        1.27,
+        1.74,
+        0.67
+      ]
+    }
+  },
+  "edges": [
+    {
+      "name": "noise_to_state",
+      "points": [
+        [
+          2.55,
+          7.065
+        ],
+        [
+          3.1,
+          7.065
+        ]
+      ],
+      "arrow": true
+    },
+    {
+      "name": "state_to_velocity",
+      "points": [
+        [
+          4.82,
+          7.065
+        ],
+        [
+          5.4,
+          7.065
+        ]
+      ],
+      "arrow": true
+    },
+    {
+      "name": "velocity_to_euler",
+      "points": [
+        [
+          8.52,
+          7.065
+        ],
+        [
+          9.1,
+          7.065
+        ]
+      ],
+      "arrow": true
+    },
+    {
+      "name": "final_output",
+      "points": [
+        [
+          12.3,
+          7.065
+        ],
+        [
+          13.08,
+          7.065
+        ]
+      ],
+      "arrow": true
+    },
+    {
+      "name": "euler_feedback",
+      "points": [
+        [
+          10.7,
+          6.62
+        ],
+        [
+          10.7,
+          6.29
+        ],
+        [
+          3.96,
+          6.29
+        ],
+        [
+          3.96,
+          6.62
+        ]
+      ],
+      "arrow": true
+    },
+    {
+      "name": "state_to_fft",
+      "points": [
+        [
+          1.98,
+          3.02
+        ],
+        [
+          1.98,
+          4.48
+        ],
+        [
+          2.29,
+          4.48
+        ]
+      ],
+      "arrow": true
+    },
+    {
+      "name": "spectral_bus",
+      "points": [
+        [
+          4.59,
+          4.48
+        ],
+        [
+          10.2,
+          4.48
+        ]
+      ],
+      "arrow": false
+    },
+    {
+      "name": "input_to_split",
+      "points": [
+        [
+          1.75,
+          3.02
+        ],
+        [
+          1.98,
+          3.02
+        ]
+      ],
+      "arrow": false
+    },
+    {
+      "name": "split_to_patch",
+      "points": [
+        [
+          1.98,
+          3.02
+        ],
+        [
+          2.21,
+          3.02
+        ]
+      ],
+      "arrow": true
+    },
+    {
+      "name": "patch_to_1",
+      "points": [
+        [
+          3.36,
+          3.02
+        ],
+        [
+          3.75,
+          3.02
+        ]
+      ],
+      "arrow": true
+    },
+    {
+      "name": "block1_to_2",
+      "points": [
+        [
+          4.45,
+          3.02
+        ],
+        [
+          4.8,
+          3.02
+        ]
+      ],
+      "arrow": true
+    },
+    {
+      "name": "block2_to_3",
+      "points": [
+        [
+          5.5,
+          3.02
+        ],
+        [
+          5.85,
+          3.02
+        ]
+      ],
+      "arrow": true
+    },
+    {
+      "name": "block3_to_read_split",
+      "points": [
+        [
+          6.55,
+          3.02
+        ],
+        [
+          6.77,
+          3.02
+        ]
+      ],
+      "arrow": false
+    },
+    {
+      "name": "residual_bypass",
+      "points": [
+        [
+          6.77,
+          3.02
+        ],
+        [
+          7.24,
+          3.02
+        ]
+      ],
+      "arrow": true
+    },
+    {
+      "name": "sum_to_4",
+      "points": [
+        [
+          7.48,
+          3.02
+        ],
+        [
+          7.75,
+          3.02
+        ]
+      ],
+      "arrow": true
+    },
+    {
+      "name": "block4_to_5",
+      "points": [
+        [
+          8.45,
+          3.02
+        ],
+        [
+          8.8,
+          3.02
+        ]
+      ],
+      "arrow": true
+    },
+    {
+      "name": "block5_to_6",
+      "points": [
+        [
+          9.5,
+          3.02
+        ],
+        [
+          9.85,
+          3.02
+        ]
+      ],
+      "arrow": true
+    },
+    {
+      "name": "block6_to_decoder",
+      "points": [
+        [
+          10.55,
+          3.02
+        ],
+        [
+          10.95,
+          3.02
+        ]
+      ],
+      "arrow": true
+    },
+    {
+      "name": "fft_to_block2",
+      "points": [
+        [
+          5.1499999999999995,
+          4.48
+        ],
+        [
+          5.1499999999999995,
+          3.47
+        ]
+      ],
+      "arrow": true
+    },
+    {
+      "name": "fft_to_block4",
+      "points": [
+        [
+          8.1,
+          4.48
+        ],
+        [
+          8.1,
+          3.47
+        ]
+      ],
+      "arrow": true
+    },
+    {
+      "name": "fft_to_block6",
+      "points": [
+        [
+          10.2,
+          4.48
+        ],
+        [
+          10.2,
+          3.47
+        ]
+      ],
+      "arrow": true
+    },
+    {
+      "name": "memory_read",
+      "points": [
+        [
+          6.77,
+          3.02
+        ],
+        [
+          6.77,
+          1.84
+        ],
+        [
+          5.04,
+          1.84
+        ],
+        [
+          5.04,
+          0.94
+        ],
+        [
+          5.38,
+          0.94
+        ]
+      ],
+      "arrow": true
+    },
+    {
+      "name": "memory_write",
+      "points": [
+        [
+          8.41,
+          0.94
+        ],
+        [
+          8.73,
+          0.94
+        ],
+        [
+          8.73,
+          1.84
+        ],
+        [
+          7.36,
+          1.84
+        ],
+        [
+          7.36,
+          2.9
+        ]
+      ],
+      "arrow": true
+    },
+    {
+      "name": "decoder_to_velocity",
+      "points": [
+        [
+          11.6,
+          2.57
+        ],
+        [
+          11.6,
+          1.94
+        ]
+      ],
+      "arrow": true
+    }
+  ],
+  "canvas": [
+    16,
+    8.18
+  ],
+  "figure_inches": [
+    7.16,
+    3.66
+  ],
+  "convention": "Continuous orthogonal edges; filled dots are true branches; + is residual addition. Conditioning is a labeled scope inset."
+}

@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying manuscript. This research package has no release DOI."
+type: software
+repository-code: "https://github.com/salehmh10/icee2027-eeg-gaze-reproducibility"
+license: MIT
+title: "Gaze-Conditioned EEG Synthesis for Data-Efficient Gaze Regression: Research Package"
+version: "manuscript-v5"
+authors:
+  - family-names: Mohammadhasani
+    given-names: Saleh
+    email: saleh.hasani83@sharif.edu
+    affiliation: Sharif University of Technology
+  - family-names: Shamsollahi
+    given-names: Mohammad Bagher
+    email: mbshams@sharif.edu
+    affiliation: Sharif University of Technology
+abstract: >-
+  Source and evidence package for manuscript revision 5, prepared for ICEE
+  2027. Conference submission, acceptance and publication are not established by
+  this package. Public source and saved-result metadata are provided; raw arrays and weights remain external. Author-owned code and package
+  documentation use MIT; see LICENSE_STATUS.md for scope and exclusions.
+preferred-citation:
+  type: unpublished
+  title: "Gaze-Conditioned EEG Synthesis for Data-Efficient Gaze Regression"
+  authors:
+    - family-names: Mohammadhasani
+      given-names: Saleh
+    - family-names: Shamsollahi
+      given-names: Mohammad Bagher
+  notes: "Verified manuscript revision 5, 9 December 2026; prepared for ICEE 2027. Publication and acceptance are not established."

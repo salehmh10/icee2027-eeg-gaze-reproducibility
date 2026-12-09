@@ -1,0 +1,8 @@
+{
+  "stage": "public export prepared; fresh public-history clone check follows initial commit",
+  "previous_private_snapshot_checked": "ef87b6a31b0e86c32a3eea58817e64d72c62d0f4",
+  "previous_private_build": "passed",
+  "current_public_working_copy_pdf_build": "passed without template",
+  "current_public_working_copy_optional_word_build": "passed with external verified template",
+  "research_executed": false
+}

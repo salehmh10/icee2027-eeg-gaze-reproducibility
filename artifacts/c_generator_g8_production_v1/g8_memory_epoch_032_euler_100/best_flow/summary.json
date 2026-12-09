@@ -1,0 +1,56 @@
+{
+  "artifact_sha256": {
+    "bank/bank.json": "009c5b3eb6709bafec1944bfd36d15d1bc9a55c16e944e1a53fc997589138de8",
+    "bank/eeg.npy": "117c4410f1744fa37a922cb1bb4fad3bfb22c654c7598e00415c414c832cc852",
+    "bank/result.json": "532737061d4b389a4d33d3cfce2fd802eac13745570793ebd138111dc3647308",
+    "conditions.json": "88e8017430a9c2287c55dd3d9c94ea6fb95d865a9748cbe5d7c548d5dc16e8db",
+    "conditions.npz": "9f2e926c1efc5212fea38bb21aba0f770454589da53880cd97813e4ae2b977f6",
+    "dataset.json": "137991ef5beff444b0bc199620b0bf151d4b396324d8f46adcea84ef88cd8f43"
+  },
+  "bank": {
+    "completed_at_utc": "2026-11-17T03:00:48.515870+00:00",
+    "dtype": "float32",
+    "eeg_file": "eeg.npy",
+    "eeg_sha256": "117c4410f1744fa37a922cb1bb4fad3bfb22c654c7598e00415c414c832cc852",
+    "generation_seconds": 15689.21099999905,
+    "identity": {
+      "candidate": "g8_memory_epoch_032_euler_100",
+      "checkpoint_sha256": "6c9575cb9f93db53d1f802841d589be65e95aff5eaa4902154fb6e1fc4efd768",
+      "conditions_sha256": "9f2e926c1efc5212fea38bb21aba0f770454589da53880cd97813e4ae2b977f6",
+      "epoch": 32,
+      "signature": "689a4b2a127149c4ecb30b871f2a1d22ada9f19894fe54b6f23f685a568e8fc9",
+      "variant": "g8_memory"
+    },
+    "samples": 13793,
+    "shape": [
+      13793,
+      128,
+      500
+    ],
+    "status": "completed",
+    "units": "original_archive_eeg_units"
+  },
+  "candidate": "g8_memory_epoch_032_euler_100",
+  "completed_at_utc": "2026-11-17T03:00:51.976984+00:00",
+  "cooling_state": {
+    "active_seconds": 1503.9059999999881,
+    "completed_rests": 4,
+    "rest_seconds": 600.0,
+    "rest_until_utc": null,
+    "total_work_seconds": 15914.765999999974,
+    "work_seconds": 3600.0
+  },
+  "count": 13793,
+  "downstream_utility_evaluated": false,
+  "epoch": 32,
+  "metrics_evaluated": false,
+  "mode": "production",
+  "optimizer_updates": 0,
+  "output": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_generator_g8_production_v1\\g8_memory_epoch_032_euler_100\\best_flow",
+  "predictors_trained": 0,
+  "real_eeg_rows_read": 0,
+  "signature": "689a4b2a127149c4ecb30b871f2a1d22ada9f19894fe54b6f23f685a568e8fc9",
+  "status": "completed",
+  "test_accessed": false,
+  "variant": "g8_memory"
+}

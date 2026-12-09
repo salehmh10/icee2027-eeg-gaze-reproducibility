@@ -1,0 +1,30 @@
+{
+  "protocol_id": "paper_cnn_classical_development_v2",
+  "scope": "User-selected subset of the paper: five CNNs, ten classical models, and the deterministic naive baseline; not all Table 4 rows.",
+  "paper": "https://arxiv.org/pdf/2308.00454v1",
+  "authority_order": ["paper_explicit_valid_specification", "pinned_author_code", "documented_compatibility_fix_or_unresolved_blocker"],
+  "split_protocol": "eegvit_subject_disjoint_identity_only_v2",
+  "split_artifacts": "artifacts/a0_20261022",
+  "validation_sha256": "4a0952999a0ea0b699b7f8b2af352f6125e45016aee5df432e170682110b5510",
+  "exact_historical_split": "unverified",
+  "counts": {"train": 13793, "validation": 3009, "test_sealed": 2779},
+  "test_policy": {"state": "sealed", "permitted_development_splits": ["train", "validation"], "earliest_final_evaluation": "after_both_A_and_B_models_hyperparameters_and_selection_rules_are_frozen", "upstream_test_each_epoch": "removed", "test_for_selection_or_debugging": false},
+  "model_ids": ["naive_guessing", "knn", "rbf_svr", "linear_regression", "ridge", "lasso", "elastic_net", "random_forest", "gradient_boost", "adaboost", "xgboost", "cnn", "pyramidal_cnn", "eegnet", "inception_time", "xception"],
+  "independent_seeds": [11, 22, 33, 44, 55],
+  "historical_seeds": "not_published; these_are_our_fixed_choices",
+  "seed_aggregation": "mean_and_population_SD_of_five_independent_runs; no_prediction_ensemble",
+  "naive_model": "training_target_mean_only; deterministic",
+  "neural_input": {"channels": 128, "channel_names": "E1..E128", "omitted": "Cz", "time_samples": 500, "sampling_hz": 500, "dtype": "float32", "extra_filtering": false, "normalization": "none_as_in_pinned_raw_signal_runners", "target": "measured_XY_pixels"},
+  "cnn_contract": "configs/part_a_cnn_models.json",
+  "classical_contract": "configs/part_a_classical_models.json",
+  "metrics": {"pixels_per_mm": 2.0, "reported": ["coordinate_RMSE", "radial_RMSE", "mean_Euclidean_distance", "per_axis_RMSE", "subject_macro"], "paper_metric_exact_formula": "unresolved; paper_calls_RMSE_but_original_benchmark_AP_uses_mean_Euclidean_distance", "direct_paper_comparison": "qualified_only; split_and_metric_not_historically_identical"},
+  "explicit_differences_and_blockers": [
+    "Accepted cleaned split, not unrecovered historical split.",
+    "128 paper channels override the 129-channel neural author loaders.",
+    "Paper reverses filter endpoints; minimally preprocessed data are not filtered again.",
+    "Classical models require official Hilbert feature alignment; raw flatten or invented filters prohibited.",
+    "CNNs use Table5 and pinned TensorFlow architecture via verified port; official Torch port differs.",
+    "No batch reduction, AMP, gradient accumulation or undocumented scaling in A.",
+    "Scope reduced by user: reproduce the CNN and classical baselines, not the paper's transformer methods or full table."
+  ]
+}

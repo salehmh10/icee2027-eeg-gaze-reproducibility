@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "protocol_id": "c_g8_memory_epoch032_four_synthetic_only_predictors_v1",
+  "seed": 11,
+  "predictors": [
+    "pyramidal_cnn",
+    "sf_raw",
+    "tcnet_no_tcn",
+    "population_readout"
+  ],
+  "arms_in_order": [
+    "synthetic_g8_memory_epoch032"
+  ],
+  "new_jobs": 4,
+  "samples_per_arm": 13793,
+  "validation_samples": 3009,
+  "test_evaluation": false,
+  "calibration": false,
+  "bank_root": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow",
+  "bank_epoch": 32,
+  "bank_candidate": "g8_memory_epoch_032_euler_100",
+  "output_root": "artifacts/c_g8_predictor_utility_v1",
+  "work_seconds": 3600,
+  "rest_seconds": 600,
+  "reference_source": {
+    "root": "artifacts/c_g6_predictor_utility_v1",
+    "manifest_sha256": "146a31f958c0b490920028272660488169bd7365ac6b08b12755b061a3501349",
+    "summary_sha256": "6cade14a44d8fd89ea44667efde1a8bae211562bd20f6a07b6f6f3b1462a72d2"
+  },
+  "bank_metadata_sha256": {
+    "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json": "1948f3242f331d5e1a5046eae2918aaab0bfa62bf143ff50ff6afba08f3fcc1f",
+    "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/summary.json": "a00fdee9c534d954575379b4729329083232c790b65613021229021edda4f32b"
+  },
+  "preprocessing_policy": "Original EEG units and all128 channels. Pyramidal/SF/TC raw; population fits RMS and gaze anchors on this synthetic TRAIN arm only. No second inverse normalization.",
+  "stopping_policy": "Same completed G6 references: maximum500, patience10 on strict real-validation MSE; SF minimum30 with stale counted from epoch1, others minimum0. Pyramidal reports last; others best.",
+  "initialization_policy": "Fresh seed11 initialization for each predictor; TC retains the same verified common image-pretrained encoder. No previous EEG-trained predictor weights.",
+  "queue_policy": "Exactly four synthetic-only jobs. No mixed arms, real-only retraining, generator inference, pilot training, calibration or final-test evaluation.",
+  "comparison_policy": "Reuse the four full-real baselines and four G6 epoch30 synthetic-only results on the same 3009 real outer-validation rows. Coordinate RMSE is millimetres."
+}

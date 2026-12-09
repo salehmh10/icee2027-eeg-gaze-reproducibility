@@ -1,0 +1,35 @@
+{
+  "architecture": {
+    "activation_checkpointing": false,
+    "band_every": 2,
+    "band_heads": 4,
+    "band_width": 64,
+    "channels": 128,
+    "depth": 6,
+    "dropout": 0.0,
+    "gaze_tokens": 6,
+    "heads": 6,
+    "interaction_rank": 8,
+    "patch_size": 25,
+    "sample_rate": 500,
+    "subject_bias_bound": 0.5,
+    "time_samples": 500,
+    "use_geometry": true,
+    "width": 192
+  },
+  "base_checkpoint_sha256": "a2461e591afaf44510e861e05f80428c5eaca18640300b452fe98d1e2139e140",
+  "base_epoch": 30,
+  "extension": {
+    "insert_after": 3,
+    "memory_heads": 4,
+    "memory_tokens": 32,
+    "memory_width": 128,
+    "process_depth": 1
+  },
+  "extra_pilot_optimizer_updates": 0,
+  "initial_weights_sha256": "8125f33607a17b1bb622714d2e34cce21779d6d4df366ef64fefcce4c7794f4b",
+  "parameters": 8090883,
+  "pretrained_weights_used": true,
+  "signature": "f3b9a16a3c00f34ec51f34a9ef9422fc6aaecfd809797a0fd96c26c385efc667",
+  "variant": "g8_memory"
+}

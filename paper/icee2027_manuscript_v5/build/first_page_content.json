@@ -1,0 +1,56 @@
+{
+  "title": "Gaze-Conditioned EEG Synthesis for Data-Efficient Gaze Regression",
+  "abstract": "Synthetic EEG may help train gaze regressors when few real labeled windows are available. We study this possibility with a flow-matching generator conditioned on continuous gaze coordinates and participant identity. The model produces one-second, 128-channel windows using temporal, channel and spectral processing with latent memory. We evaluate a fixed bank of 13,793 windows with four regressors, three predictor seeds and disjoint participant identifiers across training, validation and test. On 2,779 real test windows, synthetic-only training exceeds full-real training error by 5.44\u201312.88 mm in coordinate root-mean-square error, but outperforms every corresponding 10%-real control. Supplementing a 10% real subset to the full training-set size with synthetic windows improves all 48 paired test-identifier-by-seed comparisons across the four models. Synthetic pretraining benefits Pyramidal CNN most: 59.30 mm versus 62.15 mm after matched real-pretrained continuation. Signal audits show reduced variability despite approximate spectral agreement. The results support using continuous-gaze-conditioned EEG to supplement limited predictor-training data, while leaving the effects of individual generator components and unequal optimization budgets unresolved.",
+  "keywords": "EEG, gaze regression, conditional generation, flow matching, synthetic data",
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Introduction"
+    },
+    {
+      "type": "paragraph",
+      "text": "EEG-based gaze estimation offers a camera-free option when EEG is already being recorded, but supervised training still requires synchronized gaze labels. EEGEyeNet provides such recordings for continuous absolute-position prediction [1]. Synthetic labeled EEG could supplement a small real training set if generation preserves the relationship between each waveform and its assigned coordinates."
+    },
+    {
+      "type": "paragraph",
+      "text": "Matching amplitude and spectra alone does not establish that relationship. A synthetic signal can resemble EEG yet carry an incorrect gaze label; conversely, imperfect waveforms may still help a regressor learn from limited real examples. We therefore examine three uses of the same synthetic bank: training entirely on synthetic EEG, supplementing real subsets, and pretraining before adaptation to real data."
+    },
+    {
+      "type": "paragraph",
+      "text": "Our focus is generation conditioned on continuous horizontal and vertical gaze coordinates. Participant identity provides an additional condition with precedent in EEG synthesis. The contributions are: (1) a multichannel flow-matching formulation for this continuous target; (2) a comparison across four regressors and real-data budgets, including a real-pretrained continuation control; and (3) signal and test-identifier analyses that distinguish predictive gains from waveform agreement. The study evaluates the complete generator; it does not attribute gains to its latent-memory component."
+    },
+    {
+      "type": "heading",
+      "text": "Related Work"
+    },
+    {
+      "type": "paragraph",
+      "text": "EEG-to-gaze approaches include spatial-filter CNNs [2], pretrained vision Transformers [3], and TCNet hybrids [4]; channel and temporal constraints also affect prediction [5]. We adapt representative architectures to one protocol and retain full-real baselines within that protocol."
+    },
+    {
+      "type": "paragraph",
+      "text": "Conditional diffusion has synthesized event-related EEG using class, subject and session labels [6]. Other work covers neurophysiological time-series generation [7], EEG pretraining and augmentation [8], flow-based representation learning [9], and montage-aware generation [10]. These cited studies do not evaluate synthesis conditioned on continuous gaze coordinates. Our model combines flow matching [11] with Transformer generative modeling [12], latent attention [13], and feature-wise conditioning [14]."
+    },
+    {
+      "type": "paragraph",
+      "text": "Training on synthetic data and testing on real data (TSTR) measures task performance [15], whereas complementary metrics describe fidelity and diversity [16], [17]. Synthetic pretraining has been explored in sleep staging [18], and head adaptation before full fine-tuning has motivation in transfer learning [19]. We test both ideas for gaze regression with a continuation control and distinguish variation across training seeds from uncertainty across people [20]."
+    },
+    {
+      "type": "heading",
+      "text": "Conditional EEG Generation"
+    },
+    {
+      "type": "subheading",
+      "text": "Representation and Conditioning"
+    },
+    {
+      "type": "paragraph",
+      "text": "The generator produces a 128-channel, 500-sample window: one second at 500 Hz. It uses channels E1\u2013E128 and omits the Cz reference channel from the 129-channel recording. External conditions are measured continuous gaze coordinates and a training-participant identifier. Channel and coordinate means and standard deviations are fitted on 9,656 inner-training windows. Participant identity conditions generation only; gaze regressors receive EEG alone."
+    },
+    {
+      "type": "paragraph",
+      "text": "Each channel is divided into 20 patches of 25 samples. Embeddings of width 192 pass through six axial Transformer blocks with six heads. Temporal attention operates within channels, and channel attention exchanges information across"
+    }
+  ],
+  "status": "Final PDF page 1; last paragraph intentionally continues on page 2 of the full paper."
+}

@@ -1,0 +1,11 @@
+{
+  "asset": "GSN-HydroCel-128.sfp",
+  "sha256": "edd0bd8e690ed4ff6bbdafd73342c69d1ad39096c1ed7f0c76bd6dd997d767a2",
+  "package": "MNE-Python",
+  "installed_version": "1.12.1",
+  "copied_from": "D:/SHARIF/PROJECT/subject-conditioned-resting-eeg/.venv/Lib/site-packages/mne/channels/data/montages/GSN-HydroCel-128.sfp",
+  "license_file": "MNE_LICENSE.txt",
+  "interpretation": "Nominal template only; not subject-specific digitization and not independently matched to source chanlocs XYZ",
+  "future_loader": "Verify pinned bytes, exact E1..E128 plus three fiducial labels, finite distinct coordinates, reorder by E number, use dimensionless median-distance scaling",
+  "data_or_model_execution_performed_during_copy": false
+}

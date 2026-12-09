@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "default_samples_per_model": 13793,
+  "feature_batch_size": 32,
+  "cache_chunk_size": 256,
+  "validation_panel_count": 500,
+  "panel_seed": 20261122,
+  "statistics_seed": 20261123,
+  "bootstrap": 199,
+  "panel_permutations": 199,
+  "full_bank_permutations": 0,
+  "cpu_threads": 4,
+  "training_steps": 0,
+  "generated_samples": 0,
+  "rest_seconds": 0,
+  "full_reference": "Same inner-TRAIN source conditions, weighted by their multiplicity in the synthetic bank; descriptive in-sample fidelity.",
+  "validation_reference": "Existing 500-case inner-validation feature cache; select one bank row per matching subject/nominal cell using metadata only; actual continuous gaze may differ.",
+  "scope": "Signal diagnostics only. No predictor training, test access, automatic pass/fail or new checkpoint selection."
+}

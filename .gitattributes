@@ -1,0 +1,2 @@
+# Retain the byte hashes of frozen source files on every platform.
+* -text

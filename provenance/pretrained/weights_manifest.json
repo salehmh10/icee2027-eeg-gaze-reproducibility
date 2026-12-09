@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "model_id": "google/vit-base-patch16-224",
+  "requested_revision": "3f49326eb077187dfe1c2a2bb15fbd74e6ab91e3",
+  "resolved_commit": "3f49326eb077187dfe1c2a2bb15fbd74e6ab91e3",
+  "metadata_api_url": "https://huggingface.co/api/models/google/vit-base-patch16-224/revision/3f49326eb077187dfe1c2a2bb15fbd74e6ab91e3?blobs=true",
+  "retrieved_at_utc": "2026-10-22T18:46:20.222355+00:00",
+  "license_from_hub_metadata": "apache-2.0",
+  "weights_directory": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\provenance\\pretrained\\vit_base\\3f49326eb077187dfe1c2a2bb15fbd74e6ab91e3",
+  "files": [
+    {
+      "filename": "config.json",
+      "path": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\provenance\\pretrained\\vit_base\\3f49326eb077187dfe1c2a2bb15fbd74e6ab91e3\\config.json",
+      "size_bytes": 69665,
+      "sha256": "abdf73cc4ce79495a83f32a8c9265daa7a1363f5a3efa4704c88a6e7f45ad19d",
+      "git_blob_sha1_of_file_bytes": "21c61d3f8f3e50137a8c5fdd5bc9b085e286315a",
+      "hub_blob_id": "21c61d3f8f3e50137a8c5fdd5bc9b085e286315a",
+      "hub_lfs_sha256": null,
+      "verification": "size and computed Git blob SHA1 equal immutable-revision Hub metadata; fresh SHA256 also recorded",
+      "source_url": "https://huggingface.co/google/vit-base-patch16-224/resolve/3f49326eb077187dfe1c2a2bb15fbd74e6ab91e3/config.json?download=true",
+      "downloaded_this_run": true
+    },
+    {
+      "filename": "model.safetensors",
+      "path": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\provenance\\pretrained\\vit_base\\3f49326eb077187dfe1c2a2bb15fbd74e6ab91e3\\model.safetensors",
+      "size_bytes": 346293852,
+      "sha256": "1cea07110a4a47edc51420b2dda6f3b8b58e7256e8f44b4ea6aa9696162ccb5d",
+      "git_blob_sha1_of_file_bytes": "de4f4006e6a2618d290f0f05c46363f355d482f6",
+      "hub_blob_id": "d1e886a1fdb46f99c6cf9e603ed1c22fbf5c8453",
+      "hub_lfs_sha256": "1cea07110a4a47edc51420b2dda6f3b8b58e7256e8f44b4ea6aa9696162ccb5d",
+      "verification": "size and fresh SHA256 equal immutable-revision Hub LFS metadata",
+      "source_url": "https://huggingface.co/google/vit-base-patch16-224/resolve/3f49326eb077187dfe1c2a2bb15fbd74e6ab91e3/model.safetensors?download=true",
+      "downloaded_this_run": true
+    }
+  ],
+  "total_bytes": 346363517,
+  "status": "files_and_loading_verified",
+  "loading_verification": {
+    "torch": "2.11.0+cu128",
+    "transformers": "4.40.2",
+    "tensor_hash_format": "Sorted checkpoint keys; per tensor canonical compact sorted JSON header(key,shape,dtype)+newline then contiguous C-order raw bytes",
+    "models": {
+      "vit_base_pretrained": {
+        "pretrained_weights_loaded": true,
+        "device": "cpu",
+        "strict_build_vit_loading_guard_passed": true,
+        "allowed_loader_shape_mismatches": [
+          "vit.embeddings.position_embeddings",
+          "vit.embeddings.patch_embeddings.projection.weight"
+        ],
+        "unexpected_missing_or_extra_keys": 0,
+        "retained_tensors_compared_exactly": 195,
+        "retained_parameter_elements": 85056768,
+        "encoder_tensors_compared_exactly": 192,
+        "source_retained_tensor_sha256": "7ab4871824e425c1c721b75b7349c9cdb12a110cb0edd80eb9f3a3b02560436c",
+        "loaded_retained_tensor_sha256": "7ab4871824e425c1c721b75b7349c9cdb12a110cb0edd80eb9f3a3b02560436c",
+        "encoder_tensor_sha256": "bbecb1991f8b119d997b181f6d9b397e28f4fcf3ad51d38d0797223f8f37ca4a",
+        "intentionally_replaced_source_keys": [
+          "classifier.bias",
+          "classifier.weight",
+          "vit.embeddings.patch_embeddings.projection.bias",
+          "vit.embeddings.patch_embeddings.projection.weight",
+          "vit.embeddings.position_embeddings"
+        ],
+        "model_parameter_elements": 86224058,
+        "forward_executed": false
+      },
+      "eegvit_pretrained": {
+        "pretrained_weights_loaded": true,
+        "device": "cpu",
+        "strict_build_vit_loading_guard_passed": true,
+        "allowed_loader_shape_mismatches": [
+          "vit.embeddings.position_embeddings",
+          "vit.embeddings.patch_embeddings.projection.weight"
+        ],
+        "unexpected_missing_or_extra_keys": 0,
+        "retained_tensors_compared_exactly": 195,
+        "retained_parameter_elements": 85056768,
+        "encoder_tensors_compared_exactly": 192,
+        "source_retained_tensor_sha256": "7ab4871824e425c1c721b75b7349c9cdb12a110cb0edd80eb9f3a3b02560436c",
+        "loaded_retained_tensor_sha256": "7ab4871824e425c1c721b75b7349c9cdb12a110cb0edd80eb9f3a3b02560436c",
+        "encoder_tensor_sha256": "bbecb1991f8b119d997b181f6d9b397e28f4fcf3ad51d38d0797223f8f37ca4a",
+        "intentionally_replaced_source_keys": [
+          "classifier.bias",
+          "classifier.weight",
+          "vit.embeddings.patch_embeddings.projection.bias",
+          "vit.embeddings.patch_embeddings.projection.weight",
+          "vit.embeddings.position_embeddings"
+        ],
+        "model_parameter_elements": 86017210,
+        "forward_executed": false
+      }
+    },
+    "real_data_accessed": false,
+    "training_executed": false
+  }
+}

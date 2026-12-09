@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "protocol_id": "c_zuna_targeted_additional_epoch002_exact_historical_16_jobs_v1",
+  "seed": 11,
+  "predictors": [
+    "pyramidal_cnn",
+    "sf_raw",
+    "tcnet_no_tcn",
+    "population_readout"
+  ],
+  "arms_in_order": [
+    "synthetic_zuna_targeted_additional_epoch002",
+    "mixed_r10_zuna_targeted_additional_epoch002",
+    "mixed_r20_zuna_targeted_additional_epoch002",
+    "mixed_r30_zuna_targeted_additional_epoch002"
+  ],
+  "new_jobs": 16,
+  "samples_per_arm": 13793,
+  "validation_samples": 3009,
+  "bank_root": "artifacts/c_zuna_production_v1/zuna_targeted_additional_epoch_002_euler_100/n13793",
+  "bank_signature": "4cc5f7eb5c9a8577d0b6b336046da611fe7d7d55a337d86d10dbdb5d7a507f15",
+  "bank_checkpoint_sha256": "81d677950d41b8235b9abaf91838985bb093bb615f92d33480a9d61c7e23fbd9",
+  "output_root": "artifacts/c_zuna_predictor_utility_v1",
+  "report_root": "reports/zuna_predictor_setup_20261127",
+  "work_seconds": 3600,
+  "rest_seconds": 600,
+  "test_evaluation": false,
+  "calibration": false,
+  "reference_sources": [
+    {
+      "root": "artifacts/c_g6_predictor_utility_v1",
+      "manifest_sha256": "146a31f958c0b490920028272660488169bd7365ac6b08b12755b061a3501349",
+      "summary_sha256": "6cade14a44d8fd89ea44667efde1a8bae211562bd20f6a07b6f6f3b1462a72d2"
+    },
+    {
+      "root": "artifacts/c_g8_predictor_utility_v1",
+      "manifest_sha256": "adde89cf146eb4184d4e3a15439bd6d520018fee9faa63b6f2e8329419f9b866",
+      "summary_sha256": "d7ba3288ab7d75a3fb99623ffef524584ed428506c2e0296024bfd4010104252"
+    },
+    {
+      "root": "artifacts/c_g8_ratio_utility_v1",
+      "manifest_sha256": "265b05e2091b70ad6f1abaec03946233d932d312a0d77ed4d46fbdc7f01e3b8d",
+      "summary_sha256": "6c882f639af72b2349ca1eb6661044d6e85b1e75c8618484621c87aa67bde71f"
+    }
+  ],
+  "selection_policy": "Exact historical outer-TRAIN real rows and 13793-row synthetic condition order; never duplicate the 9656 EEG bank to fill missing rows.",
+  "initialization_policy": "Fresh seed11 per predictor and arm; same registered image-pretrained TC encoder only; no reused EEG-trained predictor weights.",
+  "stopping_policy": "Frozen G6/G8 max500 patience10 strict real-validation MSE; SF minimum30; pyramidal last, other predictors best.",
+  "preprocessing_policy": "Original EEG units; population transform fitted only on current arm TRAIN. Gaze/subject used for generator provenance; subject is not predictor input.",
+  "scope": "16 fresh jobs, 3009 real outer-validation rows, completed references reused, no generator inference or TEST evaluation.",
+  "bank_eeg_sha256": "b44fb348ee3a39be63b98bc1364be193d67291ad11c4f8ae8b565635f6473037",
+  "completed_bank_metadata_sha256": {
+    "summary.json": "31e617fd970e05b0a936cbe295de644517b570b066a178f27795fb50c82950e5",
+    "bank/result.json": "6be18993d3a895d5b5e7b80ee51efc9ec330755d4bc0044c3df3a19df0d5df3a"
+  },
+  "storage_evidence": {
+    "pyramidal_cnn": {
+      "selected_bytes": 1352945,
+      "report_path": "artifacts/c_g8_predictor_utility_v1/runs/pyramidal_cnn/synthetic_g8_memory_epoch032/report.json",
+      "report_sha256": "6e2e4f7848c6cb155f175bb80322ef26ddc4096883fa64849c61513ea6b16949",
+      "selected_sha256": "59d440f4316f4a62d3d7abed0564c068a936ab4f45490e1a8cae1a7655a0fde4"
+    },
+    "sf_raw": {
+      "selected_bytes": 8399650,
+      "report_path": "artifacts/c_g8_predictor_utility_v1/runs/sf_raw/synthetic_g8_memory_epoch032/report.json",
+      "report_sha256": "bcc0e56ac39e5fabde6c93257e1ef026d54f09d2e9eae0d43f499e6bcf1f88a0",
+      "selected_sha256": "5e97de6eec32251b3fc34a88e73739bfe44a754f6ddd3a53d1704ad30c24b36d"
+    },
+    "tcnet_no_tcn": {
+      "selected_bytes": 547348119,
+      "report_path": "artifacts/c_g8_predictor_utility_v1/runs/tcnet_no_tcn/synthetic_g8_memory_epoch032/report.json",
+      "report_sha256": "26f64373ae307ae4ef4b37c9b07e34214b749e30eec5882237cb5796ae8e34de",
+      "selected_sha256": "1bb19a884a91384757add241e718b1e77c5e0a675e720dcbd7c24ba5f4ccb518"
+    },
+    "population_readout": {
+      "selected_bytes": 2117889,
+      "report_path": "artifacts/c_g8_predictor_utility_v1/runs/population_readout/synthetic_g8_memory_epoch032/report.json",
+      "report_sha256": "d702276fb4e0067b2aed091781f070897924b892374b69a35f1bc82fc8927e04",
+      "selected_sha256": "9e35d325d6574b1c943ffd43a7abefe565215c3cd10c33693f270790593fb440"
+    }
+  },
+  "storage_policy": "Same architectures as G8: observed selected checkpoint bytes plus 4 MiB per unfinished job; retain unchanged 6 GiB reserve for atomic optimizer checkpoints and reports."
+}

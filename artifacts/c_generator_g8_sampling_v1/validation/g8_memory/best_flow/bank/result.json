@@ -1,0 +1,20 @@
+{
+  "completed_at_utc": "2026-11-16T18:41:55.999877+00:00",
+  "dtype": "float32",
+  "eeg_file": "eeg.npy",
+  "eeg_sha256": "e1665e30882be6ffa84efaee15fe60c05a5b3025d981d59f9a89afe47697d2e2",
+  "generation_seconds": 672.2000000000407,
+  "identity": {
+    "epoch": 32,
+    "signature": "15ebcd0102f7b5176efbf3f0547aaa631c0807d63d3ade0aaba0fa5990be9f82",
+    "variant": "g8_memory"
+  },
+  "samples": 500,
+  "shape": [
+    500,
+    128,
+    500
+  ],
+  "status": "completed",
+  "units": "original_archive_eeg_units"
+}

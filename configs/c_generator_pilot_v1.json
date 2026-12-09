@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "scope": "C generator numerical and speed pilot only; no model selection or fidelity claims",
+  "seed": 20261104,
+  "batch_size": 4,
+  "train_subset_size": 64,
+  "warmup_steps": 3,
+  "measured_steps": 10,
+  "forward_repeats": 10,
+  "max_optimizer_steps": 100,
+  "precision": "float16",
+  "cpu_threads": 4,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "gradient_clip_norm": 1.0,
+  "amp_initial_scale": 128.0,
+  "diffusion": {
+    "num_timesteps": 1000,
+    "schedule": "cosine",
+    "cosine_offset": 0.008,
+    "max_beta": 0.999,
+    "prediction": "velocity",
+    "loss": "unweighted_mean_squared_error",
+    "auxiliary_loss_weight": 0.0
+  },
+  "geometry": {
+    "path": "provenance/reference_sources/c_generator/GSN-HydroCel-128.sfp",
+    "sha256": "edd0bd8e690ed4ff6bbdafd73342c69d1ad39096c1ed7f0c76bd6dd997d767a2",
+    "interpretation": "Nominal MNE GSN-HydroCel-128 template; not participant-specific digitization",
+    "scale": "Dimensionless: divide coordinates by median positive pairwise electrode distance",
+    "channel_order": "E1 through E128; fiducials excluded; Cz omitted"
+  },
+  "models": {
+    "g1": {
+      "channels": 128,
+      "time_samples": 500,
+      "num_timesteps": 1000,
+      "widths": [64, 128, 256, 256],
+      "condition_dim": 256,
+      "subject_embedding_dim": 128,
+      "residual_blocks": 2,
+      "attention_levels": [2, 3],
+      "attention_heads": 4,
+      "dropout": 0.0
+    },
+    "g2": {
+      "channels": 128,
+      "time_samples": 500,
+      "num_timesteps": 1000,
+      "widths": [64, 128, 256, 256],
+      "condition_dim": 256,
+      "subject_embedding_dim": 128,
+      "residual_blocks": 2,
+      "attention_levels": [2, 3],
+      "attention_heads": 4,
+      "dropout": 0.0
+    },
+    "g3": {
+      "channels": 128,
+      "time_samples": 500,
+      "num_timesteps": 1000,
+      "width": 128,
+      "depth": 4,
+      "heads": 4,
+      "patch_size": 25,
+      "interaction_rank": 8,
+      "subject_bias_bound": 0.5,
+      "use_geometry": true,
+      "dropout": 0.0
+    }
+  }
+}

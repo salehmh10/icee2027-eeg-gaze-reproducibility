@@ -1,0 +1,14 @@
+# Historical provenance, not a newly tested pip lock. Python 3.12.3.
+# Install a compatible torch CUDA 12.8 build through the official PyTorch route.
+# Do not install this into the CPU-only paper environment or overwrite an existing research environment.
+numpy==2.5.2
+torch==2.11.0+cu128
+transformers==4.40.2
+safetensors==0.8.0
+scipy==1.18.1
+threadpoolctl==3.6.0
+# Used by the signal audit; separate from predictor training.
+matplotlib==3.11.1
+# Lazy historical classical-model branches in the conservative import closure:
+scikit-learn==1.9.0
+xgboost==3.4.0

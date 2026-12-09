@@ -1,0 +1,20 @@
+{
+  "axis_order": [
+    "sample",
+    "channel",
+    "time"
+  ],
+  "batch_size": 4,
+  "dtype": "float32",
+  "identity": {
+    "epoch": 32,
+    "signature": "15ebcd0102f7b5176efbf3f0547aaa631c0807d63d3ade0aaba0fa5990be9f82",
+    "variant": "g8_memory"
+  },
+  "shape": [
+    500,
+    128,
+    500
+  ],
+  "units": "original_archive_eeg_units"
+}

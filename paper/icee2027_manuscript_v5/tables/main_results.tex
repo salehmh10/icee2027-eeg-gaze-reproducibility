@@ -1,0 +1,24 @@
+\begin{table*}[t]
+\caption{Test coordinate RMSE (mm), mean $\pm$ sample SD over three predictor seeds on all 2,779 windows. Mixtures fill the remaining budget with synthetic samples. Continuation uses five head-only epochs then full fine-tuning. Lower is better.}
+\label{tab:main}
+\centering
+\begin{tabular}{lcccc}
+\toprule
+\multicolumn{5}{l}{\textit{A. Full-budget training and continuation}} \\
+Regressor & Full real & Synthetic only & Synthetic $\rightarrow$ real & Real $\rightarrow$ real \\
+\midrule
+Pyramidal CNN & $61.71 \pm 0.72$ & $74.60 \pm 2.14$ & $59.30 \pm 0.18$ & $62.15 \pm 0.38$ \\
+SF-Raw & $58.22 \pm 0.39$ & $65.83 \pm 3.97$ & $58.78 \pm 0.61$ & $58.33 \pm 0.35$ \\
+TCNet without TCN & $54.88 \pm 1.06$ & $60.97 \pm 0.35$ & $54.39 \pm 0.88$ & $53.42 \pm 0.49$ \\
+Population readout & $58.27 \pm 0.37$ & $63.71 \pm 0.62$ & $57.63 \pm 0.32$ & $57.83 \pm 0.44$ \\
+\midrule
+\multicolumn{5}{l}{\textit{B. Limited real data, with or without synthetic supplementation}} \\
+Regressor & 10\% real & 10\% real + synthetic & 20\% real & 20\% real + synthetic \\
+\midrule
+Pyramidal CNN & $103.84 \pm 7.53$ & $70.63 \pm 0.84$ & $74.05 \pm 7.77$ & $70.10 \pm 0.11$ \\
+SF-Raw & $67.27 \pm 3.89$ & $63.62 \pm 3.25$ & $64.92 \pm 2.79$ & $63.17 \pm 2.52$ \\
+TCNet without TCN & $66.02 \pm 1.22$ & $60.41 \pm 0.42$ & $62.08 \pm 0.61$ & $59.95 \pm 0.87$ \\
+Population readout & $71.63 \pm 1.74$ & $62.29 \pm 0.19$ & $67.05 \pm 1.07$ & $61.53 \pm 0.10$ \\
+\bottomrule
+\end{tabular}
+\end{table*}

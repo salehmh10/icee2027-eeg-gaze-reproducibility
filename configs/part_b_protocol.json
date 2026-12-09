@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "protocol_id": "part_b_subject_disjoint_development_v1",
+  "scope": "Manual Part B development on the frozen A0 split. Screening uses only original training subjects; two frozen finalists use original train/validation. Test arrays remain sealed.",
+  "data": {
+    "archive_path": "D:/SHARIF/PROJECT/EEGEYENET DATA/Position_task_with_dots_synchronised_min.npz",
+    "split_dir": "artifacts/a0_20261022",
+    "a0_protocol_id": "eegvit_subject_disjoint_identity_only_v2",
+    "archive_sha256": "d7cba573c392b1824003faca73bfb4ef09b460f3e5bc44e2ca75c9d9e2526dbd",
+    "validation_sha256": "4a0952999a0ea0b699b7f8b2af352f6125e45016aee5df432e170682110b5510",
+    "train_subjects": ["EP10", "EP12", "EP14", "EP18", "EP23", "EP24", "EP26", "EP28", "EP35", "EP37", "EP39", "EP41", "EP46", "EP49", "EP54", "EP56", "EP57", "EP58", "EP59", "EP61"],
+    "validation_subjects": ["EP65", "EP72", "EP74", "EP82"],
+    "train_sample_count": 13793,
+    "validation_sample_count": 3009,
+    "channel_count": 128,
+    "channel_names": "E1..E128",
+    "omitted_channel": "Cz",
+    "sampling_rate_hz": 500,
+    "time_samples": 500,
+    "pixels_per_mm": 2.0,
+    "subject_interpretation": "Published identity labels; conservative source components constrain splitting but are not proof of distinct biological persons.",
+    "exact_paper_split_status": "unverified"
+  },
+  "inner_split": {
+    "holdout_subject_count": 4,
+    "seed": 20261024,
+    "rule": "Rank original-training source components by SHA256(seed:component_id). Choose the lexicographically first rank tuple whose complete components contain exactly four published subject IDs. All other original-training IDs form the inner fit set. No EEG or targets inform this assignment.",
+    "component_rule": "Every source component remains entirely in one partition, including EP14/EP49 and EP57/EP61."
+  },
+  "profiles": {
+    "screen": {
+      "seeds": [11, 22],
+      "max_epochs": 150,
+      "patience": 10,
+      "split": "inner_training_subject_holdout",
+      "fit_subject_count": 16,
+      "validation_subject_count": 4
+    },
+    "full": {
+      "seeds": [11, 22, 33, 44, 55],
+      "max_epochs": 500,
+      "patience": 10,
+      "split": "original_a0_train_validation",
+      "fit_subject_count": 20,
+      "validation_subject_count": 4
+    }
+  },
+  "training": {
+    "batch_size": 64,
+    "learning_rate": 0.0001,
+    "optimizer": "AdamW",
+    "weight_decay": 0.0005,
+    "gradient_clip_norm": 5.0,
+    "gaussian_nll_weight_px2": 4000.0,
+    "dtype": "float32",
+    "amp": false,
+    "num_workers": 0,
+    "checkpoint_metric": "validation_mse_px2",
+    "checkpoint_policy": "Strictly lowest validation MSE; ties keep the earlier epoch.",
+    "seed_policy": "Each seed starts an independent model and optimizer; resume is only for its exact interrupted run.",
+    "selection_metric": "mean_best_validation_mse_px2_across_screen_seeds"
+  },
+  "experiments": {
+    "sf_raw": {"model": "spatial_filter_cnn", "preprocessing": "raw", "stage": 2},
+    "sf_rms": {"model": "spatial_filter_cnn", "preprocessing": "train_rms", "stage": 3},
+    "sf_250": {"model": "spatial_filter_cnn", "preprocessing": "downsample_250", "stage": 3},
+    "sf_rms250": {"model": "spatial_filter_cnn", "preprocessing": "train_rms250", "stage": 3},
+    "gain_raw": {"model": "gain_field", "preprocessing": "raw", "stage": 4},
+    "ocular_raw": {"model": "ocular_only", "preprocessing": "raw", "stage": 5},
+    "residual_raw": {"model": "residual_only", "preprocessing": "raw", "stage": 5},
+    "concat_raw": {"model": "concat", "preprocessing": "raw", "stage": 5},
+    "gain_gaussian_raw": {"model": "gain_gaussian", "preprocessing": "raw", "stage": 5}
+  },
+  "finalist_selection": {
+    "required_baseline": "sf_raw",
+    "candidate_count": 1,
+    "required_completed_screen_runs": 18,
+    "all_screen_experiments_required": true,
+    "reason_required_when_not_lowest_candidate_mse": true,
+    "freeze_before_full_training": true
+  },
+  "reporting": {
+    "metrics_mm": ["coordinate_rmse_mm", "radial_rmse_mm", "mean_euclidean_mm"],
+    "seed_standard_deviation_ddof": 0,
+    "primary_checkpoint": "best_validation_mse",
+    "aggregation_scope": "Report both pooled metrics and equal-published-subject macro metrics per seed, then their mean and population SD across the registered seeds.",
+    "downsampling_caveat": "The sf_raw, sf_rms, sf_250 and sf_rms250 experiments form a two-factor grid: raw versus training-fitted RMS scaling, crossed with 500 versus 250 Hz. SpatialFilterCNN flattens its temporal output, so the 250-sample input also reduces the first dense layer input width and approximately halves its weight count. The rate factor therefore changes preprocessing and model capacity together; it does not isolate sampling rate alone. Report each experiment's parameter count.",
+    "uncertainty_caveat": "Report observed marginal 95-percent coverage, mean predicted coordinate sigma and Gaussian NLL from saved validation records. Averaging observed coverage across seeds does not establish calibrated uncertainty or joint two-dimensional coverage.",
+    "gaussian_ablation_caveat": "gain_gaussian changes the training objective to MSE in pixels squared plus 4000 times Gaussian NLL with log variance in pixels squared. It is an objective/uncertainty ablation, not a pure architecture comparison. Checkpoint selection still uses validation MSE.",
+    "part_a_comparison_caveat": "Part B selects the best validation-MSE checkpoint. Part A results may use a different stopping/checkpoint policy, so an A-versus-B change cannot be attributed solely to architecture or preprocessing. The matched Part B sf_raw finalist is the controlled baseline.",
+    "screening_caveat": "Inner-holdout screening and original-A0-validation finalist metrics evaluate different subject sets and must not be pooled.",
+    "test_evaluated": false,
+    "test_arrays_accessed": false
+  }
+}

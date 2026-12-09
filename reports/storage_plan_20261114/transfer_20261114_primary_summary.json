@@ -1,0 +1,16 @@
+{
+  "status": "completed",
+  "transfer_id": "transfer_20261114_primary",
+  "source_root": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion",
+  "destination_root": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion",
+  "files": 266,
+  "logical_bytes_archived": 55625925328,
+  "source_bytes_removed_this_run": 55625925328,
+  "source_free_before": 6636326912,
+  "source_free_after": 62262382592,
+  "protected_bindings_verified": 451,
+  "all_copies_sha256_verified": true,
+  "second_pass_sha256_verified": true,
+  "started_utc": "2026-11-13T20:57:57.8989148Z",
+  "finished_utc": "2026-11-13T21:06:09.6780860Z"
+}

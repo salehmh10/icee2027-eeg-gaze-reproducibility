@@ -1,0 +1,17 @@
+{
+  "selected": "paper/icee2027_manuscript_v5",
+  "selection_basis": "Latest completed verified v5 delivery including reference17 bibliographic correction, captured before public export",
+  "prior_v4_local_commit": "8ea4085",
+  "earlier_versions_preserved_in_original_workspace_and_git_history": true,
+  "approved_source_changes": "Figure 1 architecture and caption; main results, bibliography and Word unchanged from v4",
+  "verified_hashes": {
+    "main.tex": "913128c68841e238f00226a35ad74f3be685c06219fbda67de3abe9693e2e2d7",
+    "references.bib": "cd970c24cf32f1b8d49659457905f4f89ed1045356aaf1e1669c0d42cefe7b98",
+    "ICEE2027_Manuscript.pdf": "6c906963708558735929096ab8e97953b22863f1317ae61b110bea93f32da2a9",
+    "ICEE2027_First_Page.docx": "c9a68d0f8c8ff6473bfd42a0ebd82336c9e5e023601cd3fadc5f0380c0e956e5",
+    "figures/architecture.pdf": "6fb0de27883cba5566afdb1874107203d696b21095c7fb95ce76da6f9c774d65",
+    "figures/data_efficiency.pdf": "81348779c81fbe2c16ddcecd968f1c5d94ecb8cc9183dfa53ebbfc43d6e4d550"
+  },
+  "all_recorded_verification_checks_pass": true,
+  "public_export_bibliography_refresh": "provenance/public_export.json"
+}

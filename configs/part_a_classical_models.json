@@ -1,0 +1,1099 @@
+{
+  "schema_version": 2,
+  "part": "A",
+  "paper": "ViT2EEG: Leveraging Hybrid Pretrained Vision Transformers for EEG Data",
+  "paper_version": "arxiv:2308.00454v1",
+  "paper_url": "https://arxiv.org/html/2308.00454v1",
+  "paper_pdf_url": "https://arxiv.org/pdf/2308.00454v1",
+  "reference_repository_commit": "d4d72097c6698a3a95d0a957025f43d86d5127c7",
+  "scope": "Ten Table 4 classical regressors using the verified published Hilbert archive, plus the separately executed naive training-mean baseline. Train/validation only, manual single runs; exact historical reproduction is not claimed.",
+  "policy": {
+    "precedence": [
+      "explicit user constraints and frozen strict split",
+      "target paper explicit valid parameters",
+      "pinned official AP/dots/min code for unspecified parameters",
+      "explicitly recorded project-version defaults"
+    ],
+    "test_evaluation_allowed": false,
+    "test_gate": "No test evaluation before completion and freezing of both A reproduction and B improvements; training and validation only.",
+    "split_source": "artifacts/a0_20261022/split_manifest.json",
+    "reuse_legacy_stored_id_split": false,
+    "substitute_raw_flatten_or_pca": false,
+    "allow_silent_paper_code_conflict_resolution": false,
+    "runs": 5,
+    "runs_source": {
+      "url": "https://arxiv.org/html/2308.00454v1#S4.T4",
+      "section": "Table 4 caption"
+    },
+    "historical_run_seeds": null,
+    "seed_note": "The benchmark repeats five times without setting per-run seeds in its main path. Seed 42 appears only in separate tuning estimators. Project seeds must be fixed and identified as a reproducibility addition, not recovered paper seeds.",
+    "fit_validation_usage": "StandardRegressor_2D.fit ignores validX/validY; each estimator fits training data only; no early stopping.",
+    "neural_optimizer": null,
+    "solver_policy": "Use each pinned estimator fitting algorithm/default solver; these classical models do not use Adam or neural-network epochs.",
+    "automatic_grid_search_for_A": false,
+    "scaling": "None in the official AP benchmark call: try_models scale=False; optional StandardScaler exists but is not enabled.",
+    "pca": "No PCA in examined paper or pinned baseline path; do not introduce PCA into A without labeling a protocol departure.",
+    "registered_project_seeds": [
+      11,
+      22,
+      33,
+      44,
+      55
+    ],
+    "manual_run_required": true,
+    "global_pause_must_be_preserved": true
+  },
+  "feature_contract": {
+    "status": "ready_development_published_features",
+    "official_npz_filename": "Position_task_with_dots_synchronised_min_hilbert.npz",
+    "published_bandpass_hz": [
+      8,
+      13
+    ],
+    "published_filter_scope": "continuous EEG signals across the entire trial before Hilbert transform and event extraction",
+    "published_features": [
+      "phase",
+      "amplitude"
+    ],
+    "published_feature_order": null,
+    "official_wrapper_feature_count": 258,
+    "official_raw_code_eeg_channel_count": 129,
+    "paper_eeg_channel_count": 128,
+    "dimension_conflict": "Retain all 258 features in the published feature archive as the official classical wrapper does. The mapping of these features to channels/phase/amplitude is not proven; no guessed Cz-related feature is removed. This differs from the 128 raw channels used by neural models under paper-first precedence.",
+    "event_sampling": {
+      "samples_per_fixation": 1,
+      "start": "event latency at fixation onset",
+      "minimum_fixation_duration_samples": 500,
+      "task_block_on": "55",
+      "task_block_off": "56",
+      "labels": [
+        "avgpos_x",
+        "avgpos_y"
+      ]
+    },
+    "unknown": [
+      "Exact alpha-band filter implementation, order, transition bandwidth, phase/causality and padding/boundary handling",
+      "Exact recording/trial scope and Hilbert implementation details",
+      "Channel identity/order and amplitude/phase concatenation order for all 258 features",
+      "Actual software versions used for target-paper classical runs; official original-benchmark versions are documented separately"
+    ],
+    "rejected_substitutions": [
+      "Flatten raw 500x129 windows",
+      "PCA on raw windows",
+      "Hilbert transform on independently cut one-second windows without equivalence evidence",
+      "Unspecified arbitrary bandpass settings presented as the official transform"
+    ],
+    "citations": [
+      {
+        "url": "https://arxiv.org/html/2111.05100v2#S5.SS1",
+        "section": "5.1 Machine Learning"
+      },
+      {
+        "url": "https://github.com/ardkastrati/EEGEyeNet/blob/d4d72097c6698a3a95d0a957025f43d86d5127c7/config.py#L18",
+        "commit": "d4d72097c6698a3a95d0a957025f43d86d5127c7",
+        "path": "config.py",
+        "line": 18,
+        "end_line": 18
+      },
+      {
+        "url": "https://github.com/ardkastrati/EEGEyeNet/blob/d4d72097c6698a3a95d0a957025f43d86d5127c7/config.py#L44",
+        "commit": "d4d72097c6698a3a95d0a957025f43d86d5127c7",
+        "path": "config.py",
+        "line": 44,
+        "end_line": 44
+      },
+      {
+        "url": "https://github.com/ardkastrati/EEGEyeNet/blob/d4d72097c6698a3a95d0a957025f43d86d5127c7/StandardML_Models/StandardRegressor_2D.py#L60-L70",
+        "commit": "d4d72097c6698a3a95d0a957025f43d86d5127c7",
+        "path": "StandardML_Models/StandardRegressor_2D.py",
+        "line": 60,
+        "end_line": 70
+      },
+      {
+        "url": "https://github.com/ardkastrati/EEGEyeNet-DataPreparation/blob/3fd2f99af1d6fa62fc7fd7aa1577b411d5e8cb2d/tasks.py#L102-L127",
+        "commit": "3fd2f99af1d6fa62fc7fd7aa1577b411d5e8cb2d",
+        "path": "tasks.py",
+        "line": 102,
+        "end_line": 127
+      }
+    ],
+    "bounded_code_search": [
+      {
+        "repository": "ardkastrati/EEGEyeNet",
+        "commit": "d4d72097c6698a3a95d0a957025f43d86d5127c7",
+        "result": "Classical loaders and 258-feature estimators found; continuous Hilbert feature-generation implementation not found in inspected tree."
+      },
+      {
+        "repository": "ardkastrati/EEGEyeNet-DataPreparation",
+        "commit": "3fd2f99af1d6fa62fc7fd7aa1577b411d5e8cb2d",
+        "result": "Extracts one temporal sample from already Hilbert-transformed MAT recordings; does not construct the Hilbert features."
+      },
+      {
+        "repository": "ardkastrati/EEGEyeNet-DataAcquisition",
+        "commit": "b7989bd5b5f0f6ec2e2b7dd51fe12cbf3cd46906",
+        "result": "Acquisition/stimulus source tree; no Hilbert or feature preprocessing source located."
+      },
+      {
+        "repository": "ardkastrati/EEGEyeNet-Data",
+        "commit": "b5204246a4040596650fed92bd833d42a54af02a",
+        "result": "Tree contains only LICENSE and README.md."
+      }
+    ],
+    "author_confirmation": {
+      "url": "https://github.com/ardkastrati/EEGEyeNet/issues/1#issuecomment-1050282111",
+      "author": "ardkastrati",
+      "fact": "Official standard ML models use the prepared *_hilbert.npz files; author states they are available in the same benchmark download folder. This confirms required input representation, but is not verification of the current AP/min file or its row identity."
+    },
+    "preferred_resolution": "Completed: published archive downloaded and hash/CRC checked; all train/validation XY rows match at frozen raw indices and development subject-ID renumbering is bijective. Use the published features unchanged and retain explicit transform/ordering limitations.",
+    "official_archive_metadata": {
+      "name": "Position_task_with_dots_synchronised_min_hilbert.npz",
+      "osf_file_metadata_url": "https://api.osf.io/v2/files/bmrn9/",
+      "osf_node": "ktv7m",
+      "legacy_osf_download": "https://osf.io/download/bmrn9/",
+      "legacy_head_status": 404,
+      "drive_folder_url": "https://drive.google.com/drive/folders/1TH4pcFGFhZyEXyVd4psTH7lXFTERerxP",
+      "drive_view_url": "https://drive.google.com/file/d/1zGrKyMqvt1l5UutjLS3au3KNo4JUrxYf/view",
+      "drive_file_id": "1zGrKyMqvt1l5UutjLS3au3KNo4JUrxYf",
+      "size_bytes": 44817296,
+      "size_evidence": "Downloaded file byte count matches public metadata; ZIP CRC and SHA256 verified.",
+      "internal_shape_verified": true,
+      "internal_ids_verified": "development_only_bijective_renumbering",
+      "frozen_split_alignment_verified": "development_XY_by_index_and_subject_bijection_only",
+      "sha256": "299dab9884cf94fa627a76ab1c001276676722f3312ad217c72fa1b7fd3d6492",
+      "metadata_checked_date": "2026-10-22"
+    },
+    "archive_sha256": "299dab9884cf94fa627a76ab1c001276676722f3312ad217c72fa1b7fd3d6492",
+    "alignment_audit_sha256": "4f109a804e1f694949cbe1873d20f51a5fbd8ff104e16ddf9f65644c896f7446",
+    "alignment_audit_path": "artifacts/part_a_development/hilbert_audit.json",
+    "accepted_limitations": [
+      "Historical train/validation/test sample membership is unverified; use frozen subject-disjoint identity-only v2.",
+      "All 16802 development XY pairs match raw benchmark at the same indices; 24 feature subject IDs map bijectively to verified development physical subject IDs. This is alignment evidence, not independent EEG-feature identity proof.",
+      "The continuous-record Hilbert transform implementation and feature/channel ordering are not independently reproduced or verified. Published 258 features are used unchanged.",
+      "Modern explicitly pinned dependency defaults are used where valid paper parameters and official code do not specify a value; historical numerical/runtime equivalence is unverified.",
+      "The paper RMSE wording is ambiguous; coordinate RMSE, radial RMSE and mean Euclidean error are reported separately in pixels and millimeters."
+    ]
+  },
+  "metric_caveat": {
+    "paper_requested_metric": "RMSE in millimeters; pixel distances divided by 2",
+    "paper_formula_ambiguity": "Target paper does not explicitly disambiguate per-coordinate RMSE versus root mean squared 2D distance.",
+    "official_legacy_actual_metric": "mean(sqrt((pred_x-x)^2+(pred_y-y)^2)); benchmark passes scoring2, not its defined coordinate RMSE scoring function.",
+    "resolution": "Do not label mean Euclidean distance RMSE. Freeze explicitly named formulas for all models before final evaluation; no test scores are computed by this config.",
+    "citations": [
+      {
+        "url": "https://arxiv.org/html/2308.00454v1#S4.T4",
+        "section": "Table 4 caption"
+      },
+      {
+        "url": "https://github.com/ardkastrati/EEGEyeNet/blob/d4d72097c6698a3a95d0a957025f43d86d5127c7/benchmark.py#L120-L125",
+        "commit": "d4d72097c6698a3a95d0a957025f43d86d5127c7",
+        "path": "benchmark.py",
+        "line": 120,
+        "end_line": 125
+      }
+    ]
+  },
+  "models": [
+    {
+      "id": "knn",
+      "name": "KNN",
+      "estimator": "sklearn.neighbors.KNeighborsRegressor",
+      "status": "ready_development_published_features",
+      "selectable": true,
+      "required_hilbert_features": true,
+      "target_strategy": "two_independent_single_output_estimators",
+      "target_order": [
+        "x_px",
+        "y_px"
+      ],
+      "paper_hyperparameters": {
+        "leaf_size": 50
+      },
+      "paper_defaults_requested": false,
+      "paper_omits_model_hyperparameters": false,
+      "code_hyperparameters": {
+        "leaf_size": 10,
+        "n_neighbors": 50,
+        "n_jobs": -1
+      },
+      "code_fallback_hyperparameters": {
+        "n_neighbors": 50,
+        "n_jobs": -1
+      },
+      "effective_hyperparameters": {
+        "n_neighbors": 50,
+        "n_jobs": -1,
+        "leaf_size": 50
+      },
+      "invalid_paper_parameters_excluded": {},
+      "remaining_estimator_parameters": "Defaults of execution_runtime.package_versions, recorded in each run; the target paper historical runtime is not established.",
+      "conflicts": [
+        {
+          "parameter": "leaf_size",
+          "paper": 50,
+          "code": 10,
+          "resolution": "paper"
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://arxiv.org/html/2308.00454v1#A1",
+          "section": "Appendix A.1; Table 4"
+        },
+        {
+          "url": "https://github.com/ardkastrati/EEGEyeNet/blob/d4d72097c6698a3a95d0a957025f43d86d5127c7/hyperparameters.py#L147",
+          "commit": "d4d72097c6698a3a95d0a957025f43d86d5127c7",
+          "path": "hyperparameters.py",
+          "line": 147,
+          "end_line": 147
+        },
+        {
+          "url": "https://github.com/ardkastrati/EEGEyeNet/blob/d4d72097c6698a3a95d0a957025f43d86d5127c7/StandardML_Models/StandardRegressor_2D.py#L7-L70",
+          "commit": "d4d72097c6698a3a95d0a957025f43d86d5127c7",
+          "path": "StandardML_Models/StandardRegressor_2D.py",
+          "line": 7,
+          "end_line": 70
+        }
+      ]
+    },
+    {
+      "id": "rbf_svr",
+      "name": "RBF SVR",
+      "estimator": "sklearn.svm.SVR",
+      "status": "ready_development_published_features",
+      "selectable": true,
+      "required_hilbert_features": true,
+      "target_strategy": "two_independent_single_output_estimators",
+      "target_order": [
+        "x_px",
+        "y_px"
+      ],
+      "paper_hyperparameters": {
+        "C": 1,
+        "tol": 1e-05,
+        "gamma": 0.01
+      },
+      "paper_defaults_requested": false,
+      "paper_omits_model_hyperparameters": false,
+      "code_hyperparameters": {
+        "C": 100,
+        "gamma": 0.01,
+        "tol": 1e-05,
+        "max_iter": 1200
+      },
+      "code_fallback_hyperparameters": {
+        "max_iter": 1200
+      },
+      "effective_hyperparameters": {
+        "max_iter": 1200,
+        "C": 1,
+        "tol": 1e-05,
+        "gamma": 0.01
+      },
+      "invalid_paper_parameters_excluded": {},
+      "remaining_estimator_parameters": "Defaults of execution_runtime.package_versions, recorded in each run; the target paper historical runtime is not established.",
+      "conflicts": [
+        {
+          "parameter": "C",
+          "paper": 1,
+          "code": 100,
+          "resolution": "paper"
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://arxiv.org/html/2308.00454v1#A1",
+          "section": "Appendix A.1; Table 4"
+        },
+        {
+          "url": "https://github.com/ardkastrati/EEGEyeNet/blob/d4d72097c6698a3a95d0a957025f43d86d5127c7/hyperparameters.py#L152",
+          "commit": "d4d72097c6698a3a95d0a957025f43d86d5127c7",
+          "path": "hyperparameters.py",
+          "line": 152,
+          "end_line": 152
+        },
+        {
+          "url": "https://github.com/ardkastrati/EEGEyeNet/blob/d4d72097c6698a3a95d0a957025f43d86d5127c7/StandardML_Models/StandardRegressor_2D.py#L7-L70",
+          "commit": "d4d72097c6698a3a95d0a957025f43d86d5127c7",
+          "path": "StandardML_Models/StandardRegressor_2D.py",
+          "line": 7,
+          "end_line": 70
+        }
+      ]
+    },
+    {
+      "id": "linear_regression",
+      "name": "Linear Regression",
+      "estimator": "sklearn.linear_model.LinearRegression",
+      "status": "ready_development_published_features",
+      "selectable": true,
+      "required_hilbert_features": true,
+      "target_strategy": "two_independent_single_output_estimators",
+      "target_order": [
+        "x_px",
+        "y_px"
+      ],
+      "paper_hyperparameters": {},
+      "paper_defaults_requested": true,
+      "paper_omits_model_hyperparameters": false,
+      "code_hyperparameters": {
+        "n_jobs": -1
+      },
+      "code_fallback_hyperparameters": {},
+      "effective_hyperparameters": {},
+      "invalid_paper_parameters_excluded": {},
+      "remaining_estimator_parameters": "Defaults of execution_runtime.package_versions, recorded in each run; the target paper historical runtime is not established.",
+      "conflicts": [
+        {
+          "parameter": "defaults",
+          "paper": "all estimator defaults",
+          "code": {
+            "n_jobs": -1
+          },
+          "resolution": "paper defaults; parallel worker count may be recorded separately"
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://arxiv.org/html/2308.00454v1#A1",
+          "section": "Appendix A.1; Table 4"
+        },
+        {
+          "url": "https://github.com/ardkastrati/EEGEyeNet/blob/d4d72097c6698a3a95d0a957025f43d86d5127c7/hyperparameters.py#L148",
+          "commit": "d4d72097c6698a3a95d0a957025f43d86d5127c7",
+          "path": "hyperparameters.py",
+          "line": 148,
+          "end_line": 148
+        },
+        {
+          "url": "https://github.com/ardkastrati/EEGEyeNet/blob/d4d72097c6698a3a95d0a957025f43d86d5127c7/StandardML_Models/StandardRegressor_2D.py#L7-L70",
+          "commit": "d4d72097c6698a3a95d0a957025f43d86d5127c7",
+          "path": "StandardML_Models/StandardRegressor_2D.py",
+          "line": 7,
+          "end_line": 70
+        }
+      ]
+    },
+    {
+      "id": "ridge",
+      "name": "Ridge Regression",
+      "estimator": "sklearn.linear_model.Ridge",
+      "status": "ready_development_published_features",
+      "selectable": true,
+      "required_hilbert_features": true,
+      "target_strategy": "two_independent_single_output_estimators",
+      "target_order": [
+        "x_px",
+        "y_px"
+      ],
+      "paper_hyperparameters": {},
+      "paper_defaults_requested": false,
+      "paper_omits_model_hyperparameters": true,
+      "code_hyperparameters": {
+        "alpha": 10000,
+        "tol": 1e-05,
+        "max_iter": 1200
+      },
+      "code_fallback_hyperparameters": {
+        "alpha": 10000,
+        "tol": 1e-05,
+        "max_iter": 1200
+      },
+      "effective_hyperparameters": {
+        "alpha": 10000,
+        "tol": 1e-05,
+        "max_iter": 1200
+      },
+      "invalid_paper_parameters_excluded": {},
+      "remaining_estimator_parameters": "Defaults of execution_runtime.package_versions, recorded in each run; the target paper historical runtime is not established.",
+      "conflicts": [],
+      "citations": [
+        {
+          "url": "https://arxiv.org/html/2308.00454v1#A1",
+          "section": "Appendix A.1; Table 4"
+        },
+        {
+          "url": "https://github.com/ardkastrati/EEGEyeNet/blob/d4d72097c6698a3a95d0a957025f43d86d5127c7/hyperparameters.py#L149",
+          "commit": "d4d72097c6698a3a95d0a957025f43d86d5127c7",
+          "path": "hyperparameters.py",
+          "line": 149,
+          "end_line": 149
+        },
+        {
+          "url": "https://github.com/ardkastrati/EEGEyeNet/blob/d4d72097c6698a3a95d0a957025f43d86d5127c7/StandardML_Models/StandardRegressor_2D.py#L7-L70",
+          "commit": "d4d72097c6698a3a95d0a957025f43d86d5127c7",
+          "path": "StandardML_Models/StandardRegressor_2D.py",
+          "line": 7,
+          "end_line": 70
+        }
+      ]
+    },
+    {
+      "id": "lasso",
+      "name": "Lasso Regression",
+      "estimator": "sklearn.linear_model.Lasso",
+      "status": "ready_development_published_features",
+      "selectable": true,
+      "required_hilbert_features": true,
+      "target_strategy": "two_independent_single_output_estimators",
+      "target_order": [
+        "x_px",
+        "y_px"
+      ],
+      "paper_hyperparameters": {},
+      "paper_defaults_requested": true,
+      "paper_omits_model_hyperparameters": false,
+      "code_hyperparameters": {
+        "alpha": 1,
+        "tol": 1e-05,
+        "max_iter": 1200
+      },
+      "code_fallback_hyperparameters": {},
+      "effective_hyperparameters": {},
+      "invalid_paper_parameters_excluded": {},
+      "remaining_estimator_parameters": "Defaults of execution_runtime.package_versions, recorded in each run; the target paper historical runtime is not established.",
+      "conflicts": [
+        {
+          "parameter": "defaults",
+          "paper": "all estimator defaults for Absolute Position",
+          "code": {
+            "alpha": 1,
+            "tol": 1e-05,
+            "max_iter": 1200
+          },
+          "resolution": "paper defaults; original benchmark environment lists sklearn 0.24.1 but target-paper runtime version is unreported; do not silently copy code tolerances"
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://arxiv.org/html/2308.00454v1#A1",
+          "section": "Appendix A.1; Table 4"
+        },
+        {
+          "url": "https://github.com/ardkastrati/EEGEyeNet/blob/d4d72097c6698a3a95d0a957025f43d86d5127c7/hyperparameters.py#L150",
+          "commit": "d4d72097c6698a3a95d0a957025f43d86d5127c7",
+          "path": "hyperparameters.py",
+          "line": 150,
+          "end_line": 150
+        },
+        {
+          "url": "https://github.com/ardkastrati/EEGEyeNet/blob/d4d72097c6698a3a95d0a957025f43d86d5127c7/StandardML_Models/StandardRegressor_2D.py#L7-L70",
+          "commit": "d4d72097c6698a3a95d0a957025f43d86d5127c7",
+          "path": "StandardML_Models/StandardRegressor_2D.py",
+          "line": 7,
+          "end_line": 70
+        }
+      ]
+    },
+    {
+      "id": "elastic_net",
+      "name": "Elastic Net",
+      "estimator": "sklearn.linear_model.ElasticNet",
+      "status": "ready_development_published_features",
+      "selectable": true,
+      "required_hilbert_features": true,
+      "target_strategy": "two_independent_single_output_estimators",
+      "target_order": [
+        "x_px",
+        "y_px"
+      ],
+      "paper_hyperparameters": {
+        "alpha": 1,
+        "l1_ratio": 0.6,
+        "tol": 1e-05,
+        "gamma": 0.01
+      },
+      "paper_defaults_requested": false,
+      "paper_omits_model_hyperparameters": false,
+      "code_hyperparameters": {
+        "alpha": 1,
+        "l1_ratio": 0.6,
+        "tol": 1e-05,
+        "max_iter": 1200
+      },
+      "code_fallback_hyperparameters": {
+        "max_iter": 1200
+      },
+      "effective_hyperparameters": {
+        "max_iter": 1200,
+        "alpha": 1,
+        "l1_ratio": 0.6,
+        "tol": 1e-05
+      },
+      "invalid_paper_parameters_excluded": {
+        "gamma": 0.01
+      },
+      "remaining_estimator_parameters": "Defaults of execution_runtime.package_versions, recorded in each run; the target paper historical runtime is not established.",
+      "conflicts": [
+        {
+          "parameter": "gamma",
+          "paper": 0.01,
+          "code": "absent",
+          "resolution": "invalid for sklearn ElasticNet; retain as documented paper error but exclude from effective parameters"
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://arxiv.org/html/2308.00454v1#A1",
+          "section": "Appendix A.1; Table 4"
+        },
+        {
+          "url": "https://github.com/ardkastrati/EEGEyeNet/blob/d4d72097c6698a3a95d0a957025f43d86d5127c7/hyperparameters.py#L151",
+          "commit": "d4d72097c6698a3a95d0a957025f43d86d5127c7",
+          "path": "hyperparameters.py",
+          "line": 151,
+          "end_line": 151
+        },
+        {
+          "url": "https://github.com/ardkastrati/EEGEyeNet/blob/d4d72097c6698a3a95d0a957025f43d86d5127c7/StandardML_Models/StandardRegressor_2D.py#L7-L70",
+          "commit": "d4d72097c6698a3a95d0a957025f43d86d5127c7",
+          "path": "StandardML_Models/StandardRegressor_2D.py",
+          "line": 7,
+          "end_line": 70
+        }
+      ]
+    },
+    {
+      "id": "random_forest",
+      "name": "Random Forest",
+      "estimator": "sklearn.ensemble.RandomForestRegressor",
+      "status": "ready_development_published_features",
+      "selectable": true,
+      "required_hilbert_features": true,
+      "target_strategy": "two_independent_single_output_estimators",
+      "target_order": [
+        "x_px",
+        "y_px"
+      ],
+      "paper_hyperparameters": {
+        "max_depth": 50,
+        "n_estimators": 250
+      },
+      "paper_defaults_requested": false,
+      "paper_omits_model_hyperparameters": false,
+      "code_hyperparameters": {
+        "max_depth": 50,
+        "n_estimators": 250,
+        "n_jobs": -1
+      },
+      "code_fallback_hyperparameters": {
+        "n_jobs": -1
+      },
+      "effective_hyperparameters": {
+        "n_jobs": -1,
+        "max_depth": 50,
+        "n_estimators": 250
+      },
+      "invalid_paper_parameters_excluded": {},
+      "remaining_estimator_parameters": "Defaults of execution_runtime.package_versions, recorded in each run; the target paper historical runtime is not established.",
+      "conflicts": [],
+      "citations": [
+        {
+          "url": "https://arxiv.org/html/2308.00454v1#A1",
+          "section": "Appendix A.1; Table 4"
+        },
+        {
+          "url": "https://github.com/ardkastrati/EEGEyeNet/blob/d4d72097c6698a3a95d0a957025f43d86d5127c7/hyperparameters.py#L153",
+          "commit": "d4d72097c6698a3a95d0a957025f43d86d5127c7",
+          "path": "hyperparameters.py",
+          "line": 153,
+          "end_line": 153
+        },
+        {
+          "url": "https://github.com/ardkastrati/EEGEyeNet/blob/d4d72097c6698a3a95d0a957025f43d86d5127c7/StandardML_Models/StandardRegressor_2D.py#L7-L70",
+          "commit": "d4d72097c6698a3a95d0a957025f43d86d5127c7",
+          "path": "StandardML_Models/StandardRegressor_2D.py",
+          "line": 7,
+          "end_line": 70
+        }
+      ]
+    },
+    {
+      "id": "gradient_boost",
+      "name": "Gradient Boost",
+      "estimator": "sklearn.ensemble.GradientBoostingRegressor",
+      "status": "ready_development_published_features",
+      "selectable": true,
+      "required_hilbert_features": true,
+      "target_strategy": "two_independent_single_output_estimators",
+      "target_order": [
+        "x_px",
+        "y_px"
+      ],
+      "paper_hyperparameters": {},
+      "paper_defaults_requested": false,
+      "paper_omits_model_hyperparameters": true,
+      "code_hyperparameters": {
+        "learning_rate": 0.05,
+        "max_depth": 10,
+        "n_estimators": 100
+      },
+      "code_fallback_hyperparameters": {
+        "learning_rate": 0.05,
+        "max_depth": 10,
+        "n_estimators": 100
+      },
+      "effective_hyperparameters": {
+        "learning_rate": 0.05,
+        "max_depth": 10,
+        "n_estimators": 100
+      },
+      "invalid_paper_parameters_excluded": {},
+      "remaining_estimator_parameters": "Defaults of execution_runtime.package_versions, recorded in each run; the target paper historical runtime is not established.",
+      "conflicts": [],
+      "citations": [
+        {
+          "url": "https://arxiv.org/html/2308.00454v1#A1",
+          "section": "Appendix A.1; Table 4"
+        },
+        {
+          "url": "https://github.com/ardkastrati/EEGEyeNet/blob/d4d72097c6698a3a95d0a957025f43d86d5127c7/hyperparameters.py#L154",
+          "commit": "d4d72097c6698a3a95d0a957025f43d86d5127c7",
+          "path": "hyperparameters.py",
+          "line": 154,
+          "end_line": 154
+        },
+        {
+          "url": "https://github.com/ardkastrati/EEGEyeNet/blob/d4d72097c6698a3a95d0a957025f43d86d5127c7/StandardML_Models/StandardRegressor_2D.py#L7-L70",
+          "commit": "d4d72097c6698a3a95d0a957025f43d86d5127c7",
+          "path": "StandardML_Models/StandardRegressor_2D.py",
+          "line": 7,
+          "end_line": 70
+        }
+      ]
+    },
+    {
+      "id": "adaboost",
+      "name": "AdaBoost",
+      "estimator": "sklearn.ensemble.AdaBoostRegressor",
+      "status": "ready_development_published_features",
+      "selectable": true,
+      "required_hilbert_features": true,
+      "target_strategy": "two_independent_single_output_estimators",
+      "target_order": [
+        "x_px",
+        "y_px"
+      ],
+      "paper_hyperparameters": {
+        "learning_rate": 0.01,
+        "n_estimators": 50
+      },
+      "paper_defaults_requested": false,
+      "paper_omits_model_hyperparameters": false,
+      "code_hyperparameters": {
+        "learning_rate": 0.01,
+        "n_estimators": 50
+      },
+      "code_fallback_hyperparameters": {},
+      "effective_hyperparameters": {
+        "learning_rate": 0.01,
+        "n_estimators": 50
+      },
+      "invalid_paper_parameters_excluded": {},
+      "remaining_estimator_parameters": "Defaults of execution_runtime.package_versions, recorded in each run; the target paper historical runtime is not established.",
+      "conflicts": [],
+      "citations": [
+        {
+          "url": "https://arxiv.org/html/2308.00454v1#A1",
+          "section": "Appendix A.1; Table 4"
+        },
+        {
+          "url": "https://github.com/ardkastrati/EEGEyeNet/blob/d4d72097c6698a3a95d0a957025f43d86d5127c7/hyperparameters.py#L155",
+          "commit": "d4d72097c6698a3a95d0a957025f43d86d5127c7",
+          "path": "hyperparameters.py",
+          "line": 155,
+          "end_line": 155
+        },
+        {
+          "url": "https://github.com/ardkastrati/EEGEyeNet/blob/d4d72097c6698a3a95d0a957025f43d86d5127c7/StandardML_Models/StandardRegressor_2D.py#L7-L70",
+          "commit": "d4d72097c6698a3a95d0a957025f43d86d5127c7",
+          "path": "StandardML_Models/StandardRegressor_2D.py",
+          "line": 7,
+          "end_line": 70
+        }
+      ]
+    },
+    {
+      "id": "xgboost",
+      "name": "XGBoost",
+      "estimator": "xgboost.XGBRegressor",
+      "status": "ready_development_published_features",
+      "selectable": true,
+      "required_hilbert_features": true,
+      "target_strategy": "two_independent_single_output_estimators",
+      "target_order": [
+        "x_px",
+        "y_px"
+      ],
+      "paper_hyperparameters": {
+        "eta": 0.1,
+        "n_estimators": 250,
+        "max_depth": 10
+      },
+      "paper_defaults_requested": false,
+      "paper_omits_model_hyperparameters": false,
+      "code_hyperparameters": {
+        "eta": 0.1,
+        "max_depth": 10,
+        "n_estimators": 100
+      },
+      "code_fallback_hyperparameters": {},
+      "effective_hyperparameters": {
+        "eta": 0.1,
+        "n_estimators": 250,
+        "max_depth": 10
+      },
+      "invalid_paper_parameters_excluded": {},
+      "remaining_estimator_parameters": "Defaults of execution_runtime.package_versions, recorded in each run; the target paper historical runtime is not established.",
+      "conflicts": [
+        {
+          "parameter": "n_estimators",
+          "paper": 250,
+          "code": 100,
+          "resolution": "paper"
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://arxiv.org/html/2308.00454v1#A1",
+          "section": "Appendix A.1; Table 4"
+        },
+        {
+          "url": "https://github.com/ardkastrati/EEGEyeNet/blob/d4d72097c6698a3a95d0a957025f43d86d5127c7/hyperparameters.py#L156",
+          "commit": "d4d72097c6698a3a95d0a957025f43d86d5127c7",
+          "path": "hyperparameters.py",
+          "line": 156,
+          "end_line": 156
+        },
+        {
+          "url": "https://github.com/ardkastrati/EEGEyeNet/blob/d4d72097c6698a3a95d0a957025f43d86d5127c7/StandardML_Models/StandardRegressor_2D.py#L7-L70",
+          "commit": "d4d72097c6698a3a95d0a957025f43d86d5127c7",
+          "path": "StandardML_Models/StandardRegressor_2D.py",
+          "line": 7,
+          "end_line": 70
+        }
+      ]
+    }
+  ],
+  "naive_baseline": {
+    "id": "naive_guessing",
+    "name": "Naive Guessing",
+    "status": "specified",
+    "required_hilbert_features": false,
+    "estimator": "sklearn.dummy.DummyRegressor or identical direct training-label mean",
+    "effective_hyperparameters": {
+      "strategy": "mean"
+    },
+    "target_strategy": "independent training means for X and Y",
+    "fit_source": "frozen strict training labels only",
+    "validation_and_test_labels_used_to_fit": false,
+    "test_evaluation_allowed": false,
+    "citations": [
+      {
+        "url": "https://arxiv.org/html/2308.00454v1#S4.SS1",
+        "section": "4.1 Naive Guessing"
+      }
+    ]
+  },
+  "historical_tuning_reference": {
+    "enabled_for_A": false,
+    "search_spaces": {
+      "KNN": {
+        "n_neighbors": [
+          5,
+          10,
+          15,
+          25,
+          50,
+          75,
+          100
+        ],
+        "leaf_size": [
+          10,
+          20,
+          35,
+          50
+        ]
+      },
+      "LinearReg": {},
+      "Ridge": {
+        "alpha": [
+          0.001,
+          0.01,
+          0.1,
+          1,
+          10,
+          100,
+          1000,
+          10000
+        ]
+      },
+      "Lasso": {
+        "alpha": [
+          0.001,
+          0.01,
+          0.1,
+          1,
+          10,
+          100,
+          1000,
+          10000
+        ]
+      },
+      "ElasticNet": {
+        "alpha": [
+          0.001,
+          0.01,
+          0.1,
+          1,
+          10,
+          100,
+          1000,
+          10000
+        ],
+        "l1_ratio": [
+          0.01,
+          0.05,
+          0.1,
+          0.3,
+          0.6,
+          0.9
+        ]
+      },
+      "RBF_SVR": {
+        "C": [
+          0.1,
+          1,
+          10,
+          100
+        ],
+        "gamma": [
+          0.01,
+          0.1,
+          1,
+          10,
+          100
+        ]
+      },
+      "RFR": {
+        "n_estimators": [
+          10,
+          50,
+          100,
+          250
+        ],
+        "max_depth": [
+          5,
+          10,
+          50,
+          100,
+          500
+        ]
+      },
+      "GBR": {
+        "n_estimators": [
+          10,
+          50,
+          100
+        ],
+        "max_depth": [
+          5,
+          10,
+          15
+        ],
+        "learning_rate": [
+          0.01,
+          0.05,
+          0.1,
+          0.5
+        ]
+      },
+      "ABR": {
+        "n_estimators": [
+          10,
+          50,
+          100,
+          250
+        ],
+        "learning_rate": [
+          0.01,
+          0.05,
+          0.1,
+          0.5,
+          1
+        ]
+      },
+      "XGB": {
+        "n_estimators": [
+          10,
+          50,
+          100,
+          250
+        ],
+        "max_depth": [
+          5,
+          10,
+          15
+        ],
+        "eta": [
+          0.01,
+          0.05,
+          0.1,
+          0.5,
+          1
+        ]
+      }
+    },
+    "fold": "Single PredefinedSplit: -1=train, 0=validation; excluded test.",
+    "scoring": "GridSearchCV scoring unspecified; uses default estimator score (R-squared for these regressors).",
+    "refit": "GridSearchCV default refit=True fits the chosen estimator on all supplied train+validation rows; do not reuse that fitted object for validation reporting.",
+    "scale_default": false,
+    "tuning_seed": 42,
+    "seed_scope": "Tuning initializers for Ridge, Lasso, ElasticNet and tree/boosting estimators; not evidence of five benchmark run seeds.",
+    "citations": [
+      {
+        "url": "https://github.com/ardkastrati/EEGEyeNet/blob/d4d72097c6698a3a95d0a957025f43d86d5127c7/tuning/tuningML/sklearnregressor.py#L22-L90",
+        "commit": "d4d72097c6698a3a95d0a957025f43d86d5127c7",
+        "path": "tuning/tuningML/sklearnregressor.py",
+        "line": 22,
+        "end_line": 90
+      },
+      {
+        "url": "https://github.com/ardkastrati/EEGEyeNet/blob/d4d72097c6698a3a95d0a957025f43d86d5127c7/tuning/tuningML/ml_utils.py#L1-L40",
+        "commit": "d4d72097c6698a3a95d0a957025f43d86d5127c7",
+        "path": "tuning/tuningML/ml_utils.py",
+        "line": 1,
+        "end_line": 40
+      }
+    ]
+  },
+  "dependency_versions": {
+    "official_benchmark_environment": {
+      "python": "3.8.10",
+      "numpy": "1.17.4",
+      "scipy": "1.6.2",
+      "scikit_learn": "0.24.1",
+      "xgboost": null
+    },
+    "target_ViT2EEG_actual_classical_environment": null,
+    "reason": "An official full conda environment pins scikit-learn and numerical libraries; minimal requirements files do not. XGBoost was not found in that environment. This does not prove which environment was used to produce the target paper Table 4.",
+    "citations": [
+      {
+        "url": "https://github.com/ardkastrati/EEGEyeNet/blob/d4d72097c6698a3a95d0a957025f43d86d5127c7/eegeyenet_benchmark.yml#L143",
+        "commit": "d4d72097c6698a3a95d0a957025f43d86d5127c7",
+        "path": "eegeyenet_benchmark.yml",
+        "line": 143
+      },
+      {
+        "url": "https://github.com/ardkastrati/EEGEyeNet/blob/d4d72097c6698a3a95d0a957025f43d86d5127c7/eegeyenet_benchmark.yml#L157-L158",
+        "commit": "d4d72097c6698a3a95d0a957025f43d86d5127c7",
+        "path": "eegeyenet_benchmark.yml",
+        "line": 157,
+        "end_line": 158
+      }
+    ]
+  },
+  "reference_files": [
+    {
+      "local_path": "provenance/reference_sources/classical_research/benchmark.py",
+      "sha256": "e3775aa14afbd98b4afa807f56f1987f52e947be7c68a56b96c94ce4f487627f",
+      "bytes": 5722
+    },
+    {
+      "local_path": "provenance/reference_sources/classical_research/config.py",
+      "sha256": "4508267ac1d0cb290c388538d03e5d27fabb3787d538667b50d62e1a0bb4f28b",
+      "bytes": 4303
+    },
+    {
+      "local_path": "provenance/reference_sources/classical_research/data_preparation/preparation_config.py",
+      "sha256": "21ea2a144e7075795a69652809a77ec04202b0212baba636470d693af9427f96",
+      "bytes": 4779
+    },
+    {
+      "local_path": "provenance/reference_sources/classical_research/data_preparation/preparator.py",
+      "sha256": "4f35e025a0b0403f6f3a4cbcc40af3dc9ae469dda46cd646e865a9492f8f57a4",
+      "bytes": 12313
+    },
+    {
+      "local_path": "provenance/reference_sources/classical_research/data_preparation/tasks.py",
+      "sha256": "6035273f0192c3dc8651ef675934c414c1452bcb2ad5d80cb4a51fa5cfb45ff1",
+      "bytes": 12244
+    },
+    {
+      "local_path": "provenance/reference_sources/classical_research/general_requirements.txt",
+      "sha256": "b7db7e8c527603aa410a4020afc988a7b6089967b3a57e0bb09b0cbce9b16407",
+      "bytes": 34
+    },
+    {
+      "local_path": "provenance/reference_sources/classical_research/gitmodules.txt",
+      "sha256": "bbbe23b3944bc28f0b013e47cea33bd87e2e45f678b797c2ff9217454ab81e4b",
+      "bytes": 284
+    },
+    {
+      "local_path": "provenance/reference_sources/classical_research/hyperparameters.py",
+      "sha256": "d2da5a9ca6602551da501094cfb1b2b01ac3bda1ceabcb44176549deef3c54fe",
+      "bytes": 38101
+    },
+    {
+      "local_path": "provenance/reference_sources/classical_research/README.md",
+      "sha256": "de0c3c4cade4277cfe577481afa7d3c2aec2ec034c3f281785991fc36ca713b1",
+      "bytes": 5837
+    },
+    {
+      "local_path": "provenance/reference_sources/classical_research/standard_ml_requirements.txt",
+      "sha256": "db748bd3336600841baa6ff3124cfdc54677727dc9aca9392f4292ef08b17ac8",
+      "bytes": 7
+    },
+    {
+      "local_path": "provenance/reference_sources/classical_research/StandardML_Models/StandardRegressor_1D.py",
+      "sha256": "5fb2c96ae0418de0179e3f6fe79f47e5e151ab35db3a07a394b62efcb1d216e4",
+      "bytes": 2735
+    },
+    {
+      "local_path": "provenance/reference_sources/classical_research/StandardML_Models/StandardRegressor_2D.py",
+      "sha256": "7200f162820757d9c93aa82d36a2652b6b0aa7bc261242e0bc0cf913f6eca164",
+      "bytes": 4091
+    },
+    {
+      "local_path": "provenance/reference_sources/classical_research/tuning/tuningML/ml_utils.py",
+      "sha256": "41e52d60f8b0074890d9e12125ea4be053bf1b32e4f7f8a248d54dd725c9292f",
+      "bytes": 1452
+    },
+    {
+      "local_path": "provenance/reference_sources/classical_research/tuning/tuningML/sklearnregressor.py",
+      "sha256": "46168f5444629053e8aa432041587facb4c4da188f610e11c6c80c562ace4125",
+      "bytes": 4474
+    },
+    {
+      "local_path": "provenance/reference_sources/classical_research/utils/IOHelper.py",
+      "sha256": "f9c296dee0ac19e7c49ffce9bb1aa9a02fcc26136a267ca74ea8c93741779e1b",
+      "bytes": 848
+    },
+    {
+      "local_path": "provenance/reference_sources/classical_research/eegeyenet_benchmark.yml",
+      "sha256": "aaed84d927d609847b98ac6c9edd2cc073d83e4d57cc66ba544bc25766dca369",
+      "bytes": 6938
+    }
+  ],
+  "execution_runtime": {
+    "environment": ".venv",
+    "python_major_minor": [
+      3,
+      12
+    ],
+    "package_versions": {
+      "numpy": "2.5.2",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.0",
+      "xgboost": "3.4.0",
+      "threadpoolctl": "3.6.0"
+    },
+    "scaling": false,
+    "pca": false,
+    "device": "cpu",
+    "default_threads": 2,
+    "maximum_threads": 2,
+    "package_default_policy": "Use these pinned modern estimator defaults for parameters omitted by valid paper settings and pinned official source; save full get_params in each run. Historical environment equivalence is not claimed.",
+    "xgboost_eta_alias": "Map paper eta to sklearn API learning_rate with identical numeric value. This is an API alias, not a hyperparameter change.",
+    "randomness": "Registered project seeds set random_state when supported; deterministic estimators can produce identical five-run outcomes."
+  }
+}

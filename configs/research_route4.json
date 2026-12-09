@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "route": "route4",
+  "protocol_id": "research_routes_v1_route4",
+  "scope": "Experimental full-EEG multiscale temporal model with amplitude/proxy controls and conditional interaction. Hypothesis, not established SOTA or verified brain-source decomposition.",
+  "requires_completed_route": "route1",
+  "preprocessing": "train_rms",
+  "preprocessing_policy": "Uncentered per-channel scale fitted on at most 512 balanced training windows; retain temporal mean, all channels and 500 Hz. No per-subject calibration.",
+  "profiles": {
+    "screen": {"seeds": [11, 22], "max_epochs": 150, "patience": 10, "split": "inner"},
+    "cv": {"seeds": [11, 22], "max_epochs": 150, "patience": 10, "split": "group_cv"},
+    "full": {"seeds": [11, 22, 33, 44, 55], "max_epochs": 500, "patience": 10, "split": "original_development"}
+  },
+  "training": {"optimizer": "AdamW", "learning_rate": 0.0001, "weight_decay": 0.0005, "gradient_clip_norm": 5.0, "effective_batch_size": 64, "micro_batch_size": 8, "amp": true, "amp_dtype": "float16", "amp_init_scale": 128.0, "cpu_threads": 4, "num_workers": 0},
+  "model_defaults": {"width": 64, "embedding_dim": 128, "dropout": 0.1, "kernels": [31, 15, 7]},
+  "experiments": {
+    "temporal_backbone": {"variant": "backbone", "stage": 2},
+    "amplitude_bypass": {"variant": "amplitude", "stage": 3},
+    "concat_control": {"variant": "concat", "stage": 3},
+    "offset_control": {"variant": "offset", "stage": 4},
+    "conditional_gain": {"variant": "gain", "stage": 4},
+    "population_readout": {"variant": "population", "stage": 4}
+  },
+  "selection": {"mandatory_reference": "concat_control", "candidate_experiments": ["offset_control", "conditional_gain", "population_readout"], "metric": "mean_best_validation_mse_px2", "finalist_count": 2},
+  "population_head": {"grid_shape": [5, 5], "anchor_source": "Per-axis quantiles of current FIT measured gaze only", "quantiles": [0.05, 0.275, 0.5, 0.725, 0.95], "continuous_residual": true, "interpretation": "Learned spatial basis readout, not 25 stimulus classes and not calibrated uncertainty."},
+  "diagnostics": {"features": ["temporal_mean", "mean_std_rms", "low_frequency_band_means"], "ridge_alpha": 100.0, "alpha_tuned": false, "partition": "inner", "causal_claim": "None: predictive signal summaries do not identify ocular or cortical sources."},
+  "cv_policy": "Three deterministic original-training component folds; refit scales and anchors on each fit subset. Development evidence only.",
+  "reporting": {"checkpoint": "best_validation_mse", "primary_metric": "coordinate_rmse_mm", "secondary_metrics": ["mean_euclidean_mm", "radial_rmse_mm"], "sd_ddof": 0, "no_test": true},
+  "cooling_seconds": 0,
+  "implementation_status": "Prepared without executing code. Runtime and numerical validation must be explicitly requested later."
+}

@@ -1,0 +1,9 @@
+# Documentation of the already installed GPU environment; nothing installs on import.
+# Do NOT replace the CUDA torch installation with a CPU build.
+# Installations and downloads require a later explicit user instruction.
+torch==2.11.0+cu128
+numpy==2.5.2
+scipy==1.18.1
+transformers==4.40.2
+safetensors==0.8.0
+# Diagnostics use numpy linear algebra; sklearn is not needed by the new routes.

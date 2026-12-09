@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "model_config_path": "configs/c_generator_g4_training_v1.json",
+  "models_in_order": [
+    "g4"
+  ],
+  "seed": 20261104,
+  "batch_size": 4,
+  "validation_batch_size": 4,
+  "cpu_threads": 4,
+  "precision": "float16",
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "gradient_clip_norm": 1.0,
+  "amp_initial_scale": 128.0,
+  "amp_growth_interval": 1000000000,
+  "learning_rate_schedule": "constant",
+  "max_epochs": 100,
+  "min_epochs": 30,
+  "patience": 10,
+  "min_delta": 0.0,
+  "patience_counting": "reset through epoch 30; count epochs 31 onward against global best",
+  "monitor": "inner_validation_fixed_noise_velocity_mse",
+  "validation_seed": 20261105,
+  "shuffle_seed": 20261106,
+  "work_seconds": 3600,
+  "rest_seconds": 600,
+  "checkpoint_active_seconds": 300,
+  "quality": {
+    "epochs": [
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100
+    ],
+    "panel_count": 100,
+    "panel_seed": 20261107,
+    "sampling_seed": 20261108,
+    "sampling_steps": 100,
+    "sampler": "deterministic_DDIM_eta0_velocity_no_clipping",
+    "also_evaluate_terminal_and_best_denoising_checkpoint": true,
+    "purpose": "fixed small validation diagnostics; not full fidelity certification or downstream evaluation",
+    "automatic_scientific_checkpoint_selection": false
+  },
+  "scope": "One G4 training run; same frozen C data and velocity objective; no predictor or bulk generation",
+  "diffusion": {
+    "num_timesteps": 1000,
+    "schedule": "cosine",
+    "cosine_offset": 0.008,
+    "max_beta": 0.999,
+    "prediction": "velocity",
+    "loss": "unweighted_mean_squared_error",
+    "auxiliary_loss_weight": 0.0
+  },
+  "geometry": {
+    "path": "provenance/reference_sources/c_generator/GSN-HydroCel-128.sfp",
+    "sha256": "edd0bd8e690ed4ff6bbdafd73342c69d1ad39096c1ed7f0c76bd6dd997d767a2",
+    "interpretation": "Nominal MNE GSN-HydroCel-128 template; not participant-specific digitization",
+    "scale": "Dimensionless: divide coordinates by median positive pairwise electrode distance",
+    "channel_order": "E1 through E128; fiducials excluded; Cz omitted"
+  },
+  "models": {
+    "g4": {
+      "channels": 128,
+      "time_samples": 500,
+      "num_timesteps": 1000,
+      "width": 192,
+      "depth": 6,
+      "heads": 6,
+      "patch_size": 25,
+      "frequency_width": 64,
+      "frequency_tokens": 32,
+      "interaction_rank": 8,
+      "subject_bias_bound": 0.5,
+      "dropout": 0.0,
+      "use_geometry": true
+    }
+  }
+}

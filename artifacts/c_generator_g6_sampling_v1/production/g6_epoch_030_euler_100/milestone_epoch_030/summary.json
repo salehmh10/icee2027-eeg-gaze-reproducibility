@@ -1,0 +1,28 @@
+{
+  "bank": {
+    "completed_at_utc": "2026-11-13T19:52:02.389968+00:00",
+    "dtype": "float32",
+    "eeg_file": "eeg.npy",
+    "eeg_sha256": "0969d45716568d243384c4472894530b5bcab158e39e02541a37494dc4e62245",
+    "generation_seconds": 19381.03700000122,
+    "identity": {
+      "candidate": "g6_epoch_030_euler_100",
+      "signature": "1d79f79806954be9f5a90c0462ef3d9fd336725ad673d6300708539702a50757"
+    },
+    "samples": 13793,
+    "shape": [
+      13793,
+      128,
+      500
+    ],
+    "status": "completed",
+    "units": "original_archive_eeg_units"
+  },
+  "candidate": "g6_epoch_030_euler_100",
+  "epoch": 30,
+  "mode": "production",
+  "optimizer_updates": 0,
+  "output": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_generator_g6_sampling_v1\\production\\g6_epoch_030_euler_100\\milestone_epoch_030",
+  "signature": "1d79f79806954be9f5a90c0462ef3d9fd336725ad673d6300708539702a50757",
+  "status": "completed"
+}

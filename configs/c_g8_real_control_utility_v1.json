@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "new_jobs": 8,
+  "seed": 11,
+  "predictors": [
+    "pyramidal_cnn",
+    "sf_raw",
+    "tcnet_no_tcn",
+    "population_readout"
+  ],
+  "arms": [
+    {
+      "id": "real_only_r40",
+      "family": "real_only_r40",
+      "generator": null,
+      "real_count": 5517,
+      "synthetic_count": 0,
+      "total_count": 5517
+    },
+    {
+      "id": "real_only_r50",
+      "family": "real_only_r50",
+      "generator": null,
+      "real_count": 6897,
+      "synthetic_count": 0,
+      "total_count": 6897
+    }
+  ],
+  "output_root": "artifacts/c_g8_real_control_utility_v1",
+  "validation_samples": 3009,
+  "selection": "Exact real rows of the corresponding frozen G8-memory r40/r50 mixture; no replacement, padding, duplication or synthetic samples",
+  "training": "Same fresh seed11/settings/stopping/reporting as G8 mixtures; SF minimum30. No warm start from a trained EEG predictor.",
+  "frozen_inputs_sha256": {
+    "configs/c_g8_extended_ratio_utility_v1.json": "4ee3e840b3ad377b4690d702ed54e2c81dc8cd4d68e2f514a4f0481087a14d72",
+    "scripts/c_45_train_g8_extended_ratios.py": "e9be07be5390f0c27ade085af5d85537f1a72603a277ada497ec1300ec42df73",
+    "src/eeg_gaze/c_g8_extended_ratio_utility.py": "2bf2bb2b6db15e881153c2b6247b03f7b1ef89ec44ee4654f354cc1eb3f9d008",
+    "src/eeg_gaze/c_g8_extended_ratio_data.py": "1e349ad0b8eaa81ade4ac12c65502350e4525cf9fd42b5d9f886520b7e9d810a",
+    "src/eeg_gaze/c_g8_extended_ratio_training.py": "ac842aa9fd611dd3ababc6a406c876bdd296819a86cd4f34184ea73283aba524"
+  }
+}

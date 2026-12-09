@@ -1,0 +1,42 @@
+{
+  "artifact_sha256": {
+    "bank/bank.json": "f718765b7af8a969cfc111808776f7a7d06a8208e393d355fa4cac6964c103e4",
+    "bank/eeg.npy": "e1665e30882be6ffa84efaee15fe60c05a5b3025d981d59f9a89afe47697d2e2",
+    "bank/result.json": "6deec3bf924dc9389ec4c12970c3e02da394038687bc992512b69a1eae11ab52",
+    "conditions.json": "0f3dfd4aa3879e228a2c48856760685ea6423769937c3bc0ed58e12d01a88c14",
+    "conditions.npz": "69acfd3de84fabed5a30d17855b7a0fecd39dd5786a1e04709c19668e4c6d66b"
+  },
+  "automatic_winner_selection": false,
+  "bank": {
+    "completed_at_utc": "2026-11-16T18:41:55.999877+00:00",
+    "dtype": "float32",
+    "eeg_file": "eeg.npy",
+    "eeg_sha256": "e1665e30882be6ffa84efaee15fe60c05a5b3025d981d59f9a89afe47697d2e2",
+    "generation_seconds": 672.2000000000407,
+    "identity": {
+      "epoch": 32,
+      "signature": "15ebcd0102f7b5176efbf3f0547aaa631c0807d63d3ade0aaba0fa5990be9f82",
+      "variant": "g8_memory"
+    },
+    "samples": 500,
+    "shape": [
+      500,
+      128,
+      500
+    ],
+    "status": "completed",
+    "units": "original_archive_eeg_units"
+  },
+  "completed_at_utc": "2026-11-16T18:41:56.569068+00:00",
+  "count": 500,
+  "epoch": 32,
+  "metrics_evaluated": false,
+  "mode": "inner_validation_development",
+  "optimizer_updates": 0,
+  "output": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_generator_g8_sampling_v1\\validation\\g8_memory\\best_flow",
+  "real_statistics_used_as_condition": false,
+  "signature": "15ebcd0102f7b5176efbf3f0547aaa631c0807d63d3ade0aaba0fa5990be9f82",
+  "status": "completed",
+  "test_accessed": false,
+  "variant": "g8_memory"
+}

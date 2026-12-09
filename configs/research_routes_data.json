@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "archive_path": "D:/SHARIF/PROJECT/EEGEYENET DATA/Position_task_with_dots_synchronised_min.npz",
+  "archive_sha256": "d7cba573c392b1824003faca73bfb4ef09b460f3e5bc44e2ca75c9d9e2526dbd",
+  "split_dir": "artifacts/a0_20261022",
+  "validation_sha256": "4a0952999a0ea0b699b7f8b2af352f6125e45016aee5df432e170682110b5510",
+  "a0_protocol_id": "eegvit_subject_disjoint_identity_only_v2",
+  "train_subjects": ["EP10", "EP12", "EP14", "EP18", "EP23", "EP24", "EP26", "EP28", "EP35", "EP37", "EP39", "EP41", "EP46", "EP49", "EP54", "EP56", "EP57", "EP58", "EP59", "EP61"],
+  "validation_subjects": ["EP65", "EP72", "EP74", "EP82"],
+  "train_sample_count": 13793,
+  "validation_sample_count": 3009,
+  "channels": 128,
+  "samples": 500,
+  "sampling_hz": 500,
+  "pixels_per_mm": 2.0,
+  "inner_validation_subjects": ["EP10", "EP18", "EP23", "EP24"],
+  "cv_folds": 3,
+  "cv_assignment_seed": 20261025,
+  "subject_interpretation": "Published IDs; source components constrain splitting and are not proof of distinct biological people.",
+  "exact_paper_split_status": "unverified",
+  "test_policy": "No test loading, evaluation, selection or final-test stage is implemented."
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "samples_per_bank": 13793,
+  "batch_size": 4,
+  "sampling_steps": 100,
+  "initial_seed": 20261117,
+  "condition_seed": 20261118,
+  "precision": "float32",
+  "sampler": "flow_explicit_euler_noise_to_data_no_clipping",
+  "storage_units": "original_archive_eeg_units",
+  "training_steps": 0,
+  "candidates": [
+    {"model": "g5_response", "epoch": 74, "file": "best_flow.pt"},
+    {"model": "g5_base", "epoch": 82, "file": "best_flow.pt"},
+    {"model": "g5_base", "epoch": 40, "file": "milestone_epoch_040.pt"}
+  ],
+  "selection_rationale": {
+    "g5_response_74": "Primary balanced candidate from the completed 500-case validation: subject fidelity, gaze association and spectrum.",
+    "g5_base_82": "Conditioning-oriented base comparator; best flow validation loss, with a known amplitude weakness.",
+    "g5_base_40": "Spectrum-oriented base comparator; best pooled spectral error, with weaker mean/gaze association."
+  },
+  "condition_policy": "Copy the verified n13793 production conditions byte-for-byte, including row order, measured gaze, subject IDs and nominal-cell proportions. Never use the 500-case validation panel for production."
+}

@@ -1,0 +1,11 @@
+--- v4/main.tex
++++ v5/main.tex
+@@ -36,7 +36,7 @@
+ \begin{figure*}[t]
+ \centering
+ \includegraphics[width=\textwidth]{figures/architecture.pdf}
+-\caption{Overview of gaze-conditioned EEG generation. Separate gaze, identity and time inputs condition a velocity model with axial attention, spectral processing and latent memory. Starting from Gaussian noise, 100 Euler updates produce a one-second EEG window; the final signal is inverse-normalized. The architecture is simplified and the waveforms are schematic.}
++\caption{Gaze-conditioned EEG generation. The velocity model combines patch encoding, six axial Transformer blocks and overlap decoding. Spectral features enter blocks 2, 4 and 6; a 32-token memory of width 128 is inserted after block 3. Gaussian noise is transformed by 100 Euler updates, followed by inverse normalization. Gaze and identity remain fixed; memory is reset at each velocity evaluation. Waveforms are schematic.}
+ \label{fig:architecture}
+ \end{figure*}
+ 

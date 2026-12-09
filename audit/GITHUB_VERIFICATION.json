@@ -1,0 +1,8 @@
+{
+  "stage": "public export prepared; remote readback follows deployment",
+  "url": "https://github.com/salehmh10/icee2027-eeg-gaze-reproducibility",
+  "private_source_commit": "13dd9d932ca73d56a64a5d29618d1bf8c6cfb4c3",
+  "prior_private_ci": "success on Linux and Windows",
+  "new_public_ci": "pending",
+  "research_executed": false
+}

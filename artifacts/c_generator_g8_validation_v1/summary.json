@@ -1,0 +1,1108 @@
+{
+  "artifact_sha256": {
+    "comparison.csv": "ab3a71274f0c522fbb51c9d570e559f775a1ce0b4f1fa6bdfaca5737f4d878ab",
+    "comparison.json": "cecb91c0636434dfd70d334adda1e1af926d45c065dcc0e0bcc0a30a342c0822",
+    "g8_memory/features.json": "05cad24b219aeb4dadd1bc402052fab2ec3faeb3df2554a97bccdbbd445c0df5",
+    "g8_memory/features.npz": "9280d82ee3373924615e95c7e4f7c410a56a9aa75463ecad2d6f4a219965a9c7",
+    "g8_memory/report.json": "c4d36a0b9d9663f10f678ef5c01668de5063d024e283038547af80b249d3d95c",
+    "g8_spectral/features.json": "2cffcf217c56fbb5087ea5a8144f4ca08c29768b7104405e87b627fac91fb89b",
+    "g8_spectral/features.npz": "c912fe4f1adeac89e1fdb236a5a1a2256259564dc9bbbe76a9ab30369a79c08f",
+    "g8_spectral/report.json": "06f3975311b27286c00eebf3c6cee3ce2414ae5d9c4fee19941bdc8684bca020",
+    "g8_statistics/features.json": "237bd299ad4dcf13adde19e3cb51040b7eec31305fb0de201eacf2f83f824276",
+    "g8_statistics/features.npz": "01e8203bc0a7ac5165573300d8a50f061c5982cffd5e986e331195ce0a0e30d7",
+    "g8_statistics/report.json": "b0197062df1f1e4a16df718dca0871d23b5f405601242f96bee96d8abb6071ba"
+  },
+  "automatic_winner_selection": false,
+  "candidates": [
+    {
+      "checkpoint_sha256": "c72104c3d129089722598d9115a349c8b1e40c18fb2e5bed623bd11bc60c8610",
+      "epoch": 32,
+      "gaze_moments": {
+        "interpretation": "Within-person centered correlation, descriptive only; no predictor accuracy, causal claim or repeated-condition diversity.",
+        "mean": {
+          "compared_mean_absolute_correlation": 0.3270076844782879,
+          "correlation_mae": 0.04878384632048561,
+          "real_mean_absolute_correlation": 0.29879989011341646,
+          "valid_feature_axis_pairs": 256
+        },
+        "std": {
+          "compared_mean_absolute_correlation": 0.049780616587065896,
+          "correlation_mae": 0.050742793407978215,
+          "real_mean_absolute_correlation": 0.03980742578677589,
+          "valid_feature_axis_pairs": 256
+        },
+        "uses_compared_panels_own_measured_gaze": false
+      },
+      "generation_seconds": 633.588000000047,
+      "id": "g8_spectral_epoch_032_euler_100",
+      "metrics": {
+        "amplitude": {
+          "channel_mean_offset_mae_original_units": 0.5974680206610282,
+          "compared_mean_temporal_std": 5.459269736064598,
+          "mean_absolute_relative_channel_std_error": 0.06690254525035932,
+          "mean_channel_std_ratio": 0.9332814547815556,
+          "real_mean_temporal_std": 5.856788426527986,
+          "valid_reference_channels": 128
+        },
+        "automatic_checkpoint_selection": false,
+        "channel_correlation": {
+          "available": true,
+          "off_diagonal_mean_absolute_error": 0.018248557529800126,
+          "total_directed_pairs": 16256,
+          "valid_directed_pairs": 16256
+        },
+        "channel_count": 128,
+        "comparison_kind": "real_vs_generated",
+        "diversity": {
+          "global_standardized_log_band_variance_ratio": 0.5297753391161268,
+          "interpretation": "Across-window variation includes gaze variation; one sample per condition does not measure repeated-condition diversity.",
+          "within_subject_standardized_log_band_variance_ratio": 0.49726220542773536
+        },
+        "feature_schema_version": 1,
+        "gaze_association": {
+          "compared_mean_absolute_correlation": 0.041562491771153155,
+          "compared_strength_permutation_null": {
+            "null_mean": 0.035996547227312804,
+            "null_percentile_95": [
+              0.03101647151554953,
+              0.043224903885772985
+            ],
+            "p_value": 0.06,
+            "replicates": 199
+          },
+          "preservation_permutation_null": {
+            "null_mean": 0.050020749777721155,
+            "null_percentile_95": [
+              0.03980766123512883,
+              0.06349752298598489
+            ],
+            "p_value": 0.07,
+            "replicates": 199
+          },
+          "real_mean_absolute_correlation": 0.03480661758041733,
+          "real_strength_permutation_null": {
+            "null_mean": 0.03637781116196939,
+            "null_percentile_95": [
+              0.023136483814357324,
+              0.05963560791547638
+            ],
+            "p_value": 0.475,
+            "replicates": 199
+          },
+          "uses_compared_panels_own_measured_gaze": false,
+          "valid_compared_feature_axis_pairs": 1280,
+          "valid_reference_feature_axis_pairs": 1280,
+          "within_subject_feature_correlation_mae": 0.04199242062556387
+        },
+        "limitations": [
+          "Repeated development-panel metrics; no untouched-test evaluation or downstream accuracy.",
+          "Permutation p-values are descriptive, unadjusted across metrics/checkpoints; not selection thresholds.",
+          "Subject permutation assumes exchangeable identities; gaze permutation is within subject.",
+          "Bootstrap uses supplied conservative components when provided; grouping is not proof of biological identity.",
+          "Same-panel nearest-identity fraction is not held-out subject classification accuracy.",
+          "Bandpower/gaze association can reflect ocular contamination; no causal interpretation.",
+          "Welch resolution is 2 Hz; delta contains only the 2 Hz bin.",
+          "No arbitrary pairing of real and generated waveforms is scored."
+        ],
+        "permutation_seed": 20261112,
+        "sample_count": 500,
+        "spectral": {
+          "bandpower_floor": 2.4106924533843993e-12,
+          "bands": {
+            "alpha": {
+              "channel_mean_log_power_mae_db": 0.38828820796083324,
+              "compared_mean_power": 4.728464581196662,
+              "frequency_bins_hz": [
+                8.0,
+                10.0,
+                12.0
+              ],
+              "real_mean_power": 7.511520208504187
+            },
+            "beta": {
+              "channel_mean_log_power_mae_db": 0.35292958172147526,
+              "compared_mean_power": 3.576974386299029,
+              "frequency_bins_hz": [
+                14.0,
+                16.0,
+                18.0,
+                20.0,
+                22.0,
+                24.0,
+                26.0,
+                28.0
+              ],
+              "real_mean_power": 3.9161110730819018
+            },
+            "delta": {
+              "channel_mean_log_power_mae_db": 0.38386130483017367,
+              "compared_mean_power": 4.988361109451034,
+              "frequency_bins_hz": [
+                2.0
+              ],
+              "real_mean_power": 6.253310213899144
+            },
+            "gamma": {
+              "channel_mean_log_power_mae_db": 0.2473534336341522,
+              "compared_mean_power": 1.3592146612766374,
+              "frequency_bins_hz": [
+                30.0,
+                32.0,
+                34.0,
+                36.0,
+                38.0,
+                40.0,
+                42.0,
+                44.0
+              ],
+              "real_mean_power": 1.6917623308915226
+            },
+            "theta": {
+              "channel_mean_log_power_mae_db": 0.8078761103366296,
+              "compared_mean_power": 5.364112586504547,
+              "frequency_bins_hz": [
+                4.0,
+                6.0
+              ],
+              "real_mean_power": 5.24330498655565
+            }
+          },
+          "mean_psd_log_rmse_db": 1.3511101263030576,
+          "normalized_psd_shape_log_rmse_db": 1.0254923168433696,
+          "psd_floor": 1.2873118370771407e-13
+        },
+        "subject_cluster_bootstrap": {
+          "estimand": "macro-subject mean; paired cluster resampling with sum/count; reference scaling held fixed",
+          "independent_cluster_count": 18,
+          "macro_subject_amplitude_relative_error": {
+            "estimate": 0.12559452349094316,
+            "independent_cluster_count": 18,
+            "percentile_95": [
+              0.10803615177458442,
+              0.146126716207457
+            ],
+            "subjects": 20
+          },
+          "macro_subject_log_bandpower_mae_db": {
+            "estimate": 1.3726028073448144,
+            "independent_cluster_count": 18,
+            "percentile_95": [
+              1.1175597801924058,
+              1.7569737659018676
+            ],
+            "subjects": 20
+          },
+          "macro_subject_standardized_bandpower_rmse": {
+            "estimate": 0.32393494134004064,
+            "independent_cluster_count": 18,
+            "percentile_95": [
+              0.2697574934109074,
+              0.3962700169942571
+            ],
+            "subjects": 20
+          },
+          "replicates": 199,
+          "seed": 20261114,
+          "subject_count": 20,
+          "unit": "supplied identity component"
+        },
+        "subject_count": 20,
+        "subject_fingerprint": {
+          "identity_permutation_null": {
+            "null_mean": 0.7462178268506658,
+            "null_percentile_95": [
+              0.6357876493047907,
+              0.8202956835287263
+            ],
+            "p_value": 0.005,
+            "replicates": 199
+          },
+          "macro_standardized_rmse": 0.32393494134004064,
+          "mean_wrong_minus_correct_distance": 0.45190244779671784,
+          "real_feature_scale_floor_db": 0.05204812789011573,
+          "same_panel_strict_nearest_subject_fraction": 0.95
+        },
+        "subject_panel_counts": {
+          "0": 25,
+          "1": 25,
+          "10": 25,
+          "11": 25,
+          "12": 25,
+          "13": 25,
+          "14": 25,
+          "15": 25,
+          "16": 25,
+          "17": 25,
+          "18": 25,
+          "19": 25,
+          "2": 25,
+          "3": 25,
+          "4": 25,
+          "5": 25,
+          "6": 25,
+          "7": 25,
+          "8": 25,
+          "9": 25
+        }
+      },
+      "model": "g8_spectral",
+      "sampler": "Euler",
+      "steps": 100
+    },
+    {
+      "checkpoint_sha256": "6c9575cb9f93db53d1f802841d589be65e95aff5eaa4902154fb6e1fc4efd768",
+      "epoch": 32,
+      "gaze_moments": {
+        "interpretation": "Within-person centered correlation, descriptive only; no predictor accuracy, causal claim or repeated-condition diversity.",
+        "mean": {
+          "compared_mean_absolute_correlation": 0.3256443417122759,
+          "correlation_mae": 0.04824237326310984,
+          "real_mean_absolute_correlation": 0.29879989011341646,
+          "valid_feature_axis_pairs": 256
+        },
+        "std": {
+          "compared_mean_absolute_correlation": 0.04959244802667655,
+          "correlation_mae": 0.04963059914520694,
+          "real_mean_absolute_correlation": 0.03980742578677589,
+          "valid_feature_axis_pairs": 256
+        },
+        "uses_compared_panels_own_measured_gaze": false
+      },
+      "generation_seconds": 672.2000000000407,
+      "id": "g8_memory_epoch_032_euler_100",
+      "metrics": {
+        "amplitude": {
+          "channel_mean_offset_mae_original_units": 0.5348912922736117,
+          "compared_mean_temporal_std": 5.485141768156086,
+          "mean_absolute_relative_channel_std_error": 0.06294975227353727,
+          "mean_channel_std_ratio": 0.93715688921803,
+          "real_mean_temporal_std": 5.856788426527986,
+          "valid_reference_channels": 128
+        },
+        "automatic_checkpoint_selection": false,
+        "channel_correlation": {
+          "available": true,
+          "off_diagonal_mean_absolute_error": 0.017553887848320005,
+          "total_directed_pairs": 16256,
+          "valid_directed_pairs": 16256
+        },
+        "channel_count": 128,
+        "comparison_kind": "real_vs_generated",
+        "diversity": {
+          "global_standardized_log_band_variance_ratio": 0.5499149352212254,
+          "interpretation": "Across-window variation includes gaze variation; one sample per condition does not measure repeated-condition diversity.",
+          "within_subject_standardized_log_band_variance_ratio": 0.501380902179487
+        },
+        "feature_schema_version": 1,
+        "gaze_association": {
+          "compared_mean_absolute_correlation": 0.04146900717859357,
+          "compared_strength_permutation_null": {
+            "null_mean": 0.03603625835736597,
+            "null_percentile_95": [
+              0.031161085981901746,
+              0.04304517294958887
+            ],
+            "p_value": 0.06,
+            "replicates": 199
+          },
+          "preservation_permutation_null": {
+            "null_mean": 0.049992329043784596,
+            "null_percentile_95": [
+              0.040323590981953976,
+              0.06369294664279948
+            ],
+            "p_value": 0.09,
+            "replicates": 199
+          },
+          "real_mean_absolute_correlation": 0.03480661758041733,
+          "real_strength_permutation_null": {
+            "null_mean": 0.03637781116196939,
+            "null_percentile_95": [
+              0.023136483814357324,
+              0.05963560791547638
+            ],
+            "p_value": 0.475,
+            "replicates": 199
+          },
+          "uses_compared_panels_own_measured_gaze": false,
+          "valid_compared_feature_axis_pairs": 1280,
+          "valid_reference_feature_axis_pairs": 1280,
+          "within_subject_feature_correlation_mae": 0.04229982780322173
+        },
+        "limitations": [
+          "Repeated development-panel metrics; no untouched-test evaluation or downstream accuracy.",
+          "Permutation p-values are descriptive, unadjusted across metrics/checkpoints; not selection thresholds.",
+          "Subject permutation assumes exchangeable identities; gaze permutation is within subject.",
+          "Bootstrap uses supplied conservative components when provided; grouping is not proof of biological identity.",
+          "Same-panel nearest-identity fraction is not held-out subject classification accuracy.",
+          "Bandpower/gaze association can reflect ocular contamination; no causal interpretation.",
+          "Welch resolution is 2 Hz; delta contains only the 2 Hz bin.",
+          "No arbitrary pairing of real and generated waveforms is scored."
+        ],
+        "permutation_seed": 20261112,
+        "sample_count": 500,
+        "spectral": {
+          "bandpower_floor": 2.4106924533843993e-12,
+          "bands": {
+            "alpha": {
+              "channel_mean_log_power_mae_db": 0.387717495858452,
+              "compared_mean_power": 4.793754426358035,
+              "frequency_bins_hz": [
+                8.0,
+                10.0,
+                12.0
+              ],
+              "real_mean_power": 7.511520208504187
+            },
+            "beta": {
+              "channel_mean_log_power_mae_db": 0.3716346188944118,
+              "compared_mean_power": 3.64544801367959,
+              "frequency_bins_hz": [
+                14.0,
+                16.0,
+                18.0,
+                20.0,
+                22.0,
+                24.0,
+                26.0,
+                28.0
+              ],
+              "real_mean_power": 3.9161110730819018
+            },
+            "delta": {
+              "channel_mean_log_power_mae_db": 0.3720014095529267,
+              "compared_mean_power": 5.102351575256151,
+              "frequency_bins_hz": [
+                2.0
+              ],
+              "real_mean_power": 6.253310213899144
+            },
+            "gamma": {
+              "channel_mean_log_power_mae_db": 0.2554688884226838,
+              "compared_mean_power": 1.3965399164483825,
+              "frequency_bins_hz": [
+                30.0,
+                32.0,
+                34.0,
+                36.0,
+                38.0,
+                40.0,
+                42.0,
+                44.0
+              ],
+              "real_mean_power": 1.6917623308915226
+            },
+            "theta": {
+              "channel_mean_log_power_mae_db": 0.7904987264039758,
+              "compared_mean_power": 5.413804112547077,
+              "frequency_bins_hz": [
+                4.0,
+                6.0
+              ],
+              "real_mean_power": 5.24330498655565
+            }
+          },
+          "mean_psd_log_rmse_db": 1.310623904823902,
+          "normalized_psd_shape_log_rmse_db": 1.0278233831739958,
+          "psd_floor": 1.2873118370771407e-13
+        },
+        "subject_cluster_bootstrap": {
+          "estimand": "macro-subject mean; paired cluster resampling with sum/count; reference scaling held fixed",
+          "independent_cluster_count": 18,
+          "macro_subject_amplitude_relative_error": {
+            "estimate": 0.12350448274883052,
+            "independent_cluster_count": 18,
+            "percentile_95": [
+              0.10709799113568728,
+              0.1443588918004579
+            ],
+            "subjects": 20
+          },
+          "macro_subject_log_bandpower_mae_db": {
+            "estimate": 1.3313664514023675,
+            "independent_cluster_count": 18,
+            "percentile_95": [
+              1.121619062360678,
+              1.6455150864532582
+            ],
+            "subjects": 20
+          },
+          "macro_subject_standardized_bandpower_rmse": {
+            "estimate": 0.31553454678393283,
+            "independent_cluster_count": 18,
+            "percentile_95": [
+              0.26756952669662554,
+              0.37415036441312327
+            ],
+            "subjects": 20
+          },
+          "replicates": 199,
+          "seed": 20261114,
+          "subject_count": 20,
+          "unit": "supplied identity component"
+        },
+        "subject_count": 20,
+        "subject_fingerprint": {
+          "identity_permutation_null": {
+            "null_mean": 0.7533881851335749,
+            "null_percentile_95": [
+              0.6297128345898301,
+              0.8291563208654515
+            ],
+            "p_value": 0.005,
+            "replicates": 199
+          },
+          "macro_standardized_rmse": 0.31553454678393283,
+          "mean_wrong_minus_correct_distance": 0.4686457257691881,
+          "real_feature_scale_floor_db": 0.05204812789011573,
+          "same_panel_strict_nearest_subject_fraction": 0.95
+        },
+        "subject_panel_counts": {
+          "0": 25,
+          "1": 25,
+          "10": 25,
+          "11": 25,
+          "12": 25,
+          "13": 25,
+          "14": 25,
+          "15": 25,
+          "16": 25,
+          "17": 25,
+          "18": 25,
+          "19": 25,
+          "2": 25,
+          "3": 25,
+          "4": 25,
+          "5": 25,
+          "6": 25,
+          "7": 25,
+          "8": 25,
+          "9": 25
+        }
+      },
+      "model": "g8_memory",
+      "sampler": "Euler",
+      "steps": 100
+    },
+    {
+      "checkpoint_sha256": "932746c951899de9a88af7f0f37b7714e397ae3a6136b768c58327a5af33a1f6",
+      "epoch": 32,
+      "gaze_moments": {
+        "interpretation": "Within-person centered correlation, descriptive only; no predictor accuracy, causal claim or repeated-condition diversity.",
+        "mean": {
+          "compared_mean_absolute_correlation": 0.3245751224731332,
+          "correlation_mae": 0.04871556999517903,
+          "real_mean_absolute_correlation": 0.29879989011341646,
+          "valid_feature_axis_pairs": 256
+        },
+        "std": {
+          "compared_mean_absolute_correlation": 0.04366909814851561,
+          "correlation_mae": 0.054940940370146366,
+          "real_mean_absolute_correlation": 0.03980742578677589,
+          "valid_feature_axis_pairs": 256
+        },
+        "uses_compared_panels_own_measured_gaze": false
+      },
+      "generation_seconds": 719.7009999998845,
+      "id": "g8_statistics_epoch_032_euler_100",
+      "metrics": {
+        "amplitude": {
+          "channel_mean_offset_mae_original_units": 0.40575964042443424,
+          "compared_mean_temporal_std": 5.503237136204262,
+          "mean_absolute_relative_channel_std_error": 0.059013941774014034,
+          "mean_channel_std_ratio": 0.9412198733112132,
+          "real_mean_temporal_std": 5.856788426527986,
+          "valid_reference_channels": 128
+        },
+        "automatic_checkpoint_selection": false,
+        "channel_correlation": {
+          "available": true,
+          "off_diagonal_mean_absolute_error": 0.01918141591345111,
+          "total_directed_pairs": 16256,
+          "valid_directed_pairs": 16256
+        },
+        "channel_count": 128,
+        "comparison_kind": "real_vs_generated",
+        "diversity": {
+          "global_standardized_log_band_variance_ratio": 0.8119148760403089,
+          "interpretation": "Across-window variation includes gaze variation; one sample per condition does not measure repeated-condition diversity.",
+          "within_subject_standardized_log_band_variance_ratio": 0.4935319189758709
+        },
+        "feature_schema_version": 1,
+        "gaze_association": {
+          "compared_mean_absolute_correlation": 0.03667865824506863,
+          "compared_strength_permutation_null": {
+            "null_mean": 0.036226512557557634,
+            "null_percentile_95": [
+              0.0302493041493937,
+              0.04854405086767193
+            ],
+            "p_value": 0.365,
+            "replicates": 199
+          },
+          "preservation_permutation_null": {
+            "null_mean": 0.04946386236430491,
+            "null_percentile_95": [
+              0.038022228346522045,
+              0.06716626461024151
+            ],
+            "p_value": 0.32,
+            "replicates": 199
+          },
+          "real_mean_absolute_correlation": 0.03480661758041733,
+          "real_strength_permutation_null": {
+            "null_mean": 0.03637781116196939,
+            "null_percentile_95": [
+              0.023136483814357324,
+              0.05963560791547638
+            ],
+            "p_value": 0.475,
+            "replicates": 199
+          },
+          "uses_compared_panels_own_measured_gaze": false,
+          "valid_compared_feature_axis_pairs": 1280,
+          "valid_reference_feature_axis_pairs": 1280,
+          "within_subject_feature_correlation_mae": 0.04532447784837942
+        },
+        "limitations": [
+          "Repeated development-panel metrics; no untouched-test evaluation or downstream accuracy.",
+          "Permutation p-values are descriptive, unadjusted across metrics/checkpoints; not selection thresholds.",
+          "Subject permutation assumes exchangeable identities; gaze permutation is within subject.",
+          "Bootstrap uses supplied conservative components when provided; grouping is not proof of biological identity.",
+          "Same-panel nearest-identity fraction is not held-out subject classification accuracy.",
+          "Bandpower/gaze association can reflect ocular contamination; no causal interpretation.",
+          "Welch resolution is 2 Hz; delta contains only the 2 Hz bin.",
+          "No arbitrary pairing of real and generated waveforms is scored."
+        ],
+        "permutation_seed": 20261112,
+        "sample_count": 500,
+        "spectral": {
+          "bandpower_floor": 2.4106924533843993e-12,
+          "bands": {
+            "alpha": {
+              "channel_mean_log_power_mae_db": 0.4792888684962323,
+              "compared_mean_power": 5.3683301437063164,
+              "frequency_bins_hz": [
+                8.0,
+                10.0,
+                12.0
+              ],
+              "real_mean_power": 7.511520208504187
+            },
+            "beta": {
+              "channel_mean_log_power_mae_db": 0.34921613108478483,
+              "compared_mean_power": 3.7405496265449476,
+              "frequency_bins_hz": [
+                14.0,
+                16.0,
+                18.0,
+                20.0,
+                22.0,
+                24.0,
+                26.0,
+                28.0
+              ],
+              "real_mean_power": 3.9161110730819018
+            },
+            "delta": {
+              "channel_mean_log_power_mae_db": 0.27159970214360707,
+              "compared_mean_power": 5.157633201717774,
+              "frequency_bins_hz": [
+                2.0
+              ],
+              "real_mean_power": 6.253310213899144
+            },
+            "gamma": {
+              "channel_mean_log_power_mae_db": 0.33671204783063785,
+              "compared_mean_power": 1.3064017219219677,
+              "frequency_bins_hz": [
+                30.0,
+                32.0,
+                34.0,
+                36.0,
+                38.0,
+                40.0,
+                42.0,
+                44.0
+              ],
+              "real_mean_power": 1.6917623308915226
+            },
+            "theta": {
+              "channel_mean_log_power_mae_db": 0.6912606231803669,
+              "compared_mean_power": 5.891023154519338,
+              "frequency_bins_hz": [
+                4.0,
+                6.0
+              ],
+              "real_mean_power": 5.24330498655565
+            }
+          },
+          "mean_psd_log_rmse_db": 1.330272200068646,
+          "normalized_psd_shape_log_rmse_db": 1.0857416939651359,
+          "psd_floor": 1.2873118370771407e-13
+        },
+        "subject_cluster_bootstrap": {
+          "estimand": "macro-subject mean; paired cluster resampling with sum/count; reference scaling held fixed",
+          "independent_cluster_count": 18,
+          "macro_subject_amplitude_relative_error": {
+            "estimate": 0.15181655691901222,
+            "independent_cluster_count": 18,
+            "percentile_95": [
+              0.10662797231854806,
+              0.21506218736505886
+            ],
+            "subjects": 20
+          },
+          "macro_subject_log_bandpower_mae_db": {
+            "estimate": 1.3222814727808678,
+            "independent_cluster_count": 18,
+            "percentile_95": [
+              1.098859777637376,
+              1.604581827093504
+            ],
+            "subjects": 20
+          },
+          "macro_subject_standardized_bandpower_rmse": {
+            "estimate": 0.31444265361465085,
+            "independent_cluster_count": 18,
+            "percentile_95": [
+              0.2633176894223967,
+              0.3698176471456782
+            ],
+            "subjects": 20
+          },
+          "replicates": 199,
+          "seed": 20261114,
+          "subject_count": 20,
+          "unit": "supplied identity component"
+        },
+        "subject_count": 20,
+        "subject_fingerprint": {
+          "identity_permutation_null": {
+            "null_mean": 0.8244531996616793,
+            "null_percentile_95": [
+              0.6391167676241782,
+              0.9137640686893026
+            ],
+            "p_value": 0.005,
+            "replicates": 199
+          },
+          "macro_standardized_rmse": 0.31444265361465085,
+          "mean_wrong_minus_correct_distance": 0.5471452700242612,
+          "real_feature_scale_floor_db": 0.05204812789011573,
+          "same_panel_strict_nearest_subject_fraction": 0.95
+        },
+        "subject_panel_counts": {
+          "0": 25,
+          "1": 25,
+          "10": 25,
+          "11": 25,
+          "12": 25,
+          "13": 25,
+          "14": 25,
+          "15": 25,
+          "16": 25,
+          "17": 25,
+          "18": 25,
+          "19": 25,
+          "2": 25,
+          "3": 25,
+          "4": 25,
+          "5": 25,
+          "6": 25,
+          "7": 25,
+          "8": 25,
+          "9": 25
+        }
+      },
+      "model": "g8_statistics",
+      "sampler": "Euler",
+      "steps": 100
+    }
+  ],
+  "comparison": [
+    {
+      "amplitude_error_percent": 4.288111016853288,
+      "amplitude_gaze_correlation_mae": 0.052500932220081245,
+      "bandpower_gaze_correlation_mae": 0.031999619783643705,
+      "channel_correlation_mae": 0.013385327349321933,
+      "epoch": null,
+      "historical_result_reused": true,
+      "id": "real_vs_real",
+      "identity_nearest_percent": 100.0,
+      "model": "real",
+      "psd_rmse_db": 1.1848651939620758,
+      "sampler": null,
+      "signed_mean_gaze_correlation_mae": 0.04944286273148974,
+      "steps": null,
+      "subject_feature_rmse": 0.19296312374684557,
+      "within_subject_variance_ratio": 1.0693543593030579
+    },
+    {
+      "amplitude_error_percent": 51.24475041962203,
+      "amplitude_gaze_correlation_mae": 0.0774336992349338,
+      "bandpower_gaze_correlation_mae": 0.0479753713191452,
+      "channel_correlation_mae": 0.1926338282769229,
+      "epoch": 100,
+      "historical_result_reused": true,
+      "id": "g1_epoch_100_ddim_100",
+      "identity_nearest_percent": 25.0,
+      "model": "g1",
+      "psd_rmse_db": 3.5408010673000048,
+      "sampler": "DDIM",
+      "signed_mean_gaze_correlation_mae": 0.11364271684426067,
+      "steps": 100,
+      "subject_feature_rmse": 0.9061894803876939,
+      "within_subject_variance_ratio": 0.29680086691525936
+    },
+    {
+      "amplitude_error_percent": 46.002342909183405,
+      "amplitude_gaze_correlation_mae": 0.08214740584441002,
+      "bandpower_gaze_correlation_mae": 0.054699957986341016,
+      "channel_correlation_mae": 0.21131205848960574,
+      "epoch": 99,
+      "historical_result_reused": true,
+      "id": "g2_epoch_099_ddim_100",
+      "identity_nearest_percent": 25.0,
+      "model": "g2",
+      "psd_rmse_db": 3.3793444501463723,
+      "sampler": "DDIM",
+      "signed_mean_gaze_correlation_mae": 0.16243294400233255,
+      "steps": 100,
+      "subject_feature_rmse": 0.8426041610056589,
+      "within_subject_variance_ratio": 0.2906017778993876
+    },
+    {
+      "amplitude_error_percent": 5.773109072267695,
+      "amplitude_gaze_correlation_mae": 0.05476271639769226,
+      "bandpower_gaze_correlation_mae": 0.046555132859073464,
+      "channel_correlation_mae": 0.019972445490096826,
+      "epoch": 60,
+      "historical_result_reused": true,
+      "id": "g3_epoch_060_ddim_250",
+      "identity_nearest_percent": 90.0,
+      "model": "g3",
+      "psd_rmse_db": 1.4314043552974383,
+      "sampler": "DDIM",
+      "signed_mean_gaze_correlation_mae": 0.09935089948871997,
+      "steps": 250,
+      "subject_feature_rmse": 0.34038500208308997,
+      "within_subject_variance_ratio": 0.5004013423885126
+    },
+    {
+      "amplitude_error_percent": 6.41259508707471,
+      "amplitude_gaze_correlation_mae": 0.044896389598031175,
+      "bandpower_gaze_correlation_mae": 0.03969262058034499,
+      "channel_correlation_mae": 0.024221618333308777,
+      "epoch": 37,
+      "historical_result_reused": true,
+      "id": "g4_epoch_037_ddim_250",
+      "identity_nearest_percent": 80.0,
+      "model": "g4",
+      "psd_rmse_db": 1.2985340499547369,
+      "sampler": "DDIM",
+      "signed_mean_gaze_correlation_mae": 0.2097489814605364,
+      "steps": 250,
+      "subject_feature_rmse": 0.3825790201536419,
+      "within_subject_variance_ratio": 0.5790688652975211
+    },
+    {
+      "amplitude_error_percent": 6.702838188010454,
+      "amplitude_gaze_correlation_mae": 0.06647356609455227,
+      "bandpower_gaze_correlation_mae": 0.05073762481044304,
+      "channel_correlation_mae": 0.025419962536999522,
+      "epoch": 40,
+      "historical_result_reused": true,
+      "id": "g5_base_epoch_040_euler_100",
+      "identity_nearest_percent": 80.0,
+      "model": "g5_base",
+      "psd_rmse_db": 1.246350122382886,
+      "sampler": "Euler",
+      "signed_mean_gaze_correlation_mae": 0.2234092568262777,
+      "steps": 100,
+      "subject_feature_rmse": 0.3678912703606281,
+      "within_subject_variance_ratio": 0.45599842530949414
+    },
+    {
+      "amplitude_error_percent": 21.08803533643023,
+      "amplitude_gaze_correlation_mae": 0.05224128673728537,
+      "bandpower_gaze_correlation_mae": 0.0427195555684616,
+      "channel_correlation_mae": 0.02854867660070378,
+      "epoch": 82,
+      "historical_result_reused": true,
+      "id": "g5_base_epoch_082_euler_100",
+      "identity_nearest_percent": 95.0,
+      "model": "g5_base",
+      "psd_rmse_db": 1.7439720622730734,
+      "sampler": "Euler",
+      "signed_mean_gaze_correlation_mae": 0.06651642207735164,
+      "steps": 100,
+      "subject_feature_rmse": 0.3603595130618098,
+      "within_subject_variance_ratio": 0.49919960492415366
+    },
+    {
+      "amplitude_error_percent": 16.031468772734385,
+      "amplitude_gaze_correlation_mae": 0.04596033467715069,
+      "bandpower_gaze_correlation_mae": 0.04582055343000868,
+      "channel_correlation_mae": 0.026528108919976173,
+      "epoch": 92,
+      "historical_result_reused": true,
+      "id": "g5_base_epoch_092_euler_100",
+      "identity_nearest_percent": 60.0,
+      "model": "g5_base",
+      "psd_rmse_db": 2.427230781239925,
+      "sampler": "Euler",
+      "signed_mean_gaze_correlation_mae": 0.06575403126155105,
+      "steps": 100,
+      "subject_feature_rmse": 0.473038338876577,
+      "within_subject_variance_ratio": 0.4398375098030438
+    },
+    {
+      "amplitude_error_percent": 8.783958149554982,
+      "amplitude_gaze_correlation_mae": 0.06029226052851293,
+      "bandpower_gaze_correlation_mae": 0.05087037211150754,
+      "channel_correlation_mae": 0.02611345339112444,
+      "epoch": 40,
+      "historical_result_reused": true,
+      "id": "g5_response_epoch_040_euler_100",
+      "identity_nearest_percent": 85.0,
+      "model": "g5_response",
+      "psd_rmse_db": 1.4068308662869864,
+      "sampler": "Euler",
+      "signed_mean_gaze_correlation_mae": 0.08689789914077435,
+      "steps": 100,
+      "subject_feature_rmse": 0.3738567853006681,
+      "within_subject_variance_ratio": 0.41950049499289144
+    },
+    {
+      "amplitude_error_percent": 23.488003587268306,
+      "amplitude_gaze_correlation_mae": 0.06617377877753514,
+      "bandpower_gaze_correlation_mae": 0.04678275801938684,
+      "channel_correlation_mae": 0.027708817976319463,
+      "epoch": 60,
+      "historical_result_reused": true,
+      "id": "g5_response_epoch_060_euler_100",
+      "identity_nearest_percent": 70.0,
+      "model": "g5_response",
+      "psd_rmse_db": 2.291152449603202,
+      "sampler": "Euler",
+      "signed_mean_gaze_correlation_mae": 0.11893772117492088,
+      "steps": 100,
+      "subject_feature_rmse": 0.376406281236823,
+      "within_subject_variance_ratio": 0.39513047877769697
+    },
+    {
+      "amplitude_error_percent": 9.403584836891948,
+      "amplitude_gaze_correlation_mae": 0.0447091423366118,
+      "bandpower_gaze_correlation_mae": 0.042937879775110724,
+      "channel_correlation_mae": 0.02626270706147347,
+      "epoch": 74,
+      "historical_result_reused": true,
+      "id": "g5_response_epoch_074_euler_100",
+      "identity_nearest_percent": 95.0,
+      "model": "g5_response",
+      "psd_rmse_db": 1.3087102323432624,
+      "sampler": "Euler",
+      "signed_mean_gaze_correlation_mae": 0.07725783562791687,
+      "steps": 100,
+      "subject_feature_rmse": 0.29522006621907215,
+      "within_subject_variance_ratio": 0.4862386282503705
+    },
+    {
+      "amplitude_error_percent": 5.705455270315526,
+      "amplitude_gaze_correlation_mae": 0.04788675544070551,
+      "bandpower_gaze_correlation_mae": 0.045960819636127734,
+      "channel_correlation_mae": 0.02395540391864429,
+      "epoch": 30,
+      "historical_result_reused": true,
+      "id": "g6_epoch_030_euler_100",
+      "identity_nearest_percent": 95.0,
+      "model": "g6",
+      "psd_rmse_db": 1.4701569877512692,
+      "sampler": "Euler",
+      "signed_mean_gaze_correlation_mae": 0.05819528031888833,
+      "steps": 100,
+      "subject_feature_rmse": 0.3585987560786981,
+      "within_subject_variance_ratio": 0.5082426571591364
+    },
+    {
+      "amplitude_error_percent": 5.889063040113562,
+      "amplitude_gaze_correlation_mae": 0.06371098085540493,
+      "bandpower_gaze_correlation_mae": 0.052656347091974184,
+      "channel_correlation_mae": 0.02976432781782058,
+      "epoch": 48,
+      "historical_result_reused": true,
+      "id": "g6_epoch_048_euler_100",
+      "identity_nearest_percent": 95.0,
+      "model": "g6",
+      "psd_rmse_db": 1.2396176948714466,
+      "sampler": "Euler",
+      "signed_mean_gaze_correlation_mae": 0.059897129964000755,
+      "steps": 100,
+      "subject_feature_rmse": 0.3235300186655899,
+      "within_subject_variance_ratio": 0.45157486261428126
+    },
+    {
+      "amplitude_error_percent": 7.5103925382043375,
+      "amplitude_gaze_correlation_mae": 0.05257858010210535,
+      "bandpower_gaze_correlation_mae": 0.05259636107113812,
+      "channel_correlation_mae": 0.026215053506817194,
+      "epoch": 58,
+      "historical_result_reused": true,
+      "id": "g6_epoch_058_euler_100",
+      "identity_nearest_percent": 90.0,
+      "model": "g6",
+      "psd_rmse_db": 1.2804127338215272,
+      "sampler": "Euler",
+      "signed_mean_gaze_correlation_mae": 0.06640889997843219,
+      "steps": 100,
+      "subject_feature_rmse": 0.3530336017145133,
+      "within_subject_variance_ratio": 0.43849983729940856
+    },
+    {
+      "amplitude_error_percent": 50.52062550800272,
+      "amplitude_gaze_correlation_mae": 0.12112273817034705,
+      "bandpower_gaze_correlation_mae": 0.06031863988083293,
+      "channel_correlation_mae": 0.2021607584529735,
+      "epoch": 99,
+      "historical_result_reused": true,
+      "id": "g7_epoch_099_ddim_250",
+      "identity_nearest_percent": 25.0,
+      "model": "g7",
+      "psd_rmse_db": 3.479725378724992,
+      "sampler": "DDIM",
+      "signed_mean_gaze_correlation_mae": 0.12243926101625166,
+      "steps": 250,
+      "subject_feature_rmse": 0.8636602349963838,
+      "within_subject_variance_ratio": 0.29802536398023316
+    },
+    {
+      "amplitude_error_percent": 53.77782151928117,
+      "amplitude_gaze_correlation_mae": 0.09056443546831369,
+      "bandpower_gaze_correlation_mae": 0.05472093302102356,
+      "channel_correlation_mae": 0.1868396161369298,
+      "epoch": 100,
+      "historical_result_reused": true,
+      "id": "g7_epoch_100_ddim_250",
+      "identity_nearest_percent": 25.0,
+      "model": "g7",
+      "psd_rmse_db": 3.5652907880562963,
+      "sampler": "DDIM",
+      "signed_mean_gaze_correlation_mae": 0.10072268408756829,
+      "steps": 250,
+      "subject_feature_rmse": 0.8983606813814884,
+      "within_subject_variance_ratio": 0.3081482204204775
+    },
+    {
+      "amplitude_error_percent": 67.68492500373111,
+      "amplitude_gaze_correlation_mae": 0.07831418567066281,
+      "bandpower_gaze_correlation_mae": 0.05144187510138452,
+      "channel_correlation_mae": 0.17541647289628673,
+      "epoch": 80,
+      "historical_result_reused": true,
+      "id": "g7_epoch_080_ddim_250",
+      "identity_nearest_percent": 20.0,
+      "model": "g7",
+      "psd_rmse_db": 4.1695063154413585,
+      "sampler": "DDIM",
+      "signed_mean_gaze_correlation_mae": 0.11599901962443762,
+      "steps": 250,
+      "subject_feature_rmse": 0.9769720800018102,
+      "within_subject_variance_ratio": 0.40397054487527717
+    },
+    {
+      "amplitude_error_percent": 53.41766052714178,
+      "amplitude_gaze_correlation_mae": 0.0734193439547875,
+      "bandpower_gaze_correlation_mae": 0.04914841596579926,
+      "channel_correlation_mae": 0.1924189056476401,
+      "epoch": 20,
+      "historical_result_reused": true,
+      "id": "g7_control_additional020_ddim250",
+      "identity_nearest_percent": 30.0,
+      "model": "g7_control",
+      "psd_rmse_db": 3.4666915911189244,
+      "sampler": "DDIM",
+      "signed_mean_gaze_correlation_mae": 0.08473569761484345,
+      "steps": 250,
+      "subject_feature_rmse": 0.8558704920022292,
+      "within_subject_variance_ratio": 0.3243579514001608
+    },
+    {
+      "amplitude_error_percent": 53.092544669279526,
+      "amplitude_gaze_correlation_mae": 0.0715044456739796,
+      "bandpower_gaze_correlation_mae": 0.047558285191927695,
+      "channel_correlation_mae": 0.1921225957062961,
+      "epoch": 20,
+      "historical_result_reused": true,
+      "id": "g7_spectral_spatial_additional020_ddim250",
+      "identity_nearest_percent": 30.0,
+      "model": "g7_spectral_spatial",
+      "psd_rmse_db": 3.4243916042064346,
+      "sampler": "DDIM",
+      "signed_mean_gaze_correlation_mae": 0.08639550559989263,
+      "steps": 250,
+      "subject_feature_rmse": 0.8485206463068833,
+      "within_subject_variance_ratio": 0.320133877778173
+    },
+    {
+      "amplitude_error_percent": 6.690254525035932,
+      "amplitude_gaze_correlation_mae": 0.050742793407978215,
+      "bandpower_gaze_correlation_mae": 0.04199242062556387,
+      "channel_correlation_mae": 0.018248557529800126,
+      "epoch": 32,
+      "historical_result_reused": false,
+      "id": "g8_spectral_epoch_032_euler_100",
+      "identity_nearest_percent": 95.0,
+      "model": "g8_spectral",
+      "psd_rmse_db": 1.3511101263030576,
+      "sampler": "Euler",
+      "signed_mean_gaze_correlation_mae": 0.04878384632048561,
+      "steps": 100,
+      "subject_feature_rmse": 0.32393494134004064,
+      "within_subject_variance_ratio": 0.49726220542773536
+    },
+    {
+      "amplitude_error_percent": 6.294975227353728,
+      "amplitude_gaze_correlation_mae": 0.04963059914520694,
+      "bandpower_gaze_correlation_mae": 0.04229982780322173,
+      "channel_correlation_mae": 0.017553887848320005,
+      "epoch": 32,
+      "historical_result_reused": false,
+      "id": "g8_memory_epoch_032_euler_100",
+      "identity_nearest_percent": 95.0,
+      "model": "g8_memory",
+      "psd_rmse_db": 1.310623904823902,
+      "sampler": "Euler",
+      "signed_mean_gaze_correlation_mae": 0.04824237326310984,
+      "steps": 100,
+      "subject_feature_rmse": 0.31553454678393283,
+      "within_subject_variance_ratio": 0.501380902179487
+    },
+    {
+      "amplitude_error_percent": 5.901394177401404,
+      "amplitude_gaze_correlation_mae": 0.054940940370146366,
+      "bandpower_gaze_correlation_mae": 0.04532447784837942,
+      "channel_correlation_mae": 0.01918141591345111,
+      "epoch": 32,
+      "historical_result_reused": false,
+      "id": "g8_statistics_epoch_032_euler_100",
+      "identity_nearest_percent": 95.0,
+      "model": "g8_statistics",
+      "psd_rmse_db": 1.330272200068646,
+      "sampler": "Euler",
+      "signed_mean_gaze_correlation_mae": 0.04871556999517903,
+      "steps": 100,
+      "subject_feature_rmse": 0.31444265361465085,
+      "within_subject_variance_ratio": 0.4935319189758709
+    }
+  ],
+  "completed_at_utc": "2026-11-16T19:00:37.379321+00:00",
+  "generated_signals": 0,
+  "panel_count": 500,
+  "predictor_consistency_evaluated": false,
+  "signature": "b063464a5bbfd798a2a600b3c0dfc89a99a37b2c3bd8149dbe2cc31db0850ba1",
+  "status": "completed",
+  "subject_count": 20,
+  "test_accessed": false,
+  "training_steps": 0
+}

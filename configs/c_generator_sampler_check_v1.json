@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "model": "g3",
+  "epoch": 60,
+  "panel_count": 500,
+  "baseline_steps": 100,
+  "comparison_steps": 250,
+  "replay_count": 4,
+  "paired_bootstrap": 1999,
+  "paired_seed": 20261113,
+  "training_steps": 0,
+  "rest_seconds": 0,
+  "purpose": "Paired inference-only sampler sensitivity check; reuse the frozen full 500-row validation panel and the cached 100-step bank."
+}

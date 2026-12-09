@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "protocol_id": "c_population_readout_thirteen_arms_v1",
+  "seed": 11,
+  "selection_seed": 20261129,
+  "samples_per_bank": 13793,
+  "predictors": [
+    "population_readout"
+  ],
+  "bank_root": "artifacts/c_synthetic_banks_v1/n13793",
+  "production_signature": "e97dabefd3da4fb4e4847ce9eb39f9a90f96f44ab12fba59bc63a1261a167dbb",
+  "baseline_root": "artifacts/research_final_test_v2",
+  "baseline_prepared_sha256": "3580c9723a5a8fed377360f34a72828f4a0769c0b6ceb2770e8dfa342483a272",
+  "baseline_validation_summary_sha256": "ddaf83053e62a83c7855ca5fda5297fecd5b798d3cd37521ac91bf197f354a81",
+  "baseline_policy": "Reuse the matching seed-11 real-only results. Never retrain real-only or the removed matched-real control.",
+  "checkpoint_policy": {
+    "population_readout": "best"
+  },
+  "half_bank_generators": [
+    "g3",
+    "g4"
+  ],
+  "work_seconds": 3600,
+  "rest_seconds": 600,
+  "new_jobs": 13,
+  "validation_samples": 3009,
+  "test_evaluation": false,
+  "calibration": false,
+  "output_root": "artifacts/c_population_utility_v1",
+  "scope": "Thirteen population-readout jobs only; reuse seed11 real-only result. Same frozen C arms, selections and real outer validation; no test evaluation.",
+  "initialization": "Fresh random population weights for every arm; historical EEG weights are reference results only.",
+  "real_information_budget": "Generator weights saw 9656 distinct real training windows; historical predictors saw13793. User explicitly omitted the extra matched-real control; do not claim equal real-information budgets.",
+  "estimated_active_hours": [
+    9,
+    12
+  ],
+  "estimated_hours_with_cooling": [
+    10,
+    14
+  ],
+  "preprocessing": "train_rms",
+  "preprocessing_policy": "Fit RMS on at most 512 subject-balanced windows from the current training arm; use that same scale for real and synthetic input and real validation. Fit 5x5 anchors on all current-arm XY only. No per-window centering, resampling or calibration.",
+  "minimum_epochs": 0
+}

@@ -1,0 +1,53 @@
+{
+  "access_policy": {
+    "generator_inner_test": false,
+    "generator_inner_test_count": 0,
+    "outer_test": false,
+    "outer_validation": false,
+    "preflight_decoded_archive_target_rows": 0,
+    "preflight_decoded_eeg_rows": 0
+  },
+  "artifact_sha256": {
+    "REPORT_FA.txt": "1e1ab5beff98a99b0002758912899681f6f5c62bced8d584ae0f0f490c1d90e5",
+    "comparisons/g8_bank_weighted.json": "0cd4a3628c100f371f316f51b0e95434b2c51d0647a1e74a8d8120bb88fbde79",
+    "comparisons/g8_bank_weighted/channel_maps.json": "4aabf7f255460944580523929fa67b22cdb2b21aced25697cf0151f445688d13",
+    "comparisons/g8_bank_weighted/channel_maps.npz": "9dc1ff98c1f600f71c92f14df6c8191c37fc052171c1089a3400c564b8d8a865",
+    "comparisons/g8_condition_balanced.json": "8e5161e9b7b7821d92224cc61ce3019efcb8098b277eef66f4afe8c964689ce9",
+    "comparisons/g8_condition_balanced/channel_maps.json": "ebb54db5761f4507abd2d1c641cc94d0c8c9603fd1a029a73ef8338111055075",
+    "comparisons/g8_condition_balanced/channel_maps.npz": "f56c21ce2b64363f1d90f3323727870a71a527ecdf5dcf78d75d95b307ab377f",
+    "comparisons/g8_repeated_conditions.json": "bba7ec13321cf4507a6506d39a3cb5731e2287e8052ac041a114198b36748b96",
+    "comparisons/real_vs_real.json": "17882b0ad3da912609795dc88fda6bb7097e147e6f74f1111821aca1dc69505b",
+    "comparisons/real_vs_real/channel_maps.json": "5b70bdbfd380e102287a567f6a8aca4ee55f89a798a1be8f8e1b8d9bd3b10179",
+    "comparisons/real_vs_real/channel_maps.npz": "5afd1ba90c78960ffce91e7a5676e6a29cb28b9aacfe4602fad847afe3d6b5a9",
+    "comparisons/zuna_bank_weighted.json": "42348fc3c701fd2d80e79bbd34ef0ad7aa0604ab01f5bfe8a34f6a1557f703b6",
+    "comparisons/zuna_bank_weighted/channel_maps.json": "13316b972fba4c25b3586ce7cedba164d86649c4b619a06803cc8bb384022665",
+    "comparisons/zuna_bank_weighted/channel_maps.npz": "4c256272e29566d35c074397997f5b126a097d1282be793a7a42f566535fd88a",
+    "comparisons/zuna_condition_balanced.json": "473d61417943901de5f5e851d7fb401105fb675bc8ce3e73723bd8fdbd3b11de",
+    "comparisons/zuna_condition_balanced/channel_maps.json": "a3478365a07adb87a257ca55caaf104175cd7af8798d0bfa27e9f70f33f1b0a1",
+    "comparisons/zuna_condition_balanced/channel_maps.npz": "326d71cf301d51caf2f0f88ffab90bdd0031410ae89b2043ccb6a6eb8120525c",
+    "comparisons/zuna_repeated_conditions.json": "a7a1212a5b0215508ea5b77ddcc198d421b9b925375ef00efe5433df714decf7",
+    "real_reference_halves.json": "0778353fd18f6ec4de68c9edc6cd1227e35dc4bc46246bc686961848ccf59e6e",
+    "spatial_signal_diagnostics.png": "fa50535fd08e14d55bb59651d0c013570ae6c2faecf29743a3ec426b0a944303",
+    "spatial_signal_diagnostics.svg": "4489853c7c4d95e4533889b13f55ca1a6f840099644c283dc7bfc63e4cfd4519"
+  },
+  "comparison_names": [
+    "real_vs_real",
+    "g8_bank_weighted",
+    "g8_condition_balanced",
+    "zuna_bank_weighted",
+    "zuna_condition_balanced"
+  ],
+  "current_invocation_seconds": 1193.219000000041,
+  "datasets": {
+    "g8": 13793,
+    "real_train": 9656,
+    "zuna": 13793
+  },
+  "finished_at_utc": "2026-11-30T17:17:29.084694+00:00",
+  "generated_samples": 0,
+  "model_inferences": 0,
+  "output": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_full_bank_signal_audit_v1\\matched_train",
+  "signature": "6352e73291eb87f95aa5b9c8749487ae84046abc3e0247a8d541a35a8d053f56",
+  "status": "completed",
+  "training_started": false
+}

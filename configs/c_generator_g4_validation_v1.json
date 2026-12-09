@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "panel_count": 500,
+  "sampling_steps": 250,
+  "batch_size": 4,
+  "precision": "float32",
+  "sampler": "ddim_velocity_eta0_no_clipping",
+  "initial_seed": 20261111,
+  "paired_bootstrap": 1999,
+  "paired_seed": 20261116,
+  "training_steps": 0,
+  "rest_seconds": 0,
+  "candidates": [
+    {"model": "g4", "epoch": 30, "file": "milestone_epoch_030.pt"},
+    {"model": "g4", "epoch": 37, "file": "best_denoising.pt"},
+    {"model": "g4", "epoch": 40, "file": "milestone_epoch_040.pt"}
+  ],
+  "candidate_rationale": {
+    "30": "Lowest observed channel-correlation error on the existing 100-case monitoring panel; an earlier balanced checkpoint.",
+    "37": "Best denoising validation; lowest spectral-shape, identity-feature and gaze-association errors on the existing monitoring panel.",
+    "40": "Lowest pooled spectral and global amplitude errors on the existing monitoring panel."
+  },
+  "purpose": "Three fixed G4 checkpoints on the frozen 500-case development panel; compare to cached G3 epoch 60 DDIM250; no automatic winner or test evaluation."
+}

@@ -1,0 +1,177 @@
+{
+  "commands": [
+    {
+      "command": [
+        "python.exe",
+        "make_tables.py"
+      ],
+      "exit_code": 0,
+      "log": "command-01.log"
+    },
+    {
+      "command": [
+        "python.exe",
+        "make_figures.py"
+      ],
+      "exit_code": 0,
+      "log": "command-02.log"
+    },
+    {
+      "command": [
+        "python.exe",
+        "make_architecture_detailed.py"
+      ],
+      "exit_code": 0,
+      "log": "command-03.log"
+    },
+    {
+      "command": [
+        "pdflatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "main.tex"
+      ],
+      "exit_code": 0,
+      "log": "command-04.log"
+    },
+    {
+      "command": [
+        "bibtex",
+        "main"
+      ],
+      "exit_code": 0,
+      "log": "command-05.log"
+    },
+    {
+      "command": [
+        "pdflatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "main.tex"
+      ],
+      "exit_code": 0,
+      "log": "command-06.log"
+    },
+    {
+      "command": [
+        "pdflatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "main.tex"
+      ],
+      "exit_code": 0,
+      "log": "command-07.log"
+    }
+  ],
+  "checks": {
+    "five_pages": true,
+    "same_page_text": true,
+    "a4": true,
+    "no_undefined_references": true,
+    "no_overfull_boxes": true,
+    "table_bytes_identical": true
+  },
+  "pages": 5,
+  "research_executed": false,
+  "figures_regenerated": true,
+  "word_regenerated": false,
+  "external_word_template_sha256": null,
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "packages": {
+    "pypdf": "6.21.4"
+  },
+  "pdf_sha256": "490214d763cee36978d01854c5436c398c9c8468f55827f19e7ea3dfddfdd148",
+  "selected_manuscript": "paper/icee2027_manuscript_v5",
+  "bibliography_reference17_refresh": true,
+  "public_pdf_build_needs_no_word_template": true,
+  "optional_word_build_report": {
+    "commands": [
+      {
+        "command": [
+          "python.exe",
+          "make_tables.py"
+        ],
+        "exit_code": 0,
+        "log": "command-01.log"
+      },
+      {
+        "command": [
+          "python.exe",
+          "make_first_page.py"
+        ],
+        "exit_code": 0,
+        "log": "command-02.log"
+      },
+      {
+        "command": [
+          "pdflatex",
+          "-interaction=nonstopmode",
+          "-halt-on-error",
+          "main.tex"
+        ],
+        "exit_code": 0,
+        "log": "command-03.log"
+      },
+      {
+        "command": [
+          "bibtex",
+          "main"
+        ],
+        "exit_code": 0,
+        "log": "command-04.log"
+      },
+      {
+        "command": [
+          "pdflatex",
+          "-interaction=nonstopmode",
+          "-halt-on-error",
+          "main.tex"
+        ],
+        "exit_code": 0,
+        "log": "command-05.log"
+      },
+      {
+        "command": [
+          "pdflatex",
+          "-interaction=nonstopmode",
+          "-halt-on-error",
+          "main.tex"
+        ],
+        "exit_code": 0,
+        "log": "command-06.log"
+      }
+    ],
+    "checks": {
+      "five_pages": true,
+      "same_page_text": true,
+      "a4": true,
+      "no_undefined_references": true,
+      "no_overfull_boxes": true,
+      "table_bytes_identical": true
+    },
+    "pages": 5,
+    "research_executed": false,
+    "figures_regenerated": false,
+    "word_regenerated": true,
+    "external_word_template_sha256": "cdbc9750e1fcdcc490055e04751a00123b04702ab35803efdc7055cd83a0fcd7",
+    "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+    "packages": {
+      "pypdf": "6.21.4"
+    },
+    "pdf_sha256": "f2ff8e3dfb9878166999047c2bb2fa9dc894cb7830a6727bf56bba198d051a44"
+  },
+  "docx_identical_ooxml_parts": true,
+  "word_negative_preflights": [
+    "missingtemplate",
+    "argumentwithoutword",
+    "StrictinsteadTransitional"
+  ],
+  "visual_page_review_passed": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "visual_review_notes": "All five public-build pages rendered with Poppler and visually inspected, including reference17 correction; no clipping or overlap."
+}

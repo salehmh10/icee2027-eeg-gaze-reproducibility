@@ -1,0 +1,29 @@
+{
+  "created_at_utc": "2026-10-25T18:43:41.744156+00:00",
+  "directory": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\assets\\research_routes\\vit_base_patch16_224",
+  "endpoint": "https://huggingface.co",
+  "expected_files": {
+    "config.json": {
+      "git_blob_sha1": "21c61d3f8f3e50137a8c5fdd5bc9b085e286315a",
+      "lfs_sha256": null,
+      "size": 69665
+    },
+    "model.safetensors": {
+      "git_blob_sha1": "d1e886a1fdb46f99c6cf9e603ed1c22fbf5c8453",
+      "lfs_sha256": "1cea07110a4a47edc51420b2dda6f3b8b58e7256e8f44b4ea6aa9696162ccb5d",
+      "size": 346293852
+    }
+  },
+  "files": {
+    "config.json": "abdf73cc4ce79495a83f32a8c9265daa7a1363f5a3efa4704c88a6e7f45ad19d",
+    "model.safetensors": "1cea07110a4a47edc51420b2dda6f3b8b58e7256e8f44b4ea6aa9696162ccb5d"
+  },
+  "huggingface_hub_version": "0.36.2",
+  "origin": "Explicit user-run public Hugging Face download; no model code or pickle loaded",
+  "repository": "google/vit-base-patch16-224",
+  "requested_revision": "main",
+  "schema_version": 1,
+  "status": "verified",
+  "upstream_revision": "3f49326eb077187dfe1c2a2bb15fbd74e6ab91e3",
+  "verified_at_utc": "2026-10-25T18:45:34.413977+00:00"
+}

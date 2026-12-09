@@ -1,0 +1,46 @@
+{
+  "revision": 5,
+  "date": "2026-12-09",
+  "pages": 5,
+  "figure_1_page": 2,
+  "acknowledgment_page": 5,
+  "main_figure": "Compact architecture with selected scientific details",
+  "delivery_checks_passed": true,
+  "clean_source_rebuild": "review/source_package_check.json",
+  "v4_preserved": true,
+  "unchanged_verified": [
+    "ICEE2027_First_Page.docx",
+    "tables/main_results.tex",
+    "tables/main_results_values.json",
+    "tables/test_aggregates.json",
+    "figures/data_efficiency.pdf"
+  ],
+  "visual_page_review_passed": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "independent_figure_review": "review/architecture_review.md",
+  "research_code_changed": false,
+  "new_experiments_run": false,
+  "hashes": {
+    "ICEE2027_Manuscript.pdf": "6c906963708558735929096ab8e97953b22863f1317ae61b110bea93f32da2a9",
+    "ICEE2027_LaTeX_Source.zip": "8410110ac6923e34982e20ad07b630506bb726b543b0bb1e9c36742ff6afdb6d",
+    "ICEE2027_First_Page.docx": "c9a68d0f8c8ff6473bfd42a0ebd82336c9e5e023601cd3fadc5f0380c0e956e5",
+    "figures/architecture.pdf": "6fb0de27883cba5566afdb1874107203d696b21095c7fb95ce76da6f9c774d65",
+    "figures/architecture.svg": "70ea2675daaf6e29b5dd709426d045a64721bb604b62f3e0bab5cf6e8f641362",
+    "figures/architecture.png": "ff0d1796ac710ab7285dffbe6af0022d447a119352cb4874f55c1f83dfde4fc3",
+    "PAPER_REPOSITORY_PROMPT_FA.txt": "a4c0536b6599c8856538760ca25a6a8e3bf77120c450fc4232eccc279592a037",
+    "references.bib": "cd970c24cf32f1b8d49659457905f4f89ed1045356aaf1e1669c0d42cefe7b98"
+  },
+  "bibliography_update": {
+    "reference": "R17",
+    "verification": "review/reference17_check.json",
+    "change": "Correct article-number formatting; print verified issue and DOI.",
+    "pages_1_to_4_text_unchanged": true,
+    "page_5_visual_review_passed": true,
+    "page_5_final_render": "rendered/reference17-5.png"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "panel_count": 500,
+  "sampling_steps": 1000,
+  "batch_size": 4,
+  "precision": "float32",
+  "initial_seed": 20261111,
+  "reverse_seed": 20261114,
+  "reverse_rng_policy": "private device generator; seed = reverse_seed + absolute batch start; shared across the three DDPM models",
+  "paired_bootstrap": 1999,
+  "paired_seed": 20261115,
+  "replay_count_per_checkpoint": 4,
+  "training_steps": 0,
+  "rest_seconds": 0,
+  "candidates": [
+    {"model": "g1", "epoch": 100, "method": "ddpm", "id": "g1_epoch_100_ddpm_1000"},
+    {"model": "g2", "epoch": 99, "method": "ddpm", "id": "g2_epoch_099_ddpm_1000"},
+    {"model": "g3", "epoch": 60, "method": "ddpm", "id": "g3_epoch_060_ddpm_1000"},
+    {"model": "g3", "epoch": 60, "method": "ddim", "id": "g3_epoch_060_ddim_1000"}
+  ],
+  "purpose": "Four inference-only full-grid banks; same validation conditions and initial noise; no rests, optimization or test evaluation."
+}

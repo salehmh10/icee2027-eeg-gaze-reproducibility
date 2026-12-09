@@ -1,0 +1,2268 @@
+{
+  "audit_date": "2026-12-09",
+  "audited_at_utc": "2026-12-09T19:27:19.453116+00:00",
+  "candidate": "g8_memory_epoch_032_euler_100",
+  "checks": {
+    "9656_unique_conditions_4137_repeated_once": true,
+    "all_observed_source_and_package_hashes_match_saved_bindings": true,
+    "bank_row_is_contiguous_13793": true,
+    "checkpoint32_digest_bound_across_training_panel_production": true,
+    "checkpoint32_is_saved_minimum_validation_flow_mse": true,
+    "comparison_manifest_signature": true,
+    "comparison_report_exact_candidate_and_canonical_digest": true,
+    "comparison_report_panel_bank_and_checkpoint_identity": true,
+    "condition_source_set_equals_entire_inner_train": true,
+    "continuous_gaze_coordinates_finite": true,
+    "every_condition_array_has_13793_rows": true,
+    "frozen_paper_manifest_hash_is_audited_roster": true,
+    "frozen_paper_roster_names_same_production_bank": true,
+    "full_augmentation_bank_bytes_and_identity_match": true,
+    "full_augmentation_manifest_signature": true,
+    "g6_epoch30_initialization_digest_bound": true,
+    "g6_g8_production_noise_seed_equal": true,
+    "g6_g8_shared_conditions_byte_identical": true,
+    "g6_g8_split_and_normalization_contracts_equal": true,
+    "g6_manifest_signature": true,
+    "inner_counts_9656_2051_2086": true,
+    "inner_partitions_are_unique_disjoint_partition_of_outer_train": true,
+    "no_production_source_in_inner_validation_or_test": true,
+    "no_production_source_in_outer_validation_test_or_excluded": true,
+    "normalization_file_hash_matches_training_contract": true,
+    "normalization_training_only_scope_saved": true,
+    "occurrence_is_zero_then_one_in_shuffled_bank_order": true,
+    "panel_completed_500_cases": true,
+    "panel_manifest_signature": true,
+    "production_and_panel_summaries_declare_no_test_access": true,
+    "production_bank_byte_length_matches_header": true,
+    "production_bank_digest_matches_saved_bank_identity": true,
+    "production_bank_header_matches_saved_shape_and_dtype": true,
+    "production_condition_file_hash_matches_contract_dataset_and_sidecar": true,
+    "production_conditions_and_eeg_are_external_to_package": true,
+    "production_manifest_signature": true,
+    "production_panel_match_all_12_contract_fields": true,
+    "production_protocol_memory_epoch32_euler100": true,
+    "production_validation_evidence_exact": true,
+    "recorded_condition_seed_reproduces_metadata_allocation_and_order": true,
+    "repeated_condition_rows_preserve_every_condition_field": true,
+    "saved_panel_500_rows": true,
+    "saved_panel_mapping_to_inner_validation_exact": true,
+    "saved_panel_no_intersection_outer_validation_test_excluded": true,
+    "saved_panel_no_intersection_production_conditions": true,
+    "saved_panel_reference_500_rows": true,
+    "saved_panel_reference_mapping_to_inner_validation_exact": true,
+    "saved_panel_reference_no_intersection_outer_validation_test_excluded": true,
+    "saved_panel_reference_no_intersection_production_conditions": true,
+    "shared_conditions_manifest_signature": true,
+    "source_index_exact_inner_train_lookup": true,
+    "subject_index_matches_frozen_normalization_map": true,
+    "training_contract_exact_equality": true,
+    "training_history_matches_embedded_history": true,
+    "training_manifest_signature": true,
+    "xy_normalization_exact_float32_match": true
+  },
+  "evidence_files": [
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "6c38740a9bae7a875fe76630377c70643292095de03aad81aba35d7a965f2f3c",
+      "packaged": false,
+      "path": "artifacts/a0_20261022/deduplication_certificate.json",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/data_binding_sha256/artifacts~1a0_20261022~1deduplication_certificate.json",
+          "sha256": "6c38740a9bae7a875fe76630377c70643292095de03aad81aba35d7a965f2f3c"
+        },
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/split_input_sha256/artifacts~1a0_20261022~1deduplication_certificate.json",
+          "sha256": "6c38740a9bae7a875fe76630377c70643292095de03aad81aba35d7a965f2f3c"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 23369
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "60ece23c2f362cd02337e7de3a188b2f7399f621f86edef9596d698feff993aa",
+      "packaged": false,
+      "path": "artifacts/a0_20261022/overlap_summary.json",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/data_binding_sha256/artifacts~1a0_20261022~1overlap_summary.json",
+          "sha256": "60ece23c2f362cd02337e7de3a188b2f7399f621f86edef9596d698feff993aa"
+        },
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/split_input_sha256/artifacts~1a0_20261022~1overlap_summary.json",
+          "sha256": "60ece23c2f362cd02337e7de3a188b2f7399f621f86edef9596d698feff993aa"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 19573
+    },
+    {
+      "observation": "present but not opened; outside the selected audit inputs",
+      "packaged": false,
+      "path": "artifacts/a0_20261022/overlap_window_edges.npz",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/data_binding_sha256/artifacts~1a0_20261022~1overlap_window_edges.npz",
+          "sha256": "771464def9ae7981573078d02e6c27ad59bd68e74ea3256d681de7a29db7b88a"
+        },
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/split_input_sha256/artifacts~1a0_20261022~1overlap_window_edges.npz",
+          "sha256": "771464def9ae7981573078d02e6c27ad59bd68e74ea3256d681de7a29db7b88a"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 4766
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "4b6307805f0c931e2e353bbae0e20625d03259bfcf5e90b4aae2e212d6b57b7f",
+      "packaged": false,
+      "path": "artifacts/a0_20261022/sample_source_mapping.json",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/data_binding_sha256/artifacts~1a0_20261022~1sample_source_mapping.json",
+          "sha256": "4b6307805f0c931e2e353bbae0e20625d03259bfcf5e90b4aae2e212d6b57b7f"
+        },
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/split_input_sha256/artifacts~1a0_20261022~1sample_source_mapping.json",
+          "sha256": "4b6307805f0c931e2e353bbae0e20625d03259bfcf5e90b4aae2e212d6b57b7f"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 20810059
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "231fabcf718ce279d0fc26c5463f751ad17da7e2a22672fa74570a19f0bc9a0c",
+      "packaged": false,
+      "path": "artifacts/a0_20261022/source_identity_evidence.json",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/data_binding_sha256/artifacts~1a0_20261022~1source_identity_evidence.json",
+          "sha256": "231fabcf718ce279d0fc26c5463f751ad17da7e2a22672fa74570a19f0bc9a0c"
+        },
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/split_input_sha256/artifacts~1a0_20261022~1source_identity_evidence.json",
+          "sha256": "231fabcf718ce279d0fc26c5463f751ad17da7e2a22672fa74570a19f0bc9a0c"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 76557
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "851976890a3cb981e2952b8fc82d63d4fffc344294269e9f0404fe5efd9b13b1",
+      "packaged": false,
+      "path": "artifacts/a0_20261022/source_records.json",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/data_binding_sha256/artifacts~1a0_20261022~1source_records.json",
+          "sha256": "851976890a3cb981e2952b8fc82d63d4fffc344294269e9f0404fe5efd9b13b1"
+        },
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/split_input_sha256/artifacts~1a0_20261022~1source_records.json",
+          "sha256": "851976890a3cb981e2952b8fc82d63d4fffc344294269e9f0404fe5efd9b13b1"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 915153
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "75e72eeb2e9ed6b64b132081cd509fa7f85a959bce73f7f3f44078bb50449922",
+      "packaged": false,
+      "path": "artifacts/a0_20261022/split_indices.npz",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/data_binding_sha256/artifacts~1a0_20261022~1split_indices.npz",
+          "sha256": "75e72eeb2e9ed6b64b132081cd509fa7f85a959bce73f7f3f44078bb50449922"
+        },
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/split_input_sha256/artifacts~1a0_20261022~1split_indices.npz",
+          "sha256": "75e72eeb2e9ed6b64b132081cd509fa7f85a959bce73f7f3f44078bb50449922"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 172716
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "870b8ce2764866c6e67a792fe977bb630247270ec3ece2d250b6530b42161f9f",
+      "packaged": false,
+      "path": "artifacts/a0_20261022/split_manifest.json",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/data_binding_sha256/artifacts~1a0_20261022~1split_manifest.json",
+          "sha256": "870b8ce2764866c6e67a792fe977bb630247270ec3ece2d250b6530b42161f9f"
+        },
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/split_input_sha256/artifacts~1a0_20261022~1split_manifest.json",
+          "sha256": "870b8ce2764866c6e67a792fe977bb630247270ec3ece2d250b6530b42161f9f"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 24311318
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "4a0952999a0ea0b699b7f8b2af352f6125e45016aee5df432e170682110b5510",
+      "packaged": false,
+      "path": "artifacts/a0_20261022/validation.json",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/data_binding_sha256/artifacts~1a0_20261022~1validation.json",
+          "sha256": "4a0952999a0ea0b699b7f8b2af352f6125e45016aee5df432e170682110b5510"
+        },
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/split_input_sha256/artifacts~1a0_20261022~1validation.json",
+          "sha256": "4a0952999a0ea0b699b7f8b2af352f6125e45016aee5df432e170682110b5510"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 19907
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "27a259fcfe1cbe421ee0814c2338aded5ec05dca1764a75964db3b33f0b041ff",
+      "package_matches_observed_source": true,
+      "package_sha256": "27a259fcfe1cbe421ee0814c2338aded5ec05dca1764a75964db3b33f0b041ff",
+      "packaged": true,
+      "path": "artifacts/c_full_augmentation_utility_v1/manifest.json",
+      "recorded_hash_references": [],
+      "source_present": true,
+      "source_size_bytes": 363517
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "59a45a77935a048d3d4baa49a882b48dc24a5bd7b1be58b7b772e44ce3f4afca",
+      "packaged": false,
+      "path": "artifacts/c_generator_g4_training_v1/manifest.json",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/data_binding_sha256/artifacts~1c_generator_g4_training_v1~1manifest.json",
+          "sha256": "59a45a77935a048d3d4baa49a882b48dc24a5bd7b1be58b7b772e44ce3f4afca"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 12741
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "09a07ce8cd04e203960c8c377f4b82cb26db437170205843f003b03fc44ca6d5",
+      "package_matches_observed_source": true,
+      "package_sha256": "09a07ce8cd04e203960c8c377f4b82cb26db437170205843f003b03fc44ca6d5",
+      "packaged": true,
+      "path": "artifacts/c_generator_g6_sampling_v1/production/g6_epoch_030_euler_100/milestone_epoch_030/conditions.json",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/consumed_sha256/artifacts~1c_generator_g6_sampling_v1~1production~1g6_epoch_030_euler_100~1milestone_epoch_030~1conditions.json",
+          "sha256": "09a07ce8cd04e203960c8c377f4b82cb26db437170205843f003b03fc44ca6d5"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 166
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "9f2e926c1efc5212fea38bb21aba0f770454589da53880cd97813e4ae2b977f6",
+      "packaged": false,
+      "path": "artifacts/c_generator_g6_sampling_v1/production/g6_epoch_030_euler_100/milestone_epoch_030/conditions.npz",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/consumed_sha256/artifacts~1c_generator_g6_sampling_v1~1production~1g6_epoch_030_euler_100~1milestone_epoch_030~1conditions.npz",
+          "sha256": "9f2e926c1efc5212fea38bb21aba0f770454589da53880cd97813e4ae2b977f6"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 1216120
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "4a1eb04d7cad6a7016dbf78790bb1276b81ebbef32ac04cd9af1987b0c283679",
+      "package_matches_observed_source": true,
+      "package_sha256": "4a1eb04d7cad6a7016dbf78790bb1276b81ebbef32ac04cd9af1987b0c283679",
+      "packaged": true,
+      "path": "artifacts/c_generator_g6_sampling_v1/production/g6_epoch_030_euler_100/milestone_epoch_030/manifest.json",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/consumed_sha256/artifacts~1c_generator_g6_sampling_v1~1production~1g6_epoch_030_euler_100~1milestone_epoch_030~1manifest.json",
+          "sha256": "4a1eb04d7cad6a7016dbf78790bb1276b81ebbef32ac04cd9af1987b0c283679"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 16160
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "b9c0745107caaac9fed51913372a3cea1b4c040f938b36ddd9efbd34860cb41e",
+      "package_matches_observed_source": true,
+      "package_sha256": "b9c0745107caaac9fed51913372a3cea1b4c040f938b36ddd9efbd34860cb41e",
+      "packaged": true,
+      "path": "artifacts/c_generator_g6_sampling_v1/production/g6_epoch_030_euler_100/milestone_epoch_030/summary.json",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/consumed_sha256/artifacts~1c_generator_g6_sampling_v1~1production~1g6_epoch_030_euler_100~1milestone_epoch_030~1summary.json",
+          "sha256": "b9c0745107caaac9fed51913372a3cea1b4c040f938b36ddd9efbd34860cb41e"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 942
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "773eb33d8b76013fefb979cdfde85b0fd0fc53b331daa888abde7a094e5351c9",
+      "package_matches_observed_source": true,
+      "package_sha256": "773eb33d8b76013fefb979cdfde85b0fd0fc53b331daa888abde7a094e5351c9",
+      "packaged": true,
+      "path": "artifacts/c_generator_g6_training_v1/feature_reference.json",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/data_binding_sha256/artifacts~1c_generator_g6_training_v1~1feature_reference.json",
+          "sha256": "773eb33d8b76013fefb979cdfde85b0fd0fc53b331daa888abde7a094e5351c9"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 685
+    },
+    {
+      "observation": "absent at the recorded canonical source path; saved digest only",
+      "packaged": false,
+      "path": "artifacts/c_generator_g6_training_v1/feature_reference.npz",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/data_binding_sha256/artifacts~1c_generator_g6_training_v1~1feature_reference.npz",
+          "sha256": "bda801d51031628374e519ebdfd4095252f463866318e179a1b693aa755a2e6d"
+        }
+      ],
+      "source_present": false,
+      "source_size_bytes": null
+    },
+    {
+      "observation": "absent at the recorded canonical source path; saved digest only",
+      "packaged": false,
+      "path": "artifacts/c_generator_g6_training_v1/g6/milestone_epoch_030.pt",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/consumed_sha256/artifacts~1c_generator_g6_training_v1~1g6~1milestone_epoch_030.pt",
+          "sha256": "a2461e591afaf44510e861e05f80428c5eaca18640300b452fe98d1e2139e140"
+        },
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/data_binding_sha256/artifacts~1c_generator_g6_training_v1~1g6~1milestone_epoch_030.pt",
+          "sha256": "a2461e591afaf44510e861e05f80428c5eaca18640300b452fe98d1e2139e140"
+        }
+      ],
+      "source_present": false,
+      "source_size_bytes": null
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "5569cb8b31d8f5b8d44252f5f68bb5557360fa105705780d7d5d4f4dfd618c42",
+      "package_matches_observed_source": true,
+      "package_sha256": "5569cb8b31d8f5b8d44252f5f68bb5557360fa105705780d7d5d4f4dfd618c42",
+      "packaged": true,
+      "path": "artifacts/c_generator_g6_training_v1/g6/result.json",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/data_binding_sha256/artifacts~1c_generator_g6_training_v1~1g6~1result.json",
+          "sha256": "5569cb8b31d8f5b8d44252f5f68bb5557360fa105705780d7d5d4f4dfd618c42"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 38218
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "37bf8d66b3e46e750c6a5fa215ca43060b1e8cb0f9616afdcca83539019e9d9d",
+      "package_matches_observed_source": true,
+      "package_sha256": "37bf8d66b3e46e750c6a5fa215ca43060b1e8cb0f9616afdcca83539019e9d9d",
+      "packaged": true,
+      "path": "artifacts/c_generator_g6_training_v1/manifest.json",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/data_binding_sha256/artifacts~1c_generator_g6_training_v1~1manifest.json",
+          "sha256": "37bf8d66b3e46e750c6a5fa215ca43060b1e8cb0f9616afdcca83539019e9d9d"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 13842
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "b9f7bf710c21695ecff36966a541bf5019044c206129e99b0ee7beba49c93a86",
+      "packaged": false,
+      "path": "artifacts/c_generator_g6_training_v1/quality_panel.json",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/data_binding_sha256/artifacts~1c_generator_g6_training_v1~1quality_panel.json",
+          "sha256": "b9f7bf710c21695ecff36966a541bf5019044c206129e99b0ee7beba49c93a86"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 2124
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "009c5b3eb6709bafec1944bfd36d15d1bc9a55c16e944e1a53fc997589138de8",
+      "package_matches_observed_source": true,
+      "package_sha256": "009c5b3eb6709bafec1944bfd36d15d1bc9a55c16e944e1a53fc997589138de8",
+      "packaged": true,
+      "path": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/bank/bank.json",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/summary.json",
+          "json_pointer": "/artifact_sha256/bank~1bank.json",
+          "sha256": "009c5b3eb6709bafec1944bfd36d15d1bc9a55c16e944e1a53fc997589138de8"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 580
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "117c4410f1744fa37a922cb1bb4fad3bfb22c654c7598e00415c414c832cc852",
+      "packaged": false,
+      "path": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/bank/eeg.npy",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/summary.json",
+          "json_pointer": "/artifact_sha256/bank~1eeg.npy",
+          "sha256": "117c4410f1744fa37a922cb1bb4fad3bfb22c654c7598e00415c414c832cc852"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 3531008128
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "532737061d4b389a4d33d3cfce2fd802eac13745570793ebd138111dc3647308",
+      "package_matches_observed_source": true,
+      "package_sha256": "532737061d4b389a4d33d3cfce2fd802eac13745570793ebd138111dc3647308",
+      "packaged": true,
+      "path": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/bank/result.json",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/summary.json",
+          "json_pointer": "/artifact_sha256/bank~1result.json",
+          "sha256": "532737061d4b389a4d33d3cfce2fd802eac13745570793ebd138111dc3647308"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 753
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "88e8017430a9c2287c55dd3d9c94ea6fb95d865a9748cbe5d7c548d5dc16e8db",
+      "package_matches_observed_source": true,
+      "package_sha256": "88e8017430a9c2287c55dd3d9c94ea6fb95d865a9748cbe5d7c548d5dc16e8db",
+      "packaged": true,
+      "path": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/conditions.json",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/summary.json",
+          "json_pointer": "/artifact_sha256/conditions.json",
+          "sha256": "88e8017430a9c2287c55dd3d9c94ea6fb95d865a9748cbe5d7c548d5dc16e8db"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 282
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "9f2e926c1efc5212fea38bb21aba0f770454589da53880cd97813e4ae2b977f6",
+      "packaged": false,
+      "path": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/conditions.npz",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/summary.json",
+          "json_pointer": "/artifact_sha256/conditions.npz",
+          "sha256": "9f2e926c1efc5212fea38bb21aba0f770454589da53880cd97813e4ae2b977f6"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 1216120
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "137991ef5beff444b0bc199620b0bf151d4b396324d8f46adcea84ef88cd8f43",
+      "package_matches_observed_source": true,
+      "package_sha256": "137991ef5beff444b0bc199620b0bf151d4b396324d8f46adcea84ef88cd8f43",
+      "packaged": true,
+      "path": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/dataset.json",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/summary.json",
+          "json_pointer": "/artifact_sha256/dataset.json",
+          "sha256": "137991ef5beff444b0bc199620b0bf151d4b396324d8f46adcea84ef88cd8f43"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 2645
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "1948f3242f331d5e1a5046eae2918aaab0bfa62bf143ff50ff6afba08f3fcc1f",
+      "package_matches_observed_source": true,
+      "package_sha256": "1948f3242f331d5e1a5046eae2918aaab0bfa62bf143ff50ff6afba08f3fcc1f",
+      "packaged": true,
+      "path": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+      "recorded_hash_references": [],
+      "source_present": true,
+      "source_size_bytes": 24966
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "a00fdee9c534d954575379b4729329083232c790b65613021229021edda4f32b",
+      "package_matches_observed_source": true,
+      "package_sha256": "a00fdee9c534d954575379b4729329083232c790b65613021229021edda4f32b",
+      "packaged": true,
+      "path": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/summary.json",
+      "recorded_hash_references": [],
+      "source_present": true,
+      "source_size_bytes": 2223
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "f718765b7af8a969cfc111808776f7a7d06a8208e393d355fa4cac6964c103e4",
+      "package_matches_observed_source": true,
+      "package_sha256": "f718765b7af8a969cfc111808776f7a7d06a8208e393d355fa4cac6964c103e4",
+      "packaged": true,
+      "path": "artifacts/c_generator_g8_sampling_v1/validation/g8_memory/best_flow/bank/bank.json",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/consumed_sha256/artifacts~1c_generator_g8_sampling_v1~1validation~1g8_memory~1best_flow~1bank~1bank.json",
+          "sha256": "f718765b7af8a969cfc111808776f7a7d06a8208e393d355fa4cac6964c103e4"
+        },
+        {
+          "document": "artifacts/c_generator_g8_sampling_v1/validation/g8_memory/best_flow/summary.json",
+          "json_pointer": "/artifact_sha256/bank~1bank.json",
+          "sha256": "f718765b7af8a969cfc111808776f7a7d06a8208e393d355fa4cac6964c103e4"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 342
+    },
+    {
+      "observation": "absent at the recorded canonical source path; saved digest only",
+      "packaged": false,
+      "path": "artifacts/c_generator_g8_sampling_v1/validation/g8_memory/best_flow/bank/eeg.npy",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/consumed_sha256/artifacts~1c_generator_g8_sampling_v1~1validation~1g8_memory~1best_flow~1bank~1eeg.npy",
+          "sha256": "e1665e30882be6ffa84efaee15fe60c05a5b3025d981d59f9a89afe47697d2e2"
+        },
+        {
+          "document": "artifacts/c_generator_g8_sampling_v1/validation/g8_memory/best_flow/summary.json",
+          "json_pointer": "/artifact_sha256/bank~1eeg.npy",
+          "sha256": "e1665e30882be6ffa84efaee15fe60c05a5b3025d981d59f9a89afe47697d2e2"
+        }
+      ],
+      "source_present": false,
+      "source_size_bytes": null
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "6deec3bf924dc9389ec4c12970c3e02da394038687bc992512b69a1eae11ab52",
+      "package_matches_observed_source": true,
+      "package_sha256": "6deec3bf924dc9389ec4c12970c3e02da394038687bc992512b69a1eae11ab52",
+      "packaged": true,
+      "path": "artifacts/c_generator_g8_sampling_v1/validation/g8_memory/best_flow/bank/result.json",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/consumed_sha256/artifacts~1c_generator_g8_sampling_v1~1validation~1g8_memory~1best_flow~1bank~1result.json",
+          "sha256": "6deec3bf924dc9389ec4c12970c3e02da394038687bc992512b69a1eae11ab52"
+        },
+        {
+          "document": "artifacts/c_generator_g8_sampling_v1/validation/g8_memory/best_flow/summary.json",
+          "json_pointer": "/artifact_sha256/bank~1result.json",
+          "sha256": "6deec3bf924dc9389ec4c12970c3e02da394038687bc992512b69a1eae11ab52"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 513
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "0f3dfd4aa3879e228a2c48856760685ea6423769937c3bc0ed58e12d01a88c14",
+      "package_matches_observed_source": true,
+      "package_sha256": "0f3dfd4aa3879e228a2c48856760685ea6423769937c3bc0ed58e12d01a88c14",
+      "packaged": true,
+      "path": "artifacts/c_generator_g8_sampling_v1/validation/g8_memory/best_flow/conditions.json",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/consumed_sha256/artifacts~1c_generator_g8_sampling_v1~1validation~1g8_memory~1best_flow~1conditions.json",
+          "sha256": "0f3dfd4aa3879e228a2c48856760685ea6423769937c3bc0ed58e12d01a88c14"
+        },
+        {
+          "document": "artifacts/c_generator_g8_sampling_v1/validation/g8_memory/best_flow/summary.json",
+          "json_pointer": "/artifact_sha256/conditions.json",
+          "sha256": "0f3dfd4aa3879e228a2c48856760685ea6423769937c3bc0ed58e12d01a88c14"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 166
+    },
+    {
+      "observation": "absent at the recorded canonical source path; saved digest only",
+      "packaged": false,
+      "path": "artifacts/c_generator_g8_sampling_v1/validation/g8_memory/best_flow/conditions.npz",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/consumed_sha256/artifacts~1c_generator_g8_sampling_v1~1validation~1g8_memory~1best_flow~1conditions.npz",
+          "sha256": "69acfd3de84fabed5a30d17855b7a0fecd39dd5786a1e04709c19668e4c6d66b"
+        },
+        {
+          "document": "artifacts/c_generator_g8_sampling_v1/validation/g8_memory/best_flow/summary.json",
+          "json_pointer": "/artifact_sha256/conditions.npz",
+          "sha256": "69acfd3de84fabed5a30d17855b7a0fecd39dd5786a1e04709c19668e4c6d66b"
+        }
+      ],
+      "source_present": false,
+      "source_size_bytes": null
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "e503216c306c7c0d48c64ee93c2a0b7f84a2a7fe35ffd72d6306827e4e64c10f",
+      "package_matches_observed_source": true,
+      "package_sha256": "e503216c306c7c0d48c64ee93c2a0b7f84a2a7fe35ffd72d6306827e4e64c10f",
+      "packaged": true,
+      "path": "artifacts/c_generator_g8_sampling_v1/validation/g8_memory/best_flow/manifest.json",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/consumed_sha256/artifacts~1c_generator_g8_sampling_v1~1validation~1g8_memory~1best_flow~1manifest.json",
+          "sha256": "e503216c306c7c0d48c64ee93c2a0b7f84a2a7fe35ffd72d6306827e4e64c10f"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 21715
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "6b57d66fd841434720041f2f3dc4b6e285b9f3ab9ba34ec7fc79613773a5a3b1",
+      "package_matches_observed_source": true,
+      "package_sha256": "6b57d66fd841434720041f2f3dc4b6e285b9f3ab9ba34ec7fc79613773a5a3b1",
+      "packaged": true,
+      "path": "artifacts/c_generator_g8_sampling_v1/validation/g8_memory/best_flow/summary.json",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/consumed_sha256/artifacts~1c_generator_g8_sampling_v1~1validation~1g8_memory~1best_flow~1summary.json",
+          "sha256": "6b57d66fd841434720041f2f3dc4b6e285b9f3ab9ba34ec7fc79613773a5a3b1"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 1615
+    },
+    {
+      "observation": "absent at the recorded canonical source path; saved digest only",
+      "packaged": false,
+      "path": "artifacts/c_generator_g8_training_v1/g8_memory/best_flow.pt",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/consumed_sha256/artifacts~1c_generator_g8_training_v1~1g8_memory~1best_flow.pt",
+          "sha256": "6c9575cb9f93db53d1f802841d589be65e95aff5eaa4902154fb6e1fc4efd768"
+        }
+      ],
+      "source_present": false,
+      "source_size_bytes": null
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "247b3a6885060672c7a31e01fe9d0bc773f0946ea9b0acd77a17b37d99d3084b",
+      "package_matches_observed_source": true,
+      "package_sha256": "247b3a6885060672c7a31e01fe9d0bc773f0946ea9b0acd77a17b37d99d3084b",
+      "packaged": true,
+      "path": "artifacts/c_generator_g8_training_v1/g8_memory/history.json",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_training_v1/g8_memory/result.json",
+          "json_pointer": "/artifact_sha256/history.json",
+          "sha256": "247b3a6885060672c7a31e01fe9d0bc773f0946ea9b0acd77a17b37d99d3084b"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 27536
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "4db3ec66b622aff957f82784a6b01a302e49648d57f100d8ff8568e9eb1b38cd",
+      "package_matches_observed_source": true,
+      "package_sha256": "4db3ec66b622aff957f82784a6b01a302e49648d57f100d8ff8568e9eb1b38cd",
+      "packaged": true,
+      "path": "artifacts/c_generator_g8_training_v1/g8_memory/result.json",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/consumed_sha256/artifacts~1c_generator_g8_training_v1~1g8_memory~1result.json",
+          "sha256": "4db3ec66b622aff957f82784a6b01a302e49648d57f100d8ff8568e9eb1b38cd"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 31490
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "72cf1def5612447aa26522523eb0e1fa48d5ae137500a62008ae84f79f546691",
+      "package_matches_observed_source": true,
+      "package_sha256": "72cf1def5612447aa26522523eb0e1fa48d5ae137500a62008ae84f79f546691",
+      "packaged": true,
+      "path": "artifacts/c_generator_g8_training_v1/manifest.json",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/consumed_sha256/artifacts~1c_generator_g8_training_v1~1manifest.json",
+          "sha256": "72cf1def5612447aa26522523eb0e1fa48d5ae137500a62008ae84f79f546691"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 17692
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "c4d36a0b9d9663f10f678ef5c01668de5063d024e283038547af80b249d3d95c",
+      "package_matches_observed_source": true,
+      "package_sha256": "c4d36a0b9d9663f10f678ef5c01668de5063d024e283038547af80b249d3d95c",
+      "packaged": true,
+      "path": "artifacts/c_generator_g8_validation_v1/g8_memory/report.json",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/consumed_sha256/artifacts~1c_generator_g8_validation_v1~1g8_memory~1report.json",
+          "sha256": "c4d36a0b9d9663f10f678ef5c01668de5063d024e283038547af80b249d3d95c"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 8623
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "e50c674603313e2d8657d42c3f1cf224af4acdbdd3aec12cf21a9372ec6a1f79",
+      "package_matches_observed_source": true,
+      "package_sha256": "e50c674603313e2d8657d42c3f1cf224af4acdbdd3aec12cf21a9372ec6a1f79",
+      "packaged": true,
+      "path": "artifacts/c_generator_g8_validation_v1/manifest.json",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/consumed_sha256/artifacts~1c_generator_g8_validation_v1~1manifest.json",
+          "sha256": "e50c674603313e2d8657d42c3f1cf224af4acdbdd3aec12cf21a9372ec6a1f79"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 59722
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "494e0db1399d5804ecb612213a7d589d97baffc3a83738a40fa0bab99843b670",
+      "package_matches_observed_source": true,
+      "package_sha256": "494e0db1399d5804ecb612213a7d589d97baffc3a83738a40fa0bab99843b670",
+      "packaged": true,
+      "path": "artifacts/c_generator_g8_validation_v1/summary.json",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/consumed_sha256/artifacts~1c_generator_g8_validation_v1~1summary.json",
+          "sha256": "494e0db1399d5804ecb612213a7d589d97baffc3a83738a40fa0bab99843b670"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 42341
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "1e5d8750d412e0d77fd38c6bc8aefbb0032316c9d9c136cd19b8882f7137da41",
+      "package_matches_observed_source": true,
+      "package_sha256": "1e5d8750d412e0d77fd38c6bc8aefbb0032316c9d9c136cd19b8882f7137da41",
+      "packaged": true,
+      "path": "artifacts/c_generator_normalization_v1/manifest.json",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/data_binding_sha256/artifacts~1c_generator_normalization_v1~1manifest.json",
+          "sha256": "1e5d8750d412e0d77fd38c6bc8aefbb0032316c9d9c136cd19b8882f7137da41"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 3764
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "171f2e12ea36d14eb0f759794165a19a9d61b20dd0d3d8f5b67809cb3836e105",
+      "package_matches_observed_source": true,
+      "package_sha256": "171f2e12ea36d14eb0f759794165a19a9d61b20dd0d3d8f5b67809cb3836e105",
+      "packaged": true,
+      "path": "artifacts/c_generator_normalization_v1/normalization.json",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/data_binding_sha256/artifacts~1c_generator_normalization_v1~1normalization.json",
+          "sha256": "171f2e12ea36d14eb0f759794165a19a9d61b20dd0d3d8f5b67809cb3836e105"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 12271
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "5f00fd9dbae525114a9a2cf7c0e6373600225a1a00baf594e63f4fb1c951b58b",
+      "packaged": false,
+      "path": "artifacts/c_generator_split_v1/assignments.csv",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/data_binding_sha256/artifacts~1c_generator_split_v1~1assignments.csv",
+          "sha256": "5f00fd9dbae525114a9a2cf7c0e6373600225a1a00baf594e63f4fb1c951b58b"
+        },
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/split_input_sha256/artifacts~1c_generator_split_v1~1assignments.csv",
+          "sha256": "5f00fd9dbae525114a9a2cf7c0e6373600225a1a00baf594e63f4fb1c951b58b"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 1420658
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "3e1185a357176b9675a1bb1e3624576c7c117dcdca81d5b31c6ab6bfd0f22ea0",
+      "package_matches_observed_source": true,
+      "package_sha256": "3e1185a357176b9675a1bb1e3624576c7c117dcdca81d5b31c6ab6bfd0f22ea0",
+      "packaged": true,
+      "path": "artifacts/c_generator_split_v1/build_manifest.json",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/data_binding_sha256/artifacts~1c_generator_split_v1~1build_manifest.json",
+          "sha256": "3e1185a357176b9675a1bb1e3624576c7c117dcdca81d5b31c6ab6bfd0f22ea0"
+        },
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/split_input_sha256/artifacts~1c_generator_split_v1~1build_manifest.json",
+          "sha256": "3e1185a357176b9675a1bb1e3624576c7c117dcdca81d5b31c6ab6bfd0f22ea0"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 4321
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "f0ade6d934d0c563c863b0712bb540857ff20b8bbcc5c683532c98f41a5ce7a2",
+      "package_matches_observed_source": true,
+      "package_sha256": "f0ade6d934d0c563c863b0712bb540857ff20b8bbcc5c683532c98f41a5ce7a2",
+      "packaged": true,
+      "path": "artifacts/c_generator_split_v1/coverage.json",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/data_binding_sha256/artifacts~1c_generator_split_v1~1coverage.json",
+          "sha256": "f0ade6d934d0c563c863b0712bb540857ff20b8bbcc5c683532c98f41a5ce7a2"
+        },
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/split_input_sha256/artifacts~1c_generator_split_v1~1coverage.json",
+          "sha256": "f0ade6d934d0c563c863b0712bb540857ff20b8bbcc5c683532c98f41a5ce7a2"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 259061
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "a263a4df9bffc19a4a9fd68f6d5700fefa9d5f8b2ef931bb915ca79685e548a4",
+      "packaged": false,
+      "path": "artifacts/c_generator_split_v1/indices.npz",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/data_binding_sha256/artifacts~1c_generator_split_v1~1indices.npz",
+          "sha256": "a263a4df9bffc19a4a9fd68f6d5700fefa9d5f8b2ef931bb915ca79685e548a4"
+        },
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/split_input_sha256/artifacts~1c_generator_split_v1~1indices.npz",
+          "sha256": "a263a4df9bffc19a4a9fd68f6d5700fefa9d5f8b2ef931bb915ca79685e548a4"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 21826
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "06ccdb2026d363504e5ac4f57b085e394b7eda395e722edf112d1197b08f2c4a",
+      "package_matches_observed_source": true,
+      "package_sha256": "06ccdb2026d363504e5ac4f57b085e394b7eda395e722edf112d1197b08f2c4a",
+      "packaged": true,
+      "path": "artifacts/c_generator_split_v1/summary.json",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/data_binding_sha256/artifacts~1c_generator_split_v1~1summary.json",
+          "sha256": "06ccdb2026d363504e5ac4f57b085e394b7eda395e722edf112d1197b08f2c4a"
+        },
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/split_input_sha256/artifacts~1c_generator_split_v1~1summary.json",
+          "sha256": "06ccdb2026d363504e5ac4f57b085e394b7eda395e722edf112d1197b08f2c4a"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 9576
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "34234534087446830d80488e6906a0f9741bc4a258f21c351dbce4254da7c159",
+      "package_matches_observed_source": true,
+      "package_sha256": "34234534087446830d80488e6906a0f9741bc4a258f21c351dbce4254da7c159",
+      "packaged": true,
+      "path": "artifacts/c_generator_split_v1/validation.json",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/data_binding_sha256/artifacts~1c_generator_split_v1~1validation.json",
+          "sha256": "34234534087446830d80488e6906a0f9741bc4a258f21c351dbce4254da7c159"
+        },
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/split_input_sha256/artifacts~1c_generator_split_v1~1validation.json",
+          "sha256": "34234534087446830d80488e6906a0f9741bc4a258f21c351dbce4254da7c159"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 6325
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "e8136dad116f1a831592fe68f31d3f83c6754c8623738d56a549f634263bfb06",
+      "packaged": false,
+      "path": "artifacts/c_generator_training_v1/manifest.json",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/data_binding_sha256/artifacts~1c_generator_training_v1~1manifest.json",
+          "sha256": "e8136dad116f1a831592fe68f31d3f83c6754c8623738d56a549f634263bfb06"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 8235
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "9317f22e45f43afaee962dd11e8962244743451b1b33cda427ff41f60d4a1b81",
+      "packaged": false,
+      "path": "artifacts/c_generator_training_v1/quality_panel.json",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/data_binding_sha256/artifacts~1c_generator_training_v1~1quality_panel.json",
+          "sha256": "9317f22e45f43afaee962dd11e8962244743451b1b33cda427ff41f60d4a1b81"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 3760
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "84e860dcef01745d7b1c85d9febba77c0ed817af90b7b230cda83c403afdad32",
+      "package_matches_observed_source": true,
+      "package_sha256": "84e860dcef01745d7b1c85d9febba77c0ed817af90b7b230cda83c403afdad32",
+      "packaged": true,
+      "path": "artifacts/c_icee_frozen_test_v1/frozen_manifest.json",
+      "recorded_hash_references": [],
+      "source_present": true,
+      "source_size_bytes": 244483
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "429e234a3771c3a4bf9f1c1d4fc36151b104278f139827c1aba9b874fc486a72",
+      "package_matches_observed_source": true,
+      "package_sha256": "429e234a3771c3a4bf9f1c1d4fc36151b104278f139827c1aba9b874fc486a72",
+      "packaged": true,
+      "path": "artifacts/c_synthetic_banks_v1/n13793/conditions.json",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/consumed_sha256/artifacts~1c_synthetic_banks_v1~1n13793~1conditions.json",
+          "sha256": "429e234a3771c3a4bf9f1c1d4fc36151b104278f139827c1aba9b874fc486a72"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 282
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "9f2e926c1efc5212fea38bb21aba0f770454589da53880cd97813e4ae2b977f6",
+      "packaged": false,
+      "path": "artifacts/c_synthetic_banks_v1/n13793/conditions.npz",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/consumed_sha256/artifacts~1c_synthetic_banks_v1~1n13793~1conditions.npz",
+          "sha256": "9f2e926c1efc5212fea38bb21aba0f770454589da53880cd97813e4ae2b977f6"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 1216120
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "30fa5e85fe4a3b84fffeb44519c537bacfe110c764d6e604d7fc5c7cac1d2f51",
+      "packaged": false,
+      "path": "artifacts/c_synthetic_banks_v1/n13793/manifest.json",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/consumed_sha256/artifacts~1c_synthetic_banks_v1~1n13793~1manifest.json",
+          "sha256": "30fa5e85fe4a3b84fffeb44519c537bacfe110c764d6e604d7fc5c7cac1d2f51"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 93792
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "195746437e2d01932647aa9b7d424ce313c824bd9a0d86005effb93ea2fb2f27",
+      "package_matches_observed_source": true,
+      "package_sha256": "195746437e2d01932647aa9b7d424ce313c824bd9a0d86005effb93ea2fb2f27",
+      "packaged": true,
+      "path": "configs/c_generator_g4_training_v1.json",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/code_sha256/configs~1c_generator_g4_training_v1.json",
+          "sha256": "195746437e2d01932647aa9b7d424ce313c824bd9a0d86005effb93ea2fb2f27"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 2598
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "5e4b9febb6b84ca4a6cf8c486cc9e1760ca3e8fe480f72214b0a50ee67ab09cd",
+      "package_matches_observed_source": true,
+      "package_sha256": "5e4b9febb6b84ca4a6cf8c486cc9e1760ca3e8fe480f72214b0a50ee67ab09cd",
+      "packaged": true,
+      "path": "configs/c_generator_g5_training_v1.json",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/code_sha256/configs~1c_generator_g5_training_v1.json",
+          "sha256": "5e4b9febb6b84ca4a6cf8c486cc9e1760ca3e8fe480f72214b0a50ee67ab09cd"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 2260
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "fec2f8107df6997a09ac6f3836cc64363260196bacd62575c388b3e815fceda0",
+      "package_matches_observed_source": true,
+      "package_sha256": "fec2f8107df6997a09ac6f3836cc64363260196bacd62575c388b3e815fceda0",
+      "packaged": true,
+      "path": "configs/c_generator_g6_training_v1.json",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/code_sha256/configs~1c_generator_g6_training_v1.json",
+          "sha256": "fec2f8107df6997a09ac6f3836cc64363260196bacd62575c388b3e815fceda0"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 2457
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "fe3af56efd19bafaa9c75efd47120ac077a07422b93ba596204febab2aece948",
+      "package_matches_observed_source": true,
+      "package_sha256": "fe3af56efd19bafaa9c75efd47120ac077a07422b93ba596204febab2aece948",
+      "packaged": true,
+      "path": "configs/c_generator_g8_training_v1.json",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/code_sha256/configs~1c_generator_g8_training_v1.json",
+          "sha256": "fe3af56efd19bafaa9c75efd47120ac077a07422b93ba596204febab2aece948"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 4304
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "f45977294fa458ec39278cdb6a9c6d9a43612cf556e9bf7ee5ab95f9498ddf4c",
+      "package_matches_observed_source": true,
+      "package_sha256": "f45977294fa458ec39278cdb6a9c6d9a43612cf556e9bf7ee5ab95f9498ddf4c",
+      "packaged": true,
+      "path": "configs/c_generator_pilot_v1.json",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/code_sha256/configs~1c_generator_pilot_v1.json",
+          "sha256": "f45977294fa458ec39278cdb6a9c6d9a43612cf556e9bf7ee5ab95f9498ddf4c"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 2057
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "82af1d9db5349a1c0f7c8bdb4c6a86b1511a1915fdeeec13fcbdc5d302243d11",
+      "package_matches_observed_source": true,
+      "package_sha256": "82af1d9db5349a1c0f7c8bdb4c6a86b1511a1915fdeeec13fcbdc5d302243d11",
+      "packaged": true,
+      "path": "configs/c_generator_training_v1.json",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/code_sha256/configs~1c_generator_training_v1.json",
+          "sha256": "82af1d9db5349a1c0f7c8bdb4c6a86b1511a1915fdeeec13fcbdc5d302243d11"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 1285
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "edd0bd8e690ed4ff6bbdafd73342c69d1ad39096c1ed7f0c76bd6dd997d767a2",
+      "package_matches_observed_source": true,
+      "package_sha256": "edd0bd8e690ed4ff6bbdafd73342c69d1ad39096c1ed7f0c76bd6dd997d767a2",
+      "packaged": true,
+      "path": "provenance/reference_sources/c_generator/GSN-HydroCel-128.sfp",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/data_binding_sha256/provenance~1reference_sources~1c_generator~1GSN-HydroCel-128.sfp",
+          "sha256": "edd0bd8e690ed4ff6bbdafd73342c69d1ad39096c1ed7f0c76bd6dd997d767a2"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 5297
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "a1781b427dddb2c469c4283a984f8818e3e8a279887ac7a653664fe3e38ab031",
+      "package_matches_observed_source": true,
+      "package_sha256": "a1781b427dddb2c469c4283a984f8818e3e8a279887ac7a653664fe3e38ab031",
+      "packaged": true,
+      "path": "scripts/c_03_train_generators.py",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/code_sha256/scripts~1c_03_train_generators.py",
+          "sha256": "a1781b427dddb2c469c4283a984f8818e3e8a279887ac7a653664fe3e38ab031"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 535
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "6145447ca6e5b9ffd7ccabeb748b467c03461fc9adbd66299e400749c17d0f74",
+      "package_matches_observed_source": true,
+      "package_sha256": "6145447ca6e5b9ffd7ccabeb748b467c03461fc9adbd66299e400749c17d0f74",
+      "packaged": true,
+      "path": "scripts/c_07_train_g4.py",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/code_sha256/scripts~1c_07_train_g4.py",
+          "sha256": "6145447ca6e5b9ffd7ccabeb748b467c03461fc9adbd66299e400749c17d0f74"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 890
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "cb1d5ac955ae5656032aa7f8da980973d6fbbc2305f2a411ba27c50470dec5b2",
+      "package_matches_observed_source": true,
+      "package_sha256": "cb1d5ac955ae5656032aa7f8da980973d6fbbc2305f2a411ba27c50470dec5b2",
+      "packaged": true,
+      "path": "scripts/c_15_train_g5.py",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/code_sha256/scripts~1c_15_train_g5.py",
+          "sha256": "cb1d5ac955ae5656032aa7f8da980973d6fbbc2305f2a411ba27c50470dec5b2"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 1236
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "d1b280540f5fbd752e36cf0b44e3b6db53a5e0c6f7cef74ff6094a1e7e7ed6e0",
+      "package_matches_observed_source": true,
+      "package_sha256": "d1b280540f5fbd752e36cf0b44e3b6db53a5e0c6f7cef74ff6094a1e7e7ed6e0",
+      "packaged": true,
+      "path": "scripts/c_22_train_g6.py",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/code_sha256/scripts~1c_22_train_g6.py",
+          "sha256": "d1b280540f5fbd752e36cf0b44e3b6db53a5e0c6f7cef74ff6094a1e7e7ed6e0"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 1140
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "5d76bcffbdd45dd654a09588485c707fb6464b40c68605789d8c817892493ff2",
+      "package_matches_observed_source": true,
+      "package_sha256": "5d76bcffbdd45dd654a09588485c707fb6464b40c68605789d8c817892493ff2",
+      "packaged": true,
+      "path": "scripts/c_23_sample_g6.py",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/consumed_sha256/scripts~1c_23_sample_g6.py",
+          "sha256": "5d76bcffbdd45dd654a09588485c707fb6464b40c68605789d8c817892493ff2"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 1065
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "a781100a4f2fcc8668daef507cf7b0685f5efb65b671d05cda928fc3e96d143e",
+      "package_matches_observed_source": true,
+      "package_sha256": "a781100a4f2fcc8668daef507cf7b0685f5efb65b671d05cda928fc3e96d143e",
+      "packaged": true,
+      "path": "scripts/c_35_train_g8.py",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/code_sha256/scripts~1c_35_train_g8.py",
+          "sha256": "a781100a4f2fcc8668daef507cf7b0685f5efb65b671d05cda928fc3e96d143e"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 1159
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "e85b4a112cb66b36ef62f82f0002b51e8bc22f4b0a24e569711b9b2fd638892c",
+      "package_matches_observed_source": true,
+      "package_sha256": "e85b4a112cb66b36ef62f82f0002b51e8bc22f4b0a24e569711b9b2fd638892c",
+      "packaged": true,
+      "path": "scripts/c_37_sample_g8.py",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/consumed_sha256/scripts~1c_37_sample_g8.py",
+          "sha256": "e85b4a112cb66b36ef62f82f0002b51e8bc22f4b0a24e569711b9b2fd638892c"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 1098
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "0f6f552a089826cd0805b6909354c64aee63dbb4b5e977a3afd4d7b973dfdf0e",
+      "package_matches_observed_source": true,
+      "package_sha256": "0f6f552a089826cd0805b6909354c64aee63dbb4b5e977a3afd4d7b973dfdf0e",
+      "packaged": true,
+      "path": "scripts/c_39_build_g8_bank.py",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/code_sha256/scripts~1c_39_build_g8_bank.py",
+          "sha256": "0f6f552a089826cd0805b6909354c64aee63dbb4b5e977a3afd4d7b973dfdf0e"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 873
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "267fe06cd2d6e89a34399a288c383536fbda95b0179a9743f74023e97a0ffd41",
+      "package_matches_observed_source": true,
+      "package_sha256": "267fe06cd2d6e89a34399a288c383536fbda95b0179a9743f74023e97a0ffd41",
+      "packaged": true,
+      "path": "scripts/data/c_00a_build_generator_split.py",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/data_binding_sha256/scripts~1data~1c_00a_build_generator_split.py",
+          "sha256": "267fe06cd2d6e89a34399a288c383536fbda95b0179a9743f74023e97a0ffd41"
+        },
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/split_input_sha256/scripts~1data~1c_00a_build_generator_split.py",
+          "sha256": "267fe06cd2d6e89a34399a288c383536fbda95b0179a9743f74023e97a0ffd41"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 18342
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "80e5d4e8b45ada42d3f66228ec082fc855636f8b2ea05e0ea823e9db66e6b086",
+      "package_matches_observed_source": true,
+      "package_sha256": "80e5d4e8b45ada42d3f66228ec082fc855636f8b2ea05e0ea823e9db66e6b086",
+      "packaged": true,
+      "path": "scripts/data/c_00b_validate_generator_split.py",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/data_binding_sha256/scripts~1data~1c_00b_validate_generator_split.py",
+          "sha256": "80e5d4e8b45ada42d3f66228ec082fc855636f8b2ea05e0ea823e9db66e6b086"
+        },
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/split_input_sha256/scripts~1data~1c_00b_validate_generator_split.py",
+          "sha256": "80e5d4e8b45ada42d3f66228ec082fc855636f8b2ea05e0ea823e9db66e6b086"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 24424
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "1914c7b796f059dba74bdacb359b96aaa045991092136a985ee80a9fd4b64eda",
+      "package_matches_observed_source": true,
+      "package_sha256": "1914c7b796f059dba74bdacb359b96aaa045991092136a985ee80a9fd4b64eda",
+      "packaged": true,
+      "path": "src/eeg_gaze/c_generator_control.py",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/code_sha256/src~1eeg_gaze~1c_generator_control.py",
+          "sha256": "1914c7b796f059dba74bdacb359b96aaa045991092136a985ee80a9fd4b64eda"
+        },
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/code_sha256/src~1eeg_gaze~1c_generator_control.py",
+          "sha256": "1914c7b796f059dba74bdacb359b96aaa045991092136a985ee80a9fd4b64eda"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 5738
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "0a5807fad05570a9e654bb17bc15b6385b808c274a0f53c73718c848e300ad2f",
+      "package_matches_observed_source": true,
+      "package_sha256": "0a5807fad05570a9e654bb17bc15b6385b808c274a0f53c73718c848e300ad2f",
+      "packaged": true,
+      "path": "src/eeg_gaze/c_generator_data.py",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/code_sha256/src~1eeg_gaze~1c_generator_data.py",
+          "sha256": "0a5807fad05570a9e654bb17bc15b6385b808c274a0f53c73718c848e300ad2f"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 25530
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "e745e419c6c0f9be320f0e40e5059fc3e6c974b70e47244a1a8654a3e1e236d4",
+      "package_matches_observed_source": true,
+      "package_sha256": "e745e419c6c0f9be320f0e40e5059fc3e6c974b70e47244a1a8654a3e1e236d4",
+      "packaged": true,
+      "path": "src/eeg_gaze/c_generator_g4_model.py",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/code_sha256/src~1eeg_gaze~1c_generator_g4_model.py",
+          "sha256": "e745e419c6c0f9be320f0e40e5059fc3e6c974b70e47244a1a8654a3e1e236d4"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 16974
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "4ade43b7d7fbcfe8d7ca3929025ebc6f53e537267fb36e41fbc62c2596aa72a6",
+      "package_matches_observed_source": true,
+      "package_sha256": "4ade43b7d7fbcfe8d7ca3929025ebc6f53e537267fb36e41fbc62c2596aa72a6",
+      "packaged": true,
+      "path": "src/eeg_gaze/c_generator_g4_training.py",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/code_sha256/src~1eeg_gaze~1c_generator_g4_training.py",
+          "sha256": "4ade43b7d7fbcfe8d7ca3929025ebc6f53e537267fb36e41fbc62c2596aa72a6"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 28196
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "5a3884d3ea42fb3aa3145dc1a1b1d800a99c3e6895cd4ea0e1aa63441cdeddfc",
+      "package_matches_observed_source": true,
+      "package_sha256": "5a3884d3ea42fb3aa3145dc1a1b1d800a99c3e6895cd4ea0e1aa63441cdeddfc",
+      "packaged": true,
+      "path": "src/eeg_gaze/c_generator_g5_model.py",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/code_sha256/src~1eeg_gaze~1c_generator_g5_model.py",
+          "sha256": "5a3884d3ea42fb3aa3145dc1a1b1d800a99c3e6895cd4ea0e1aa63441cdeddfc"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 17313
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "459d9a86952039813d3d42ea5b194f8183774e10bd076c4639e296c7040278eb",
+      "package_matches_observed_source": true,
+      "package_sha256": "459d9a86952039813d3d42ea5b194f8183774e10bd076c4639e296c7040278eb",
+      "packaged": true,
+      "path": "src/eeg_gaze/c_generator_g5_response.py",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/code_sha256/src~1eeg_gaze~1c_generator_g5_response.py",
+          "sha256": "459d9a86952039813d3d42ea5b194f8183774e10bd076c4639e296c7040278eb"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 20297
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "d860fbd11e17a48e41bf8099605806ff470ca56ebd75c138262368024a4b749a",
+      "package_matches_observed_source": true,
+      "package_sha256": "d860fbd11e17a48e41bf8099605806ff470ca56ebd75c138262368024a4b749a",
+      "packaged": true,
+      "path": "src/eeg_gaze/c_generator_g5_training.py",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/code_sha256/src~1eeg_gaze~1c_generator_g5_training.py",
+          "sha256": "d860fbd11e17a48e41bf8099605806ff470ca56ebd75c138262368024a4b749a"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 42397
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "4db13dc418f959fb421a0eebcca69d3d21d63c4b24bf63199e17a16bda5f9627",
+      "package_matches_observed_source": true,
+      "package_sha256": "4db13dc418f959fb421a0eebcca69d3d21d63c4b24bf63199e17a16bda5f9627",
+      "packaged": true,
+      "path": "src/eeg_gaze/c_generator_g6_distribution.py",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/code_sha256/src~1eeg_gaze~1c_generator_g6_distribution.py",
+          "sha256": "4db13dc418f959fb421a0eebcca69d3d21d63c4b24bf63199e17a16bda5f9627"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 4886
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "e597ef57c78d55650fe602fadc0e38abea7d07d9029f20cbfe24c60119aaa988",
+      "package_matches_observed_source": true,
+      "package_sha256": "e597ef57c78d55650fe602fadc0e38abea7d07d9029f20cbfe24c60119aaa988",
+      "packaged": true,
+      "path": "src/eeg_gaze/c_generator_g6_model.py",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/code_sha256/src~1eeg_gaze~1c_generator_g6_model.py",
+          "sha256": "e597ef57c78d55650fe602fadc0e38abea7d07d9029f20cbfe24c60119aaa988"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 8407
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "82d5b5aeb48fd4ed34ff8326b1379aa7c061a539f9cf4391f90f8302cdf4c4ca",
+      "package_matches_observed_source": true,
+      "package_sha256": "82d5b5aeb48fd4ed34ff8326b1379aa7c061a539f9cf4391f90f8302cdf4c4ca",
+      "packaged": true,
+      "path": "src/eeg_gaze/c_generator_g6_sampling.py",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/consumed_sha256/src~1eeg_gaze~1c_generator_g6_sampling.py",
+          "sha256": "82d5b5aeb48fd4ed34ff8326b1379aa7c061a539f9cf4391f90f8302cdf4c4ca"
+        },
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/code_sha256/src~1eeg_gaze~1c_generator_g6_sampling.py",
+          "sha256": "82d5b5aeb48fd4ed34ff8326b1379aa7c061a539f9cf4391f90f8302cdf4c4ca"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 13476
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "17d8be02f1b5446ed82436bc0458921a8c60a8cf5f976eac95c7cd53cd11e852",
+      "package_matches_observed_source": true,
+      "package_sha256": "17d8be02f1b5446ed82436bc0458921a8c60a8cf5f976eac95c7cd53cd11e852",
+      "packaged": true,
+      "path": "src/eeg_gaze/c_generator_g6_training.py",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/code_sha256/src~1eeg_gaze~1c_generator_g6_training.py",
+          "sha256": "17d8be02f1b5446ed82436bc0458921a8c60a8cf5f976eac95c7cd53cd11e852"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 37988
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "abab17c4f464d2a56a968676d652da496d72d4ca1e9500796a48ff3b93241dea",
+      "package_matches_observed_source": true,
+      "package_sha256": "abab17c4f464d2a56a968676d652da496d72d4ca1e9500796a48ff3b93241dea",
+      "packaged": true,
+      "path": "src/eeg_gaze/c_generator_g7_sampling.py",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/consumed_sha256/src~1eeg_gaze~1c_generator_g7_sampling.py",
+          "sha256": "abab17c4f464d2a56a968676d652da496d72d4ca1e9500796a48ff3b93241dea"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 20558
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "d7c6cc0a9d408af6735d0bebee8cb0cbbabbe3c97efb2ecd0acd47b94e24188b",
+      "package_matches_observed_source": true,
+      "package_sha256": "d7c6cc0a9d408af6735d0bebee8cb0cbbabbe3c97efb2ecd0acd47b94e24188b",
+      "packaged": true,
+      "path": "src/eeg_gaze/c_generator_g8_model.py",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/code_sha256/src~1eeg_gaze~1c_generator_g8_model.py",
+          "sha256": "d7c6cc0a9d408af6735d0bebee8cb0cbbabbe3c97efb2ecd0acd47b94e24188b"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 12610
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "2f27ee345dcf04a1fc8728521da1387c14419c8b383cfe4eacb10647349e85c2",
+      "package_matches_observed_source": true,
+      "package_sha256": "2f27ee345dcf04a1fc8728521da1387c14419c8b383cfe4eacb10647349e85c2",
+      "packaged": true,
+      "path": "src/eeg_gaze/c_generator_g8_prior_training.py",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/code_sha256/src~1eeg_gaze~1c_generator_g8_prior_training.py",
+          "sha256": "2f27ee345dcf04a1fc8728521da1387c14419c8b383cfe4eacb10647349e85c2"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 24566
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "55ef046ee811c977e791eb6f3b8477042ab45ef4a4165a67ad9a02b409aeb506",
+      "package_matches_observed_source": true,
+      "package_sha256": "55ef046ee811c977e791eb6f3b8477042ab45ef4a4165a67ad9a02b409aeb506",
+      "packaged": true,
+      "path": "src/eeg_gaze/c_generator_g8_production.py",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/code_sha256/src~1eeg_gaze~1c_generator_g8_production.py",
+          "sha256": "55ef046ee811c977e791eb6f3b8477042ab45ef4a4165a67ad9a02b409aeb506"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 19925
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "ce53f3d352ab702576244d4287ddf057b4c25a7bedbd3fb7b86b2371e5529a9c",
+      "package_matches_observed_source": true,
+      "package_sha256": "ce53f3d352ab702576244d4287ddf057b4c25a7bedbd3fb7b86b2371e5529a9c",
+      "packaged": true,
+      "path": "src/eeg_gaze/c_generator_g8_quality.py",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/code_sha256/src~1eeg_gaze~1c_generator_g8_quality.py",
+          "sha256": "ce53f3d352ab702576244d4287ddf057b4c25a7bedbd3fb7b86b2371e5529a9c"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 6180
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "c9fc571fcd1166618de8b68fbd9dd52f3623b56098fc724fb856ca6ad734c4d9",
+      "package_matches_observed_source": true,
+      "package_sha256": "c9fc571fcd1166618de8b68fbd9dd52f3623b56098fc724fb856ca6ad734c4d9",
+      "packaged": true,
+      "path": "src/eeg_gaze/c_generator_g8_sampling.py",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/consumed_sha256/src~1eeg_gaze~1c_generator_g8_sampling.py",
+          "sha256": "c9fc571fcd1166618de8b68fbd9dd52f3623b56098fc724fb856ca6ad734c4d9"
+        },
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/code_sha256/src~1eeg_gaze~1c_generator_g8_sampling.py",
+          "sha256": "c9fc571fcd1166618de8b68fbd9dd52f3623b56098fc724fb856ca6ad734c4d9"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 18150
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "2b4f3296ff6fafd874ea9922746a2c37317574ac676af25aa08851fd65846e1b",
+      "package_matches_observed_source": true,
+      "package_sha256": "2b4f3296ff6fafd874ea9922746a2c37317574ac676af25aa08851fd65846e1b",
+      "packaged": true,
+      "path": "src/eeg_gaze/c_generator_g8_statistics.py",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/code_sha256/src~1eeg_gaze~1c_generator_g8_statistics.py",
+          "sha256": "2b4f3296ff6fafd874ea9922746a2c37317574ac676af25aa08851fd65846e1b"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 19903
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "85e2607cb3608f637662c31d9ec5677a2d5cc878fad413f2242140bf13bd7509",
+      "package_matches_observed_source": true,
+      "package_sha256": "85e2607cb3608f637662c31d9ec5677a2d5cc878fad413f2242140bf13bd7509",
+      "packaged": true,
+      "path": "src/eeg_gaze/c_generator_g8_training.py",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/code_sha256/src~1eeg_gaze~1c_generator_g8_training.py",
+          "sha256": "85e2607cb3608f637662c31d9ec5677a2d5cc878fad413f2242140bf13bd7509"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 42986
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "dd2983512d986df2027794fc02e49c52aaf4df2d746a2d8bafc38dd493ab1d47",
+      "package_matches_observed_source": true,
+      "package_sha256": "dd2983512d986df2027794fc02e49c52aaf4df2d746a2d8bafc38dd493ab1d47",
+      "packaged": true,
+      "path": "src/eeg_gaze/c_generator_models.py",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/code_sha256/src~1eeg_gaze~1c_generator_models.py",
+          "sha256": "dd2983512d986df2027794fc02e49c52aaf4df2d746a2d8bafc38dd493ab1d47"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 25926
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "43358c2632fbd1399be1127df2618baf14ff27e4f9b18808ba48cd7a80ec14d4",
+      "package_matches_observed_source": true,
+      "package_sha256": "43358c2632fbd1399be1127df2618baf14ff27e4f9b18808ba48cd7a80ec14d4",
+      "packaged": true,
+      "path": "src/eeg_gaze/c_generator_pilot.py",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/code_sha256/src~1eeg_gaze~1c_generator_pilot.py",
+          "sha256": "43358c2632fbd1399be1127df2618baf14ff27e4f9b18808ba48cd7a80ec14d4"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 22934
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "2fa718438d8b8a9eef4eaf726eb42504eff09165cb1e2f564c958c419905e9c7",
+      "package_matches_observed_source": true,
+      "package_sha256": "2fa718438d8b8a9eef4eaf726eb42504eff09165cb1e2f564c958c419905e9c7",
+      "packaged": true,
+      "path": "src/eeg_gaze/c_generator_quality.py",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/code_sha256/src~1eeg_gaze~1c_generator_quality.py",
+          "sha256": "2fa718438d8b8a9eef4eaf726eb42504eff09165cb1e2f564c958c419905e9c7"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 17525
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "172b0219c9bbdaa4feee1c23b621c3e8919ce9bdc5377821d87bc51484a47781",
+      "package_matches_observed_source": true,
+      "package_sha256": "172b0219c9bbdaa4feee1c23b621c3e8919ce9bdc5377821d87bc51484a47781",
+      "packaged": true,
+      "path": "src/eeg_gaze/c_generator_training.py",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/code_sha256/src~1eeg_gaze~1c_generator_training.py",
+          "sha256": "172b0219c9bbdaa4feee1c23b621c3e8919ce9bdc5377821d87bc51484a47781"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 28756
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "95f9921575429da2a4081865594825106f87dfee7b5bb4fdbd686a492583ca85",
+      "package_matches_observed_source": true,
+      "package_sha256": "95f9921575429da2a4081865594825106f87dfee7b5bb4fdbd686a492583ca85",
+      "packaged": true,
+      "path": "src/eeg_gaze/c_generator_training_data.py",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/code_sha256/src~1eeg_gaze~1c_generator_training_data.py",
+          "sha256": "95f9921575429da2a4081865594825106f87dfee7b5bb4fdbd686a492583ca85"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 12764
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "7b662254dee229d4d3fe8ba13718feb432aaffd4c2157d021cef69ddab07c1d6",
+      "package_matches_observed_source": true,
+      "package_sha256": "7b662254dee229d4d3fe8ba13718feb432aaffd4c2157d021cef69ddab07c1d6",
+      "packaged": true,
+      "path": "src/eeg_gaze/c_generator_validation_metrics.py",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/code_sha256/src~1eeg_gaze~1c_generator_validation_metrics.py",
+          "sha256": "7b662254dee229d4d3fe8ba13718feb432aaffd4c2157d021cef69ddab07c1d6"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 29573
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "d5bceed8d8ac2015705c1b511c7339e06d4b130eba65e4482447d7ae39339fb4",
+      "package_matches_observed_source": true,
+      "package_sha256": "d5bceed8d8ac2015705c1b511c7339e06d4b130eba65e4482447d7ae39339fb4",
+      "packaged": true,
+      "path": "src/eeg_gaze/c_synthetic_banks.py",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/consumed_sha256/src~1eeg_gaze~1c_synthetic_banks.py",
+          "sha256": "d5bceed8d8ac2015705c1b511c7339e06d4b130eba65e4482447d7ae39339fb4"
+        },
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/code_sha256/src~1eeg_gaze~1c_synthetic_banks.py",
+          "sha256": "d5bceed8d8ac2015705c1b511c7339e06d4b130eba65e4482447d7ae39339fb4"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 31024
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "812aa78de82e61d48d0801283a1515ecc46f20e01be596244fa9a7e0d8bbcc8e",
+      "package_matches_observed_source": true,
+      "package_sha256": "812aa78de82e61d48d0801283a1515ecc46f20e01be596244fa9a7e0d8bbcc8e",
+      "packaged": true,
+      "path": "src/eeg_gaze/c_synthetic_g5_banks.py",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/consumed_sha256/src~1eeg_gaze~1c_synthetic_g5_banks.py",
+          "sha256": "812aa78de82e61d48d0801283a1515ecc46f20e01be596244fa9a7e0d8bbcc8e"
+        },
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/code_sha256/src~1eeg_gaze~1c_synthetic_g5_banks.py",
+          "sha256": "812aa78de82e61d48d0801283a1515ecc46f20e01be596244fa9a7e0d8bbcc8e"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 23309
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "853201a769e9e5d0027b63c07a3f56c84b3a801287fb353efb276a9101d5b717",
+      "package_matches_observed_source": true,
+      "package_sha256": "853201a769e9e5d0027b63c07a3f56c84b3a801287fb353efb276a9101d5b717",
+      "packaged": true,
+      "path": "src/eeg_gaze/data/clean_split.py",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/data_binding_sha256/src~1eeg_gaze~1data~1clean_split.py",
+          "sha256": "853201a769e9e5d0027b63c07a3f56c84b3a801287fb353efb276a9101d5b717"
+        },
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/split_input_sha256/src~1eeg_gaze~1data~1clean_split.py",
+          "sha256": "853201a769e9e5d0027b63c07a3f56c84b3a801287fb353efb276a9101d5b717"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 14918
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "c370f523d522e3376102e4dd172016bf153b3f245e351ea907f9a4166161a2f0",
+      "package_matches_observed_source": true,
+      "package_sha256": "c370f523d522e3376102e4dd172016bf153b3f245e351ea907f9a4166161a2f0",
+      "packaged": true,
+      "path": "src/eeg_gaze/data/deduplicate.py",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/data_binding_sha256/src~1eeg_gaze~1data~1deduplicate.py",
+          "sha256": "c370f523d522e3376102e4dd172016bf153b3f245e351ea907f9a4166161a2f0"
+        },
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/split_input_sha256/src~1eeg_gaze~1data~1deduplicate.py",
+          "sha256": "c370f523d522e3376102e4dd172016bf153b3f245e351ea907f9a4166161a2f0"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 9024
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "ba10cde9256f4edb243e1d84c31053f1ef0e3a8ddbfc0bcc2e7e9e30be276470",
+      "package_matches_observed_source": true,
+      "package_sha256": "ba10cde9256f4edb243e1d84c31053f1ef0e3a8ddbfc0bcc2e7e9e30be276470",
+      "packaged": true,
+      "path": "src/eeg_gaze/data/io.py",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/code_sha256/src~1eeg_gaze~1data~1io.py",
+          "sha256": "ba10cde9256f4edb243e1d84c31053f1ef0e3a8ddbfc0bcc2e7e9e30be276470"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 2855
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "f93dbf3a9ad57fd4c0c5e2bbc93c416d6e02e51fdd031dd0dfc04b68328b2884",
+      "package_matches_observed_source": true,
+      "package_sha256": "f93dbf3a9ad57fd4c0c5e2bbc93c416d6e02e51fdd031dd0dfc04b68328b2884",
+      "packaged": true,
+      "path": "src/eeg_gaze/data/split_validation.py",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/data_binding_sha256/src~1eeg_gaze~1data~1split_validation.py",
+          "sha256": "f93dbf3a9ad57fd4c0c5e2bbc93c416d6e02e51fdd031dd0dfc04b68328b2884"
+        },
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/split_input_sha256/src~1eeg_gaze~1data~1split_validation.py",
+          "sha256": "f93dbf3a9ad57fd4c0c5e2bbc93c416d6e02e51fdd031dd0dfc04b68328b2884"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 32069
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "3f8c02990256d33dd51b7e52d6ca67afa8439e6a97f09218e2115cec7149bdb9",
+      "package_matches_observed_source": true,
+      "package_sha256": "3f8c02990256d33dd51b7e52d6ca67afa8439e6a97f09218e2115cec7149bdb9",
+      "packaged": true,
+      "path": "src/eeg_gaze/development_data.py",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/code_sha256/src~1eeg_gaze~1development_data.py",
+          "sha256": "3f8c02990256d33dd51b7e52d6ca67afa8439e6a97f09218e2115cec7149bdb9"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 16833
+    },
+    {
+      "all_recorded_hashes_match": true,
+      "observation": "full-file SHA256 recomputed from original bytes",
+      "observed_sha256": "1aa2ae9d1285606ed1258893b65eddd648824fe7924a338de01f7f3a8bb6666f",
+      "package_matches_observed_source": true,
+      "package_sha256": "1aa2ae9d1285606ed1258893b65eddd648824fe7924a338de01f7f3a8bb6666f",
+      "packaged": true,
+      "path": "src/eeg_gaze/research_bplus_sampling.py",
+      "recorded_hash_references": [
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/data_binding_sha256/src~1eeg_gaze~1research_bplus_sampling.py",
+          "sha256": "1aa2ae9d1285606ed1258893b65eddd648824fe7924a338de01f7f3a8bb6666f"
+        },
+        {
+          "document": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/manifest.json",
+          "json_pointer": "/contract/training_contract/split_input_sha256/src~1eeg_gaze~1research_bplus_sampling.py",
+          "sha256": "1aa2ae9d1285606ed1258893b65eddd648824fe7924a338de01f7f3a8bb6666f"
+        }
+      ],
+      "source_present": true,
+      "source_size_bytes": 17244
+    }
+  ],
+  "failed_checks": [],
+  "hash_mismatches": [],
+  "limitations": [
+    "Raw archive labels/EEG were not opened: equality of the observed saved gaze values to the raw measured gaze is supported by archived code/data bindings, not independently remeasured in this audit.",
+    "The frozen split certificate describes a within-recording generator split; its 20 published subject labels are not verified distinct biological persons. Metadata checks do not independently reestablish the original raw-signal overlap/identity certificates.",
+    "The selected G6 epoch30 and G8 epoch32 checkpoint files are absent at their recorded canonical paths. Their weights cannot be independently loaded/rehashed or used for a verified rerun here.",
+    "The G6 training feature_reference.npz is also absent at its canonical path; only its recorded digest and metadata are available. The historical overlap_window_edges.npz is present but was not opened in this selected-bank audit.",
+    "The selected 500-case validation conditions.npz and EEG array are absent at their recorded canonical paths. Panel identity, membership, count and checkpoint match are verified through preserved metadata/hash bindings; its missing numerical arrays and historical metrics were not reevaluated.",
+    "Conditioning arrays contain real-derived continuous gaze/subject metadata and remain external to the repository. The locally byte-verified production EEG bank also remains external. This repository is a saved-results/source release, not distribution of a complete research dataset or pretrained generator.",
+    "One production bank/checkpoint and unequal real-information/update budgets remain scientific limits. This audit adds no evidence of privacy, causal benefit or generalization beyond the recorded study.",
+    "This audit does not resolve the separately documented manuscript learning-rate/epoch-cap omission; see audit/NUMERICAL_AUDIT.md."
+  ],
+  "observed_conditions": {
+    "array_schema": {
+      "bank_row": {
+        "dtype": "int64",
+        "shape": [
+          13793
+        ]
+      },
+      "condition_occurrence": {
+        "dtype": "int64",
+        "shape": [
+          13793
+        ]
+      },
+      "source_index": {
+        "dtype": "int64",
+        "shape": [
+          13793
+        ]
+      },
+      "stimulus_index": {
+        "dtype": "int64",
+        "shape": [
+          13793
+        ]
+      },
+      "subject_id": {
+        "dtype": "<U4",
+        "shape": [
+          13793
+        ]
+      },
+      "subject_index": {
+        "dtype": "int64",
+        "shape": [
+          13793
+        ]
+      },
+      "train_position": {
+        "dtype": "int64",
+        "shape": [
+          13793
+        ]
+      },
+      "xy_normalized": {
+        "dtype": "float32",
+        "shape": [
+          13793,
+          2
+        ]
+      },
+      "xy_pixels": {
+        "dtype": "float64",
+        "shape": [
+          13793,
+          2
+        ]
+      }
+    },
+    "byte_identical_paths": [
+      "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/conditions.npz",
+      "artifacts/c_generator_g6_sampling_v1/production/g6_epoch_030_euler_100/milestone_epoch_030/conditions.npz",
+      "artifacts/c_synthetic_banks_v1/n13793/conditions.npz"
+    ],
+    "condition_file_sha256": "9f2e926c1efc5212fea38bb21aba0f770454589da53880cd97813e4ae2b977f6",
+    "condition_occurrence_counts": {
+      "0": 9656,
+      "1": 4137
+    },
+    "conditioning_variables": "Measured continuous gaze xy, normalized with frozen inner-TRAIN moments, and published subject identity label. stimulus_index is balancing/provenance metadata, not a generator conditioning input.",
+    "inner_split_counts": {
+      "test": 2086,
+      "train": 9656,
+      "validation": 2051
+    },
+    "metadata_allocation_check": "Observed frozen TRAIN condition metadata, largest-remainder subject/stimulus allocation, seeded without-replacement top-up and global shuffle reproduce every train_position at condition_seed 20261118. No EEG/noise/model was generated.",
+    "normalization_formula": "((xy_pixels - normalization.xy_mean) / normalization.xy_std).astype(float32)",
+    "normalization_max_abs_error": 0.0,
+    "outer_split_counts": {
+      "excluded": 1883,
+      "test": 2779,
+      "train": 13793,
+      "validation": 3009
+    },
+    "repeated_conditions": 4137,
+    "rows": 13793,
+    "rows_or_coordinates_exported": false,
+    "source_multiplicity": {
+      "1": 5519,
+      "2": 4137
+    },
+    "stimulus_metadata_value_count": 26,
+    "subject_label_count": 20,
+    "subject_labels_interpretation": "Published identity labels, not verified distinct biological persons",
+    "unique_condition_overlap_with_inner_partitions": {
+      "test": 0,
+      "train": 9656,
+      "validation": 0
+    },
+    "unique_condition_overlap_with_outer_partitions": {
+      "excluded": 0,
+      "test": 0,
+      "train": 9656,
+      "validation": 0
+    },
+    "unique_source_indices": 9656
+  },
+  "observed_production_bank": {
+    "data_offset_bytes": 128,
+    "dtype": "float32",
+    "fortran_order": false,
+    "npy_version": [
+      1,
+      0
+    ],
+    "observation_method": "Full binary streaming SHA256 plus NPY header only. No numerical EEG payload was loaded or evaluated.",
+    "packaged": false,
+    "path": "artifacts/c_generator_g8_production_v1/g8_memory_epoch_032_euler_100/best_flow/bank/eeg.npy",
+    "sha256": "117c4410f1744fa37a922cb1bb4fad3bfb22c654c7598e00415c414c832cc852",
+    "shape": [
+      13793,
+      128,
+      500
+    ],
+    "size_bytes": 3531008128
+  },
+  "runtime": {
+    "numpy": "2.2.6",
+    "python": "3.12.3"
+  },
+  "saved_checkpoint_and_panel_evidence": {
+    "batch_size": 4,
+    "comparison_signature": "b063464a5bbfd798a2a600b3c0dfc89a99a37b2c3bd8149dbe2cc31db0850ba1",
+    "condition_seed": 20261118,
+    "g6_base_checkpoint_sha256": "a2461e591afaf44510e861e05f80428c5eaca18640300b452fe98d1e2139e140",
+    "g6_base_epoch": 30,
+    "g8_selected_checkpoint_sha256": "6c9575cb9f93db53d1f802841d589be65e95aff5eaa4902154fb6e1fc4efd768",
+    "g8_selected_epoch": 32,
+    "historical_no_test_declarations_are_not_a_new_runtime_trace": true,
+    "initial_noise_seed": 20261117,
+    "noise_policy": "PCG64 SeedSequence([initial_seed, bank_row]); identical to G6 production",
+    "panel_conditions_sha256_recorded_only": "69acfd3de84fabed5a30d17855b7a0fecd39dd5786a1e04709c19668e4c6d66b",
+    "panel_count": 500,
+    "panel_eeg_sha256_recorded_only": "e1665e30882be6ffa84efaee15fe60c05a5b3025d981d59f9a89afe47697d2e2",
+    "panel_signature": "15ebcd0102f7b5176efbf3f0547aaa631c0807d63d3ade0aaba0fa5990be9f82",
+    "panel_source_mapping_checks": {
+      "500_rows": true,
+      "mapping_to_inner_validation_exact": true,
+      "no_intersection_outer_validation_test_excluded": true,
+      "no_intersection_production_conditions": true,
+      "reference_500_rows": true,
+      "reference_mapping_to_inner_validation_exact": true,
+      "reference_no_intersection_outer_validation_test_excluded": true,
+      "reference_no_intersection_production_conditions": true
+    },
+    "paper_roster_and_augmentation_link": {
+      "augmentation_bank_pointer": "/contract/banks/1",
+      "augmentation_identity_note": "The frozen paper roster names g8_memory_epoch032; the full-augmentation manifest binds that name to the observed production EEG/conditions digests and selected checkpoint.",
+      "augmentation_manifest_path": "artifacts/c_full_augmentation_utility_v1/manifest.json",
+      "frozen_manifest_path": "artifacts/c_icee_frozen_test_v1/frozen_manifest.json",
+      "frozen_manifest_pointer": "/generator"
+    },
+    "precision": "float32",
+    "production_panel_equal_fields": {
+      "batch_size": true,
+      "checkpoint": true,
+      "checkpoint_sha256": true,
+      "epoch": true,
+      "precision": true,
+      "reference_sha256": true,
+      "sampler": true,
+      "sampling_steps": true,
+      "signal_clipping": true,
+      "training_contract": true,
+      "training_signature": true,
+      "variant": true
+    },
+    "production_signature": "689a4b2a127149c4ecb30b871f2a1d22ada9f19894fe54b6f23f685a568e8fc9",
+    "sampler": "flow_explicit_euler",
+    "sampling_steps": 100,
+    "saved_completed_training_epochs": 40,
+    "saved_generation_seconds_per_500": 672.2000000000407,
+    "saved_minimum_validation_flow_mse": 0.2566310780977459,
+    "selection_scope": "Epoch32 minimizes stored validation flow MSE; memory variant is explicitly selected after saved signal comparison, not an automatic universal scientific-quality winner. No predictor utility was evaluated by this production/panel selection step.",
+    "selection_statement": "User-selected memory variant after the 500-case signal comparison",
+    "signal_clipping": false,
+    "training_signature": "f3b9a16a3c00f34ec51f34a9ef9422fc6aaecfd809797a0fd96c26c385efc667"
+  },
+  "schema_version": 1,
+  "scope": "Read-only audit of frozen G8 production conditions, split lineage, local bank bytes, and saved checkpoint/development-panel identity. No raw EEG archive access, model loading, training, inference, EEG generation or test evaluation.",
+  "status": "pass_with_explicit_replay_limitations"
+}

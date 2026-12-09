@@ -1,0 +1,23 @@
+{
+  "axis_order": [
+    "sample",
+    "channel",
+    "time"
+  ],
+  "batch_size": 4,
+  "dtype": "float32",
+  "identity": {
+    "candidate": "g8_memory_epoch_032_euler_100",
+    "checkpoint_sha256": "6c9575cb9f93db53d1f802841d589be65e95aff5eaa4902154fb6e1fc4efd768",
+    "conditions_sha256": "9f2e926c1efc5212fea38bb21aba0f770454589da53880cd97813e4ae2b977f6",
+    "epoch": 32,
+    "signature": "689a4b2a127149c4ecb30b871f2a1d22ada9f19894fe54b6f23f685a568e8fc9",
+    "variant": "g8_memory"
+  },
+  "shape": [
+    13793,
+    128,
+    500
+  ],
+  "units": "original_archive_eeg_units"
+}

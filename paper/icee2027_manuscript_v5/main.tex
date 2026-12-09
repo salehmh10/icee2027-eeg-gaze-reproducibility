@@ -1,0 +1,155 @@
+\documentclass[conference,a4paper]{IEEEtran}
+\usepackage{cite}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{url}
+\title{Gaze-Conditioned EEG Synthesis for Data-Efficient Gaze Regression}
+\author{\IEEEauthorblockN{Saleh Mohammadhasani$^*$ and Mohammad Bagher Shamsollahi}
+\IEEEauthorblockA{Department of Electrical Engineering, Sharif University of Technology\\
+Tehran, Iran\\
+saleh.hasani83@sharif.edu, mbshams@sharif.edu\\
+$^*$Corresponding author}}
+\begin{document}
+\maketitle
+\begin{abstract}
+Synthetic EEG may help train gaze regressors when few real labeled windows are available. We study this possibility with a flow-matching generator conditioned on continuous gaze coordinates and participant identity. The model produces one-second, 128-channel windows using temporal, channel and spectral processing with latent memory. We evaluate a fixed bank of 13,793 windows with four regressors, three predictor seeds and disjoint participant identifiers across training, validation and test. On 2,779 real test windows, synthetic-only training exceeds full-real training error by 5.44--12.88 mm in coordinate root-mean-square error, but outperforms every corresponding 10\%-real control. Supplementing a 10\% real subset to the full training-set size with synthetic windows improves all 48 paired test-identifier-by-seed comparisons across the four models. Synthetic pretraining benefits Pyramidal CNN most: 59.30 mm versus 62.15 mm after matched real-pretrained continuation. Signal audits show reduced variability despite approximate spectral agreement. The results support using continuous-gaze-conditioned EEG to supplement limited predictor-training data, while leaving the effects of individual generator components and unequal optimization budgets unresolved.
+\end{abstract}
+\begin{IEEEkeywords}
+EEG, gaze regression, conditional generation, flow matching, synthetic data
+\end{IEEEkeywords}
+
+\section{Introduction}
+EEG-based gaze estimation offers a camera-free option when EEG is already being recorded, but supervised training still requires synchronized gaze labels. EEGEyeNet provides such recordings for continuous absolute-position prediction~\cite{R01}. Synthetic labeled EEG could supplement a small real training set if generation preserves the relationship between each waveform and its assigned coordinates.
+
+Matching amplitude and spectra alone does not establish that relationship. A synthetic signal can resemble EEG yet carry an incorrect gaze label; conversely, imperfect waveforms may still help a regressor learn from limited real examples. We therefore examine three uses of the same synthetic bank: training entirely on synthetic EEG, supplementing real subsets, and pretraining before adaptation to real data.
+
+Our focus is generation conditioned on continuous horizontal and vertical gaze coordinates. Participant identity provides an additional condition with precedent in EEG synthesis. The contributions are: (1) a multichannel flow-matching formulation for this continuous target; (2) a comparison across four regressors and real-data budgets, including a real-pretrained continuation control; and (3) signal and test-identifier analyses that distinguish predictive gains from waveform agreement. The study evaluates the complete generator; it does not attribute gains to its latent-memory component.
+
+\section{Related Work}
+EEG-to-gaze approaches include spatial-filter CNNs~\cite{R02}, pretrained vision Transformers~\cite{R03}, and TCNet hybrids~\cite{R04}; channel and temporal constraints also affect prediction~\cite{R05}. We adapt representative architectures to one protocol and retain full-real baselines within that protocol.
+
+Conditional diffusion has synthesized event-related EEG using class, subject and session labels~\cite{R06}. Other work covers neurophysiological time-series generation~\cite{R07}, EEG pretraining and augmentation~\cite{R08}, flow-based representation learning~\cite{R09}, and montage-aware generation~\cite{R10}. These cited studies do not evaluate synthesis conditioned on continuous gaze coordinates. Our model combines flow matching~\cite{R11} with Transformer generative modeling~\cite{R12}, latent attention~\cite{R13}, and feature-wise conditioning~\cite{R14}.
+
+Training on synthetic data and testing on real data (TSTR) measures task performance~\cite{R15}, whereas complementary metrics describe fidelity and diversity~\cite{R16,R17}. Synthetic pretraining has been explored in sleep staging~\cite{R18}, and head adaptation before full fine-tuning has motivation in transfer learning~\cite{R19}. We test both ideas for gaze regression with a continuation control and distinguish variation across training seeds from uncertainty across people~\cite{R20}.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/architecture.pdf}
+\caption{Gaze-conditioned EEG generation. The velocity model combines patch encoding, six axial Transformer blocks and overlap decoding. Spectral features enter blocks 2, 4 and 6; a 32-token memory of width 128 is inserted after block 3. Gaussian noise is transformed by 100 Euler updates, followed by inverse normalization. Gaze and identity remain fixed; memory is reset at each velocity evaluation. Waveforms are schematic.}
+\label{fig:architecture}
+\end{figure*}
+
+\section{Conditional EEG Generation}
+\subsection{Representation and Conditioning}
+The generator produces a 128-channel, 500-sample window: one second at 500 Hz. It uses channels E1--E128 and omits the Cz reference channel from the 129-channel recording. External conditions are measured continuous gaze coordinates and a training-participant identifier. Channel and coordinate means and standard deviations are fitted on 9,656 inner-training windows. Participant identity conditions generation only; gaze regressors receive EEG alone.
+
+Each channel is divided into 20 patches of 25 samples. Embeddings of width 192 pass through six axial Transformer blocks with six heads. Temporal attention operates within channels, and channel attention exchanges information across electrodes. Electrode geometry and a bounded gaze/identity-dependent bias guide spatial interactions. Coordinates are encoded globally and as six gaze tokens, entering through adaptive conditioning and cross-attention. A spectral path operates every second block.
+
+
+
+After block 3, 32 latent tokens of width 128 read the EEG tokens, undergo one self-attention/MLP stage with four heads, and write back (Fig.~\ref{fig:architecture}). An overlap decoder reconstructs the velocity waveform. The model has 8,090,883 parameters and starts from epoch 30 of a previously trained backbone without the memory module.
+
+\subsection{Objective and Sampling}
+For normalized EEG $x$, independent Gaussian noise $z$, conditions $c=(g,s)$ and $t\sim\mathcal{U}(0,1)$, flow matching~\cite{R11} uses
+\begin{equation}
+x_t=(1-t)z+tx,\qquad
+\mathcal{L}_{\mathrm{FM}}=\mathbb{E}\left[\|v_\theta(x_t,t,c)-(x-z)\|_2^2\right],
+\end{equation}
+with error averaged over channels and time. A conditional feature-distribution energy score adds a training-reference auxiliary term. Every 16 updates, it uses two independent eight-step Euler rollouts with the same conditions; its coefficient ramps to 0.05 over five epochs.
+
+The memory-augmented model is fine-tuned for 40 epochs using AdamW, batch size 4 and weight decay $10^{-4}$. Learning rates are $2\times10^{-5}$ for inherited parameters and $10^{-4}$ for new memory parameters. The bank uses epoch 32, which had the lowest monitored inner-validation flow MSE. This diagnostic measures velocity prediction, not downstream gaze accuracy.
+
+The eight-step rollouts approximate the training auxiliary objective; final generation instead uses 100 explicit Euler steps in FP32:
+\begin{equation}
+x_{k+1}=x_k+\frac{1}{100}v_\theta(x_k,k/100,c),\quad k=0,\ldots,99.
+\end{equation}
+Conditions stay fixed, with no classifier-free guidance. The bank contains 13,793 samples at 9,656 unique inner-training condition rows and 4,137 repeated rows. Recorded active sampling time was 4.36 h on an NVIDIA GeForce RTX 3070 Laptop GPU (8 GB), excluding generator training.
+
+\section{Experimental Protocol}
+\subsection{Data, Splits and Error Measure}
+We use minimally preprocessed EEGEyeNet absolute-position recordings~\cite{R01}, retaining 13,793 training, 3,009 validation and 2,779 test windows after source-identity and conflicting-label exclusions and overlap checks. Validation identifiers are EP65, EP72, EP74 and EP82; test identifiers are EP88, EP93, EP94 and EP97, with 588, 703, 721 and 767 windows, respectively. No participant label, recording component or exact retained time vector is shared across splits. These exclusions and the retained partition differ from the published benchmark protocol; the full-real results in Table~\ref{tab:main} are our within-protocol baselines.
+
+The generator's 9,656 inner-training windows belong to the outer training split. External validation and test data are excluded from normalization fitting. We score all test windows, with no outlier removal or participant calibration. After converting predicted and target coordinates from pixels to millimeters using two pixels per millimeter, coordinate RMSE is
+\begin{equation}
+\mathrm{RMSE}_{\mathrm{coord}}=
+\sqrt{\frac{1}{2N}\sum_{i=1}^{N}\big[(\hat{x}_i-x_i)^2+(\hat{y}_i-y_i)^2\big]},
+\end{equation}
+where all coordinates in this equation are in millimeters.
+
+\subsection{Regressors and Training Conditions}
+Four regressors output continuous coordinates. Pyramidal CNN uses six temporal convolution/pooling blocks. SF-Raw combines spatial filtering, residual temporal blocks and an MLP head, adapting~\cite{R02}. TCNet without TCN combines a learned EEG frontend with a pretrained ViT-B/16 encoder, adapting~\cite{R04}. Population readout combines full-EEG and fixed channel-contrast streams (ocular proxies) to include ocular-region information alongside whole-scalp features, using multiscale temporal features, weighted coordinate anchors and an unrestricted residual.
+
+Training uses effective batch size 64, at most 500 epochs and validation stopping with patience 10. Pyramidal CNN uses Adam; the others use AdamW, all at $10^{-4}$. Checkpoint rules preserve each model's established training protocol: the original Pyramidal stopping callback does not restore best weights, so its final weights are used; the other models use their best validation checkpoint. These rules are fixed before testing and applied consistently across data conditions.
+
+Real-only training uses 10, 20, 30, 50 or 100\% of the outer training set. Mixtures fill the 10, 20 or 30\% real subset to the full training budget with synthetic windows. The 10\% and 20\% real-only conditions schedule 22 and 44 optimizer updates per epoch, versus 216 for mixtures or synthetic-only training; mixed-precision skips can reduce completed updates. The comparison therefore changes both sample content and optimization budget. Fractions describe predictor training; the generator has already used 9,656 real windows.
+
+For transfer, a pretrained predictor undergoes five epochs of head-only adaptation on real data and then full fine-tuning. A real-pretrained predictor follows the same continuation schedule. Heads may be multilayer. The main design has 11 conditions, four regressors and seeds 11, 22 and 33 (132 runs), with one fixed synthetic bank. Eight additional seed-11 runs test 50\% mixtures and full-real 1:1 supplementation. We report three-seed means and sample SDs for main results, and label single-seed findings separately. Earlier baseline development used the same test split; the present conditions and checkpoint rules were fixed before these evaluations.
+
+\section{Results}
+\input{tables/main_results}
+\subsection{Synthetic-Only Training}
+Synthetic-only test error exceeds full-real training by 12.88 mm for Pyramidal CNN, 7.61 mm for SF-Raw, 6.09 mm for TCNet without TCN and 5.44 mm for population readout (Table~\ref{tab:main}). It nevertheless beats the 10\%-real control in all 12 model--seed comparisons, despite using no real predictor-training windows. This is a partial check on synthetic supervision: synthetic-only training also has the larger update budget. At 20\% real data, the ordering depends on architecture.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/data_efficiency.pdf}
+\caption{Test coordinate RMSE on all 2,779 windows. Points and bars show means and sample SDs over three predictor seeds. The panels use different vertical scales. Mixtures fill the remaining budget with synthetic windows; zero denotes synthetic-only training. Single-seed conditions are omitted.}
+\label{fig:utility}
+\end{figure*}
+
+\subsection{Supplementing Limited Real Data}
+Mixtures improve all four means at 10\% and 20\% real data (Table~\ref{tab:main}, panel B). At 10\%, every model improves on each of the four test identifiers at each seed: 12/12 identifier--seed comparisons per model, or 48/48 overall. These are repeated training runs on four identifiers, rather than 48 independent participants.
+
+At 30\%, Pyramidal CNN worsens from 66.34 to 68.31 mm, whereas population readout improves from 64.94 to 60.92 mm. SF-Raw and TCNet without TCN improve by 0.40 and 0.34 mm (Fig.~\ref{fig:utility}). For seed 11 only, supplementing the complete real set 1:1 with synthetic data worsens Pyramidal, SF-Raw and TCNet by 0.31, 0.89 and 1.49 mm, but improves population readout by 0.49 mm. At the 50\% budget, the single-seed mixture changes error by +0.81, +0.04, $-0.20$ and $-0.02$ mm in the same model order. These supplementary results suggest diminishing, architecture-dependent benefits.
+
+\subsection{Synthetic Pretraining and Real Adaptation}
+Pyramidal CNN reaches 59.30 mm after synthetic pretraining, versus 61.71 mm for ordinary real training and 62.15 mm for real-pretrained continuation. It beats the continuation control in all 12 identifier--seed comparisons. TCNet without TCN improves over ordinary real training, yet real-pretrained continuation performs better: 53.42 versus 54.39 mm. Population readout has a small mean advantage, 57.63 versus 57.83 mm, with one seed worsening; SF-Raw worsens to 58.78 versus 58.33 mm. Thus, the continuation control identifies improvements that extra real-data optimization can already provide.
+
+\subsection{Signal Statistics}
+The signal audit compares 13,793 synthetic windows with the 9,656 unique generator-training windows, weighted to match repeated bank conditions (Table~\ref{tab:signal}). PSD RMSE is 1.756 dB, while the RMS-feature variance ratio is 0.204. For this ratio, we compute each channel's RMS variance across windows, average over channels, and divide the synthetic value by the real value. Approximate mean spectral agreement therefore coexists with substantially lower variability.
+
+\begin{table}[t]
+\caption{Signal audit against weighted training data. Amplitudes use archive units. Correlations are mean absolute Pearson correlations after within-participant centering.}
+\label{tab:signal}
+\centering
+\begin{tabular}{lcc}
+\toprule
+Statistic & Real & Synthetic \\
+\midrule
+Mean RMS & 7.744 & 7.209 \\
+RMS-feature variance (relative) & 1.000 & 0.204 \\
+PSD RMSE (dB) & --- & 1.756 \\
+Log-band-power mean RMSE (dB) & --- & 0.466 \\
+Channel mean--horizontal gaze $|r|$ & 0.344 & 0.396 \\
+Channel mean--vertical gaze $|r|$ & 0.198 & 0.232 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Mean absolute channel-mean/gaze correlations are stronger in synthetic data, with altered channelwise patterns. Reduced nuisance variation or an oversimplified conditional relationship could both produce this pattern; the audit alone cannot distinguish them.
+
+\section{Discussion and Limitations}
+The bank helps most when real predictor-training data are scarce. At larger budgets, gains depend on architecture, and transfer must be compared with continued optimization on real data. This distinction is clear for TCNet without TCN, where real continuation gives the lower error.
+
+The study evaluates one generator checkpoint, one bank and one partition. The retained metadata do not independently map identifiers to biological individuals. Four test identifiers provide limited evidence for population-level inference~\cite{R20}; paired seed counts are descriptive, and we make no significance claim. Prior test exposure further constrains generalization. Mixture benefits also confound synthetic content with more updates, and the generator's own real-data requirement prevents interpreting these results as equivalent savings in data acquisition.
+
+There is no controlled ablation of memory, spectral processing or identity conditioning. The base and memory-augmented generators differ in training history, so their developmental comparison cannot isolate a memory effect. A within-participant gaze-label shuffle has not been evaluated for this bank. Such a control and coordinate interventions with fixed noise, together with simple signal augmentation and a conditional VAE baseline, would test whether gains depend on correct continuous conditioning or on other properties of synthetic training.
+
+Finally, minimally preprocessed EEGEyeNet retains ocular components~\cite{R01}. The results do not separate neural activity from eye-movement-related potentials. Signal audits use generator-training data and establish neither unseen-data fidelity nor privacy. Further work should separate these signal sources and repeat the evaluation across independent partitions and generator seeds.
+
+\section{Conclusion}
+With a 10\% real subset, synthetic supplementation reduces Pyramidal error from 103.84 to 70.63 mm. TSTR beats all four 10\%-real means, while remaining 5.44--12.88 mm worse than full-real training. Synthetic pretraining reaches 59.30 mm versus 62.15 mm for Pyramidal's real-continuation control. These findings favor targeted supplementation; attribution requires matched training budgets and conditioning controls.
+
+\begin{samepage}
+\section*{Acknowledgment}
+The authors acknowledge assistance from OpenAI Codex with manuscript drafting, language refinement, LaTeX editing, figure preparation, and scripts for checking and presenting saved experimental results. This assistance covered the abstract, Sections I--VII, and Figs.~1--2. The authors take full responsibility for the methodology, analyses, reported results, interpretations, and final manuscript.
+
+\section*{Disclosure and Data Availability}
+The authors received no dedicated financial support and declare no conflicts of interest. The source EEGEyeNet dataset is publicly available~\cite{R01}. Code and experiment artifacts will be released in a public repository upon publication.
+
+\end{samepage}
+\IEEEtriggeratref{6}
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+\end{document}

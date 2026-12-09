@@ -1,0 +1,16 @@
+{
+  "reference": "R17 / [17]",
+  "verified_on": "2026-12-09",
+  "doi": "10.1186/s13064-026-00323-z",
+  "publisher_url": "https://link.springer.com/article/10.1186/s13064-026-00323-z",
+  "crossref_url": "https://api.crossref.org/works/10.1186%2Fs13064-026-00323-z",
+  "title": "Interpretable metrics for evaluating fidelity, diversity, and privacy in synthetic EEG data",
+  "all_nine_authors_match": true,
+  "journal": "Discover Neuroscience",
+  "volume": "21",
+  "issue": "1",
+  "article_number": "96",
+  "published_online": "2026-09-05",
+  "correction": "Replace erroneous p.96 rendering with Art.no.96; print issue1 and DOI; title/authors/year/DOI unchanged.",
+  "previous_artifacts": "review/reference17_before"
+}

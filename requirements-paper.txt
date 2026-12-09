@@ -1,0 +1,6 @@
+# Observed figure build: Python 3.12.3; document checks: Python 3.12.16.
+# These were verified in two existing runtimes; no clean pip resolution is claimed.
+numpy==2.5.2
+matplotlib==3.11.1
+pypdf==6.21.4
+python-docx==1.2.0

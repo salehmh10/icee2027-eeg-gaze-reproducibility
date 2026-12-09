@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "panel_count": 500,
+  "sampling_steps": 100,
+  "batch_size": 4,
+  "precision": "float32",
+  "sampler": "flow_explicit_euler_noise_to_data_no_clipping",
+  "initial_seed": 20261111,
+  "paired_bootstrap": 1999,
+  "paired_seed": 20261117,
+  "training_steps": 0,
+  "rest_seconds": 0,
+  "candidates": [
+    {"model": "g5_base", "epoch": 40, "file": "milestone_epoch_040.pt"},
+    {"model": "g5_base", "epoch": 82, "file": "best_flow.pt"},
+    {"model": "g5_base", "epoch": 92, "file": "terminal.pt"},
+    {"model": "g5_response", "epoch": 40, "file": "milestone_epoch_040.pt"},
+    {"model": "g5_response", "epoch": 60, "file": "milestone_epoch_060.pt"},
+    {"model": "g5_response", "epoch": 74, "file": "best_flow.pt"}
+  ],
+  "candidate_rationale": {
+    "g5_base_40": "Lowest spectrum/amplitude errors in the existing 100-case monitor; common-epoch comparison with response40.",
+    "g5_base_82": "Best fixed-noise inner-validation flow MSE.",
+    "g5_base_92": "Lowest observed within-subject bandpower/gaze correlation error; terminal checkpoint.",
+    "g5_response_40": "Strong early spectrum/amplitude; same epoch and initialization as base40.",
+    "g5_response_60": "Lowest observed within-subject bandpower/gaze correlation error, retaining a conditioning-oriented alternative.",
+    "g5_response_74": "Best flow MSE and lowest pooled spectral error, strong subject-feature fidelity in monitoring."
+  },
+  "sampling_rationale": "Use one fixed 100-evaluation flow solver for all six candidates, finer than the 50-step monitor. This is not an empirical optimum or equivalent to DDIM100/250.",
+  "purpose": "Known-person inner-validation checkpoint comparison; six banks of500, cached G1-G4 references, no training/test/bulk production or automatic winner."
+}

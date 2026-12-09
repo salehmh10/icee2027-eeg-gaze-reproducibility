@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "route": "route4",
+  "family": "research_route4_v1",
+  "status": "code_prepared_without_execution",
+  "purpose": "Test amplitude-preserving spatial/temporal processing and controlled conditional fusion for continuous measured gaze.",
+  "not_claimed": [
+    "A faithful reproduction of any published architecture",
+    "A demonstrated improvement, SOTA result, or novel method not previously studied",
+    "Physiological separation of EOG and cortical EEG",
+    "Biological identification of cortical gain fields",
+    "Calibrated uncertainty from population basis weights"
+  ],
+  "api": {
+    "module": "src/eeg_gaze/research_route4_models.py",
+    "factory": "build_route4_model(spec, *, channels, samples, anchors=None)",
+    "input": "Floating tensor [B, C, T]; conditional variants require C=128 ordered E1..E128.",
+    "output": "Floating tensor [B, 2] in original screen pixels.",
+    "model_metadata": "model.design_metadata records actual parameter counts and supplied channel scales when the user constructs the model; no counts were obtained by executing code during preparation.",
+    "rms_scale_contract": "When the runner divides input by training-fitted per-channel RMS, it must set spec.rms_scale to those 128 scales. The model stores them as a nontrainable checkpoint buffer and compensates proxy weights. None means original-unit input.",
+    "subject_identity_input": false,
+    "data_loading_or_fitting_in_model": false
+  },
+  "defaults": {
+    "width": 64,
+    "embedding_dim": 128,
+    "dropout": 0.1,
+    "kernels": [31, 15, 7],
+    "residual_block_count": 3,
+    "ordered_pool_bins": 8,
+    "population_residual": true
+  },
+  "default_parameter_counts_derived_by_static_inspection": {
+    "conditions": "128 channels, width64, embedding128, kernels31/15/7. Counts exclude nontrainable buffers and are algebraic expectations, not runtime measurements.",
+    "backbone": 150850,
+    "amplitude": 233154,
+    "concat": 491266,
+    "offset": 491266,
+    "gain": 491266,
+    "population_with_residual": 494491,
+    "population_without_residual": 494233
+  },
+  "shared_backbone": {
+    "spatial_stem": "Learned 1x1 channel mixing, BatchNorm, GELU.",
+    "temporal_blocks": "Three residual blocks, each with parallel depthwise convolutions at all configured kernel sizes, learned pointwise channel mixing, and average-pool downsampling by two.",
+    "readout_embedding": "Eight ordered adaptive temporal bins, then a fixed-width embedding. The dense input does not change between 500- and 250-sample inputs.",
+    "amplitude_bypass": "Per-channel signed time mean and RMS are supplied as features, without centering or dividing the EEG by them. The bypass is present in amplitude, concat, offset, gain and population.",
+    "normalization_caveat": "Internal BatchNorm uses learned running statistics. This is not a claim that the trunk alone preserves absolute amplitude; the explicit bypass retains its availability."
+  },
+  "variants": {
+    "backbone": "Full EEG backbone and direct continuous XY head.",
+    "amplitude": "Same backbone plus full-channel mean/RMS feature bypass and learned merge.",
+    "concat": "Amplitude model plus proxy encoder and context-adapted concatenation, using the same conditioner/fusion parameter budget as offset and gain. This is not bare concatenation without a conditioner.",
+    "offset": "Same modules as concat; conditional terms shift the full EEG embedding additively.",
+    "gain": "Same modules as concat and offset; one conditional term multiplicatively modulates the full EEG embedding around identity, with an additive offset.",
+    "population": "Identical gain backbone/fusion with a 25-anchor weighted continuous head and a default unbounded residual."
+  },
+  "fusion_control": {
+    "base": "z = merge(full_EEG_embedding, amplitude_embedding)",
+    "context": "c = proxy_encoder(W x)",
+    "conditioner": "(a,b)=Linear(c); g=0.5*tanh(a)",
+    "concat": "fusion(concat(z, c+g+b))",
+    "offset": "fusion(concat(z+g+b, c))",
+    "gain_and_population": "fusion(concat(z*(1+g)+b, c))",
+    "matched_variants": ["concat", "offset", "gain"],
+    "parameter_budget": "Exactly identical trainable modules and widths for the three matched fusion variants; no unused padding parameters. Initial conditioner weights/biases are zero, so their initial functions are equal under the same seed.",
+    "interpretation": "The matched experiment varies the location and arithmetic form of conditional information. Concat adapts the context before concatenating it; it does not remove all conditional processing.",
+    "baseline_ablation_caveat": "backbone and amplitude intentionally omit additional modules; their parameter counts differ. Report counts instead of calling those comparisons capacity-matched.",
+    "population_caveat": "Population changes the head parameter count; record it and avoid treating the softmax weights as uncertainty or stimulus classes.",
+    "training_caveat": "The runner must use the same data, initialization seeds, loss, budgets and checkpoint rule for controlled comparisons."
+  },
+  "ocular_proxy": {
+    "site_names": ["E8", "E14", "E17", "E21", "E25", "E125", "E126", "E127", "E128"],
+    "construction": "Start with eight fixed zero-sum orthonormal Helmert contrasts across the listed sites. For training-scaled input, multiply by per-channel RMS scales and row-normalize. The resulting rows remain reference-cancelling in original EEG units but need not remain orthogonal in the scaled channel space. No fitted source regression or EEG subtraction.",
+    "interpretation": "Operational EEG features from ocular-site electrodes, not pure measured EOG or anatomical horizontal/vertical components.",
+    "scaling_constraint": "The parent passes the exact training-fitted per-channel RMS vector. The stored proxy is row_normalize(W_raw * scale[None,:]), so applying it to x_raw/scale preserves original-unit shared-reference cancellation. Do not pass window-wise or held-out-subject fitted scales."
+  },
+  "population_anchors": {
+    "shape": [25, 2],
+    "construction_owner": "Data/training runner, not the architecture module",
+    "fit_scope": "Permitted training XY only for each inner fold or full-training run; never validation/test labels.",
+    "expected_grid": "Five unique training-derived locations per axis, combined as a Cartesian grid. Bind the exact grid, fit rule and training partition in provenance.",
+    "target_policy": "Continuous measured XY labels remain unchanged. No KMeans over all labels, label snapping, nearest-anchor classification, or nominal-target substitution.",
+    "head": "softmax(logits) @ anchors + learned unbounded residual by default",
+    "initialization": "Zero logits give uniform basis weights; zero residual weights and residual bias equal to minus the anchor centroid give initial XY=0, matching the direct head. Disabling the residual instead starts at the anchor centroid and bounds all predictions to the hull.",
+    "identifiability": "Basis weights and residual are not uniquely identifiable from XY supervision; neither should be interpreted physiologically."
+  },
+  "evidence": [
+    {
+      "source": "https://arxiv.org/abs/2303.06039",
+      "role": "Motivates learned spatial filtering for EEG gaze. The present temporal/fusion design is not the author's model or code."
+    },
+    {
+      "source": "https://doi.org/10.1371/journal.pone.0292330",
+      "role": "Published HydroCel ocular-site list reused as an operational proxy choice; not evidence that these features isolate ocular sources in this dataset."
+    },
+    {
+      "source": "https://arxiv.org/abs/1709.07871",
+      "role": "Feature-wise affine conditioning precedent. Our conditioning experiment is computationally related, with no claim of new generic FiLM."
+    },
+    {
+      "source": "https://doi.org/10.1162/jocn.1997.9.2.222",
+      "role": "Conceptual basis-function/population-code motivation only; not evidence that our train-derived anchors reproduce neural population activity."
+    }
+  ],
+  "required_future_user_validation": [
+    "Synthetic CPU/CUDA shape and finite-gradient checks only when explicitly authorized for execution.",
+    "Record actual trainable parameters for every variant and confirm equal counts for concat, offset and gain.",
+    "Confirm canonical E1..E128 channel order and consistent preprocessing units before using ocular contrasts.",
+    "Bind training-only anchors and keep continuous labels unchanged.",
+    "Compare paired seeds/subject groups under the same development protocol; leave test sealed."
+  ],
+  "execution_performed_during_preparation": false,
+  "test_data_accessed": false
+}

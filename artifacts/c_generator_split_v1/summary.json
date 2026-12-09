@@ -1,0 +1,325 @@
+{
+  "EEG_arrays_opened": false,
+  "all_known_cells_in_all_partitions": true,
+  "block_group_counts": {
+    "test": 89,
+    "train": 398,
+    "validation": 83
+  },
+  "identity_component_count": 18,
+  "known_subject_position_cells": 500,
+  "minimum_known_cell_block_groups": 2,
+  "model_or_training_executed": false,
+  "nominal_position_count": 25,
+  "nominally_labeled_samples": 13696,
+  "optimization_diagnostics": {
+    "EP10": {
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "mip_gap": 0.019701570326440734,
+      "objective": 1.287571785226089,
+      "optimality_claimed": false,
+      "status": 0
+    },
+    "EP12": {
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "mip_gap": 0.01991938356581931,
+      "objective": 1.2476808665016792,
+      "optimality_claimed": false,
+      "status": 0
+    },
+    "EP14": {
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "mip_gap": 0.01994135601475461,
+      "objective": 2.5883668320696156,
+      "optimality_claimed": false,
+      "status": 0
+    },
+    "EP18": {
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "mip_gap": 0.0002351256478436264,
+      "objective": 1.2389172338085614,
+      "optimality_claimed": false,
+      "status": 0
+    },
+    "EP23": {
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "mip_gap": 0.01926986370438543,
+      "objective": 1.3005941452368919,
+      "optimality_claimed": false,
+      "status": 0
+    },
+    "EP24": {
+      "message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+      "mip_gap": 0.07276878458776317,
+      "objective": 1.5536145263234087,
+      "optimality_claimed": false,
+      "status": 1
+    },
+    "EP26": {
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "mip_gap": 0.019662535093654482,
+      "objective": 1.5381126731733559,
+      "optimality_claimed": false,
+      "status": 0
+    },
+    "EP28": {
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "mip_gap": 0.019950234131507327,
+      "objective": 1.252454651489671,
+      "optimality_claimed": false,
+      "status": 0
+    },
+    "EP35": {
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "mip_gap": 0.0195403385255718,
+      "objective": 1.1210804567246104,
+      "optimality_claimed": false,
+      "status": 0
+    },
+    "EP37": {
+      "message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+      "mip_gap": 0.22016420699046094,
+      "objective": 2.19261285223562,
+      "optimality_claimed": false,
+      "status": 1
+    },
+    "EP39": {
+      "message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+      "mip_gap": 0.20866787051099664,
+      "objective": 1.7043320501955213,
+      "optimality_claimed": false,
+      "status": 1
+    },
+    "EP41": {
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "mip_gap": 0.019660803405115883,
+      "objective": 1.6421102114635402,
+      "optimality_claimed": false,
+      "status": 0
+    },
+    "EP46": {
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "mip_gap": 0.019581351344718136,
+      "objective": 1.3328563731207728,
+      "optimality_claimed": false,
+      "status": 0
+    },
+    "EP54": {
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "mip_gap": 0.01939910407266703,
+      "objective": 1.322830170559876,
+      "optimality_claimed": false,
+      "status": 0
+    },
+    "EP56": {
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "mip_gap": 0.01979008724903971,
+      "objective": 1.355140375832107,
+      "optimality_claimed": false,
+      "status": 0
+    },
+    "EP57": {
+      "message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+      "mip_gap": 0.1936408333947838,
+      "objective": 3.7030520730713175,
+      "optimality_claimed": false,
+      "status": 1
+    },
+    "EP58": {
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "mip_gap": 0.01997916981181261,
+      "objective": 1.3157415956406482,
+      "optimality_claimed": false,
+      "status": 0
+    },
+    "EP59": {
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "mip_gap": 0.019882134333290887,
+      "objective": 1.3168195356030137,
+      "optimality_claimed": false,
+      "status": 0
+    }
+  },
+  "original_outer_counts": {
+    "excluded": 1883,
+    "test": 2779,
+    "train": 13793,
+    "validation": 3009
+  },
+  "outer_split_modified": false,
+  "policy": {
+    "EEG_used_for_allocation": false,
+    "future_model_condition": "Measured continuous gaze x,y and subject identity; nominal location is only split metadata",
+    "generalization": "New blocks of known published subjects; recordings may occur in multiple internal parts",
+    "generator_internal_test_policy": "No model/epoch/sampler selection using internal test; open after freezing choices",
+    "hard_known_cell_tolerance": "max(1 window, 10% of subject-position total) from each target count",
+    "hard_subject_total_tolerance_percentage_points": 3,
+    "identity_limit": "Conservative possible-identity/dependency unions before exclusions; not proof that all IDs denote one physical person",
+    "measured_gaze_used_for_allocation": false,
+    "minimum_distinct_block_groups_each_known_cell_each_partition": 2,
+    "normalization_fitted": false,
+    "optimization": "MILP normalized absolute count deviations; weights position1,total5,off0.1,block_rank0.15,recording0.1; SHA256(seed,group,role)*1e-6 tie penalty",
+    "outcomes_used_for_allocation": false,
+    "scope": "Only retained frozen outer TRAIN; original outer validation/test unchanged and excluded",
+    "seed": 20261103,
+    "solver_limit_note": "A feasible incumbent is allowed; optimality is not assumed. Stored assignment is authoritative.",
+    "solver_relative_gap_stop": 0.02,
+    "solver_time_limit_per_identity_component_seconds": 12,
+    "source_alias_audit_limit": true,
+    "stimulus_protocol_assumption": "Published Dots.m, Dots_2.m and Dots_3.m share this stimulus mapping; block/code compatibility is checked, but the acquisition software version of each recording is not independently established. Stimulus coordinates are not measured gaze coordinates.",
+    "stimulus_protocol_url": "https://github.com/ardkastrati/EEGEyeNet-DataAcquisition/blob/b7989bd5b5f0f6ec2e2b7dd51fe12cbf3cd46906/Dots.m",
+    "stratification": "Published subject ID and 25 unique nominal stimulus locations; code41 is separate stimulus-off stratum",
+    "target_ratios": {
+      "test": 0.15,
+      "train": 0.7,
+      "validation": 0.15
+    },
+    "training_started": false,
+    "unit": "Complete physical-source DOTS block; joined further if dependent intervals/events require it",
+    "unknown_target_policy": "Retain all97 stimulus-off windows with their block; never impute a nominal target"
+  },
+  "recording_count": 114,
+  "sample_counts": {
+    "test": 2086,
+    "train": 9656,
+    "validation": 2051
+  },
+  "sample_fractions": {
+    "test": 0.15123613427100704,
+    "train": 0.7000652504893786,
+    "validation": 0.1486986152396143
+  },
+  "status": "BUILT_PENDING_INDEPENDENT_VALIDATION",
+  "stimulus_off_counts": {
+    "test": 7,
+    "train": 69,
+    "validation": 21
+  },
+  "subject_count": 20,
+  "subject_ids": [
+    "EP10",
+    "EP12",
+    "EP14",
+    "EP18",
+    "EP23",
+    "EP24",
+    "EP26",
+    "EP28",
+    "EP35",
+    "EP37",
+    "EP39",
+    "EP41",
+    "EP46",
+    "EP49",
+    "EP54",
+    "EP56",
+    "EP57",
+    "EP58",
+    "EP59",
+    "EP61"
+  ],
+  "subject_sample_counts": {
+    "EP10": {
+      "test": 110,
+      "train": 561,
+      "validation": 127
+    },
+    "EP12": {
+      "test": 130,
+      "train": 552,
+      "validation": 108
+    },
+    "EP14": {
+      "test": 74,
+      "train": 338,
+      "validation": 74
+    },
+    "EP18": {
+      "test": 107,
+      "train": 540,
+      "validation": 116
+    },
+    "EP23": {
+      "test": 100,
+      "train": 487,
+      "validation": 110
+    },
+    "EP24": {
+      "test": 97,
+      "train": 454,
+      "validation": 96
+    },
+    "EP26": {
+      "test": 102,
+      "train": 470,
+      "validation": 98
+    },
+    "EP28": {
+      "test": 122,
+      "train": 530,
+      "validation": 106
+    },
+    "EP35": {
+      "test": 116,
+      "train": 520,
+      "validation": 108
+    },
+    "EP37": {
+      "test": 80,
+      "train": 383,
+      "validation": 81
+    },
+    "EP39": {
+      "test": 104,
+      "train": 464,
+      "validation": 92
+    },
+    "EP41": {
+      "test": 94,
+      "train": 432,
+      "validation": 99
+    },
+    "EP46": {
+      "test": 113,
+      "train": 510,
+      "validation": 106
+    },
+    "EP49": {
+      "test": 93,
+      "train": 425,
+      "validation": 96
+    },
+    "EP54": {
+      "test": 115,
+      "train": 520,
+      "validation": 103
+    },
+    "EP56": {
+      "test": 123,
+      "train": 553,
+      "validation": 115
+    },
+    "EP57": {
+      "test": 85,
+      "train": 385,
+      "validation": 83
+    },
+    "EP58": {
+      "test": 108,
+      "train": 553,
+      "validation": 130
+    },
+    "EP59": {
+      "test": 118,
+      "train": 535,
+      "validation": 107
+    },
+    "EP61": {
+      "test": 95,
+      "train": 444,
+      "validation": 96
+    }
+  },
+  "total_block_groups": 570,
+  "total_samples": 13793
+}

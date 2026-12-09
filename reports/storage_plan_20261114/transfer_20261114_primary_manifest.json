@@ -1,0 +1,2138 @@
+{
+  "transfer_id": "transfer_20261114_primary",
+  "source_root": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion",
+  "destination_root": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion",
+  "plan_sha256": "9017fa5c8ea50b68b0f97538a2333c6c6a0154ca3fd8b5b292bfed0472a53171",
+  "file_count": 266,
+  "bytes": 55625925328,
+  "files": [
+    {
+      "path": "artifacts/c_g5_predictor_utility_v1/runs/population_readout/mixed_r10_g5_base40/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\population_readout\\mixed_r10_g5_base40\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\population_readout\\mixed_r10_g5_base40\\selected.pt",
+      "bytes": 2117313,
+      "sha256": "1132a9432a8ae61912297848efee4ed99e8415fb355948504d0f90ea6eaefab3",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_predictor_utility_v1/runs/population_readout/mixed_r10_g5_base82/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\population_readout\\mixed_r10_g5_base82\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\population_readout\\mixed_r10_g5_base82\\selected.pt",
+      "bytes": 2131073,
+      "sha256": "e41183a3a631db02b8d043094768ecd9213289aba725352f7678cc8e0cf34027",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_predictor_utility_v1/runs/population_readout/mixed_r10_g5_response74/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\population_readout\\mixed_r10_g5_response74\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\population_readout\\mixed_r10_g5_response74\\selected.pt",
+      "bytes": 2117313,
+      "sha256": "6f1b178dce6a05c68772536b9ea8027ea9cf942733c0f041748076ce94b3f613",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_predictor_utility_v1/runs/population_readout/mixed_r20_g5_base40/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\population_readout\\mixed_r20_g5_base40\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\population_readout\\mixed_r20_g5_base40\\selected.pt",
+      "bytes": 2116801,
+      "sha256": "1e5b51fd0d860d482414c8dda22c56a57c78832eaf0d76f844c6b7b45e0b7fbe",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_predictor_utility_v1/runs/population_readout/mixed_r20_g5_base82/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\population_readout\\mixed_r20_g5_base82\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\population_readout\\mixed_r20_g5_base82\\selected.pt",
+      "bytes": 2116801,
+      "sha256": "f4e60e0005b9712ea67058c6ce4cd6a7055ea56294010c130c0ade00b2a8dfce",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_predictor_utility_v1/runs/population_readout/mixed_r20_g5_response74/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\population_readout\\mixed_r20_g5_response74\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\population_readout\\mixed_r20_g5_response74\\selected.pt",
+      "bytes": 2116801,
+      "sha256": "e5b6db4f08d3aa516ff954f459540ae51e870bcc9111e6aa13a89ce642d4c0b7",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_predictor_utility_v1/runs/population_readout/mixed_r30_g5_base40/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\population_readout\\mixed_r30_g5_base40\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\population_readout\\mixed_r30_g5_base40\\selected.pt",
+      "bytes": 2116289,
+      "sha256": "f53433f2bf94995ef656240cb798f8506bbc30edd7391eabb2fdfe0dde6e5b4e",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_predictor_utility_v1/runs/population_readout/mixed_r30_g5_base82/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\population_readout\\mixed_r30_g5_base82\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\population_readout\\mixed_r30_g5_base82\\selected.pt",
+      "bytes": 2116289,
+      "sha256": "f8187ff743af94baf7cd02604466097e219f08dc363a0868e27d5f2bec46f93b",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_predictor_utility_v1/runs/population_readout/mixed_r30_g5_response74/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\population_readout\\mixed_r30_g5_response74\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\population_readout\\mixed_r30_g5_response74\\selected.pt",
+      "bytes": 2116289,
+      "sha256": "749ee3ece067b136f34f00517b5bd6f0037ad7cc1cee15e892c924a619fb9e67",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_predictor_utility_v1/runs/pyramidal_cnn/mixed_r10_g5_base40/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\pyramidal_cnn\\mixed_r10_g5_base40\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\pyramidal_cnn\\mixed_r10_g5_base40\\selected.pt",
+      "bytes": 1352945,
+      "sha256": "43cc4845fcb7fe4fd06027440e1a4848773162d77496f7cd96d6e32ffddcb2b8",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_predictor_utility_v1/runs/pyramidal_cnn/mixed_r10_g5_base82/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\pyramidal_cnn\\mixed_r10_g5_base82\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\pyramidal_cnn\\mixed_r10_g5_base82\\selected.pt",
+      "bytes": 1352945,
+      "sha256": "7daa48670fa3aebb9ee9cabd8fd185ae31f0b127c4f658ee9da5f7806f9f6e0e",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_predictor_utility_v1/runs/pyramidal_cnn/mixed_r10_g5_response74/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\pyramidal_cnn\\mixed_r10_g5_response74\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\pyramidal_cnn\\mixed_r10_g5_response74\\selected.pt",
+      "bytes": 1352945,
+      "sha256": "84b22d7919f12da9550d2da9343d0430b0453ef1398b22f5e98bcf532fa302cf",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_predictor_utility_v1/runs/pyramidal_cnn/mixed_r20_g5_base40/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\pyramidal_cnn\\mixed_r20_g5_base40\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\pyramidal_cnn\\mixed_r20_g5_base40\\selected.pt",
+      "bytes": 1352945,
+      "sha256": "0a190eaaf4d1bf6f0e15fd45451c5ae7baec11c43eb93467198a0735cb32563a",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_predictor_utility_v1/runs/pyramidal_cnn/mixed_r20_g5_base82/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\pyramidal_cnn\\mixed_r20_g5_base82\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\pyramidal_cnn\\mixed_r20_g5_base82\\selected.pt",
+      "bytes": 1352945,
+      "sha256": "145437dfb0cb8d12603300b87863b7b368b7119a6abe9dd9972b3039b1eeab47",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_predictor_utility_v1/runs/pyramidal_cnn/mixed_r20_g5_response74/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\pyramidal_cnn\\mixed_r20_g5_response74\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\pyramidal_cnn\\mixed_r20_g5_response74\\selected.pt",
+      "bytes": 1352945,
+      "sha256": "409ef4fc4c1d12d18579533d3d15c6a7286359db318910fed5b7e9d43b775872",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_predictor_utility_v1/runs/pyramidal_cnn/mixed_r30_g5_base40/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\pyramidal_cnn\\mixed_r30_g5_base40\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\pyramidal_cnn\\mixed_r30_g5_base40\\selected.pt",
+      "bytes": 1352945,
+      "sha256": "f1ff8472a0032d9a91aa73ad9cc25b8b103b2d3197a4ae3499a9bc165be68853",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_predictor_utility_v1/runs/pyramidal_cnn/mixed_r30_g5_base82/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\pyramidal_cnn\\mixed_r30_g5_base82\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\pyramidal_cnn\\mixed_r30_g5_base82\\selected.pt",
+      "bytes": 1352945,
+      "sha256": "1e17060b8461b8b4c40505d58c2757516417b0dcee31ce13227b5c916d83c084",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_predictor_utility_v1/runs/pyramidal_cnn/mixed_r30_g5_response74/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\pyramidal_cnn\\mixed_r30_g5_response74\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\pyramidal_cnn\\mixed_r30_g5_response74\\selected.pt",
+      "bytes": 1352945,
+      "sha256": "62ce8263bd23bff3a3658c66391232313f764a9dfd837a39ff177980c5e6c4ac",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_predictor_utility_v1/runs/sf_raw/mixed_r10_g5_base40/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\sf_raw\\mixed_r10_g5_base40\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\sf_raw\\mixed_r10_g5_base40\\selected.pt",
+      "bytes": 8399650,
+      "sha256": "2f7ae56971d6c1bf22ec9331cc8378da3d06c8b0ef5d5a9fcb662ba5acc11e09",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_predictor_utility_v1/runs/sf_raw/mixed_r10_g5_base82/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\sf_raw\\mixed_r10_g5_base82\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\sf_raw\\mixed_r10_g5_base82\\selected.pt",
+      "bytes": 8399650,
+      "sha256": "a21ce02fc12d277bb4464cdc17f37f1a40a48c6e5fe270c634ec8299872a7542",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_predictor_utility_v1/runs/sf_raw/mixed_r10_g5_response74/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\sf_raw\\mixed_r10_g5_response74\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\sf_raw\\mixed_r10_g5_response74\\selected.pt",
+      "bytes": 8399650,
+      "sha256": "a6dced9bd342d70816bca74fa6e4c1ab20db3051e035593e33b0eda9ffdee4f4",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_predictor_utility_v1/runs/sf_raw/mixed_r20_g5_base40/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\sf_raw\\mixed_r20_g5_base40\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\sf_raw\\mixed_r20_g5_base40\\selected.pt",
+      "bytes": 8399650,
+      "sha256": "32c39760629bc940e89243a92532d87a6adf53278ed825b91ad9235bb9f04d7f",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_predictor_utility_v1/runs/sf_raw/mixed_r20_g5_base82/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\sf_raw\\mixed_r20_g5_base82\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\sf_raw\\mixed_r20_g5_base82\\selected.pt",
+      "bytes": 8399650,
+      "sha256": "aa11d164c8a4f73bbbcf5a5ed2f44641196e0544146b9ba3fff4cefa3a1a2ba7",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_predictor_utility_v1/runs/sf_raw/mixed_r20_g5_response74/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\sf_raw\\mixed_r20_g5_response74\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\sf_raw\\mixed_r20_g5_response74\\selected.pt",
+      "bytes": 8399650,
+      "sha256": "98744bcea207ad43998ff1cbe00d34bc328939340d8ab0db8e2c15c19a1a0f4c",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_predictor_utility_v1/runs/sf_raw/mixed_r30_g5_base40/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\sf_raw\\mixed_r30_g5_base40\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\sf_raw\\mixed_r30_g5_base40\\selected.pt",
+      "bytes": 8399650,
+      "sha256": "6518397e4484d1e7c0d1ac3d1bb7067ffc89a2dcfd6c4adcbdac83a7368379a8",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_predictor_utility_v1/runs/sf_raw/mixed_r30_g5_base82/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\sf_raw\\mixed_r30_g5_base82\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\sf_raw\\mixed_r30_g5_base82\\selected.pt",
+      "bytes": 8399650,
+      "sha256": "f515243ad45701f6c1cbe8378026c1f7dc364807a1c9148147f8483b26207943",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_predictor_utility_v1/runs/sf_raw/mixed_r30_g5_response74/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\sf_raw\\mixed_r30_g5_response74\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\sf_raw\\mixed_r30_g5_response74\\selected.pt",
+      "bytes": 8399650,
+      "sha256": "650863a8d988f248ab2ff60338b8a5f7067171125d77c31bb44efc1d00fd5ca7",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_predictor_utility_v1/runs/tcnet_no_tcn/mixed_r10_g5_base40/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\tcnet_no_tcn\\mixed_r10_g5_base40\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\tcnet_no_tcn\\mixed_r10_g5_base40\\selected.pt",
+      "bytes": 547348119,
+      "sha256": "44de8006989e8bf5621ef7dd5be833baa016b2c37e2ec35f8044a50f5b096863",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_predictor_utility_v1/runs/tcnet_no_tcn/mixed_r10_g5_base82/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\tcnet_no_tcn\\mixed_r10_g5_base82\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\tcnet_no_tcn\\mixed_r10_g5_base82\\selected.pt",
+      "bytes": 547348119,
+      "sha256": "85dc1b09fedac9b8b0aed79b8d9283379951a9299efc1fdfbee9040478e67bfb",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_predictor_utility_v1/runs/tcnet_no_tcn/mixed_r10_g5_response74/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\tcnet_no_tcn\\mixed_r10_g5_response74\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\tcnet_no_tcn\\mixed_r10_g5_response74\\selected.pt",
+      "bytes": 547348119,
+      "sha256": "7a5ffb6ee9af07c6e6e7b381deb6bb56de2d769c2a78f1e820e92279989a5a1b",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_predictor_utility_v1/runs/tcnet_no_tcn/mixed_r20_g5_base40/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\tcnet_no_tcn\\mixed_r20_g5_base40\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\tcnet_no_tcn\\mixed_r20_g5_base40\\selected.pt",
+      "bytes": 547348119,
+      "sha256": "dbd99178db2543c1199655a9a4446dfa841d28ca425eb1faa2e40dbd91ec42bd",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_predictor_utility_v1/runs/tcnet_no_tcn/mixed_r20_g5_base82/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\tcnet_no_tcn\\mixed_r20_g5_base82\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\tcnet_no_tcn\\mixed_r20_g5_base82\\selected.pt",
+      "bytes": 547348183,
+      "sha256": "ef9b611d416cb7c94fadd4127a9bae5796410dd4fcb6e0d503643ab76f1c29f9",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_predictor_utility_v1/runs/tcnet_no_tcn/mixed_r20_g5_response74/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\tcnet_no_tcn\\mixed_r20_g5_response74\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\tcnet_no_tcn\\mixed_r20_g5_response74\\selected.pt",
+      "bytes": 547348119,
+      "sha256": "07e0b52f7170cb455cb3720251cb3fb8af2f546d19085932cb6f6c31c0b641a3",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_predictor_utility_v1/runs/tcnet_no_tcn/mixed_r30_g5_base40/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\tcnet_no_tcn\\mixed_r30_g5_base40\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\tcnet_no_tcn\\mixed_r30_g5_base40\\selected.pt",
+      "bytes": 547348119,
+      "sha256": "84e00dd1fa42034a12433222f18a37e4e60f29eea00435ff612dd94879728f27",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_predictor_utility_v1/runs/tcnet_no_tcn/mixed_r30_g5_base82/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\tcnet_no_tcn\\mixed_r30_g5_base82\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\tcnet_no_tcn\\mixed_r30_g5_base82\\selected.pt",
+      "bytes": 547348119,
+      "sha256": "10f20ec9f43205fce113964240983379b98100578bddd354ccbb87755c543d30",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_predictor_utility_v1/runs/tcnet_no_tcn/mixed_r30_g5_response74/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\tcnet_no_tcn\\mixed_r30_g5_response74\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_predictor_utility_v1\\runs\\tcnet_no_tcn\\mixed_r30_g5_response74\\selected.pt",
+      "bytes": 547348119,
+      "sha256": "50380f9bd4ef1c09b719ed6437d5e7abd11575e9415dc2dcd857a0e467c6b4cf",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_synthetic_utility_v1/runs/population_readout/synthetic_g5_base40/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_synthetic_utility_v1\\runs\\population_readout\\synthetic_g5_base40\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_synthetic_utility_v1\\runs\\population_readout\\synthetic_g5_base40\\selected.pt",
+      "bytes": 2117825,
+      "sha256": "ef9d3ba57c3fbc9d073e753821a835a6041789c32917297b733764059999e881",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_synthetic_utility_v1/runs/population_readout/synthetic_g5_base82/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_synthetic_utility_v1\\runs\\population_readout\\synthetic_g5_base82\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_synthetic_utility_v1\\runs\\population_readout\\synthetic_g5_base82\\selected.pt",
+      "bytes": 2117825,
+      "sha256": "47e1e4c54795016d45f7db0da5fe3ee35f5b11a0aff64deab195f753c47a22ea",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_synthetic_utility_v1/runs/population_readout/synthetic_g5_response74/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_synthetic_utility_v1\\runs\\population_readout\\synthetic_g5_response74\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_synthetic_utility_v1\\runs\\population_readout\\synthetic_g5_response74\\selected.pt",
+      "bytes": 2117889,
+      "sha256": "337d0f0bb59321021e47584db1e9f642395ef23427d8d29b72f134644f72a601",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_synthetic_utility_v1/runs/pyramidal_cnn/synthetic_g5_base40/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_synthetic_utility_v1\\runs\\pyramidal_cnn\\synthetic_g5_base40\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_synthetic_utility_v1\\runs\\pyramidal_cnn\\synthetic_g5_base40\\selected.pt",
+      "bytes": 1352945,
+      "sha256": "c9b722f8cc001faab882ab8615b53625efe0a914ffa07e781d06c3edd0562a37",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_synthetic_utility_v1/runs/pyramidal_cnn/synthetic_g5_base82/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_synthetic_utility_v1\\runs\\pyramidal_cnn\\synthetic_g5_base82\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_synthetic_utility_v1\\runs\\pyramidal_cnn\\synthetic_g5_base82\\selected.pt",
+      "bytes": 1352945,
+      "sha256": "69ba73316e3f9675cf09b02096cfa70aca3f7de50b0cde767b568eddd74c5335",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_synthetic_utility_v1/runs/pyramidal_cnn/synthetic_g5_response74/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_synthetic_utility_v1\\runs\\pyramidal_cnn\\synthetic_g5_response74\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_synthetic_utility_v1\\runs\\pyramidal_cnn\\synthetic_g5_response74\\selected.pt",
+      "bytes": 1352945,
+      "sha256": "da222c09e1d35e43baa9bcc7654aa6b7a39fdf195536e26da4843337ef1bc925",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_synthetic_utility_v1/runs/sf_raw/synthetic_g5_base40/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_synthetic_utility_v1\\runs\\sf_raw\\synthetic_g5_base40\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_synthetic_utility_v1\\runs\\sf_raw\\synthetic_g5_base40\\selected.pt",
+      "bytes": 8399650,
+      "sha256": "6e5cb88af71ed5b6acab247b2097ebc9ace2253f86714d50aa3081b5b9d68a15",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_synthetic_utility_v1/runs/sf_raw/synthetic_g5_base82/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_synthetic_utility_v1\\runs\\sf_raw\\synthetic_g5_base82\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_synthetic_utility_v1\\runs\\sf_raw\\synthetic_g5_base82\\selected.pt",
+      "bytes": 8399650,
+      "sha256": "e5e1bb774010b019e5c30619149699ce15128fd3e7205fe1cfe184d3d80c920d",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_synthetic_utility_v1/runs/sf_raw/synthetic_g5_response74/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_synthetic_utility_v1\\runs\\sf_raw\\synthetic_g5_response74\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_synthetic_utility_v1\\runs\\sf_raw\\synthetic_g5_response74\\selected.pt",
+      "bytes": 8399650,
+      "sha256": "5ff6b83cbaebf79b6d046ccd26cd817d3975da7975a561bc067da7b763979dbe",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_synthetic_utility_v1/runs/tcnet_no_tcn/synthetic_g5_base40/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_synthetic_utility_v1\\runs\\tcnet_no_tcn\\synthetic_g5_base40\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_synthetic_utility_v1\\runs\\tcnet_no_tcn\\synthetic_g5_base40\\selected.pt",
+      "bytes": 547348119,
+      "sha256": "601cde57175eb4370a8351c2ffa4242215c3ce8ddd47abad83159c015b011bfd",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_synthetic_utility_v1/runs/tcnet_no_tcn/synthetic_g5_base82/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_synthetic_utility_v1\\runs\\tcnet_no_tcn\\synthetic_g5_base82\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_synthetic_utility_v1\\runs\\tcnet_no_tcn\\synthetic_g5_base82\\selected.pt",
+      "bytes": 547348119,
+      "sha256": "3668be81cb87b7df25818663ed2086f288489a615da138e6e09ff6b9646ba52c",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_g5_synthetic_utility_v1/runs/tcnet_no_tcn/synthetic_g5_response74/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_synthetic_utility_v1\\runs\\tcnet_no_tcn\\synthetic_g5_response74\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_g5_synthetic_utility_v1\\runs\\tcnet_no_tcn\\synthetic_g5_response74\\selected.pt",
+      "bytes": 547348119,
+      "sha256": "b60604429359328750b9b2aa4a266eb73f7ebd1676f144e32c03e9505d38d2ba",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_population_utility_v1/runs/population_readout/real_duplicate/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_population_utility_v1\\runs\\population_readout\\real_duplicate\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_population_utility_v1\\runs\\population_readout\\real_duplicate\\selected.pt",
+      "bytes": 2112257,
+      "sha256": "175d3b8f15ba754d8ca49c3bed092fb372ff1b8087b35612b834c7b3c3cec342",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_population_utility_v1/runs/population_readout/real_plus_g1/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_population_utility_v1\\runs\\population_readout\\real_plus_g1\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_population_utility_v1\\runs\\population_readout\\real_plus_g1\\selected.pt",
+      "bytes": 2115329,
+      "sha256": "dac67adc347d31fbe931b4f9f0522bbe93491917026be16a5d94f79f09dfe38e",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_population_utility_v1/runs/population_readout/real_plus_g2/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_population_utility_v1\\runs\\population_readout\\real_plus_g2\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_population_utility_v1\\runs\\population_readout\\real_plus_g2\\selected.pt",
+      "bytes": 2123585,
+      "sha256": "878b772e0a29b6b41a021422a03362de27f4214b413131822db56a093581ab4d",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_population_utility_v1/runs/population_readout/real_plus_g3/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_population_utility_v1\\runs\\population_readout\\real_plus_g3\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_population_utility_v1\\runs\\population_readout\\real_plus_g3\\selected.pt",
+      "bytes": 2123649,
+      "sha256": "b08120e081342efd93ea48991615e51e3c167510d8c86f053c6e3e6106b24406",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_population_utility_v1/runs/population_readout/real_plus_g4/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_population_utility_v1\\runs\\population_readout\\real_plus_g4\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_population_utility_v1\\runs\\population_readout\\real_plus_g4\\selected.pt",
+      "bytes": 2115329,
+      "sha256": "21223bea725a29f6d5db7aa8f2746e44963a5f20750bbd0657a31789cdecfb40",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_population_utility_v1/runs/population_readout/real_plus_half_g3/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_population_utility_v1\\runs\\population_readout\\real_plus_half_g3\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_population_utility_v1\\runs\\population_readout\\real_plus_half_g3\\selected.pt",
+      "bytes": 2114497,
+      "sha256": "c70f50248cfd29f5c63996c53185215a723e84f28138c92e745708f790d10227",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_population_utility_v1/runs/population_readout/real_plus_half_g4/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_population_utility_v1\\runs\\population_readout\\real_plus_half_g4\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_population_utility_v1\\runs\\population_readout\\real_plus_half_g4\\selected.pt",
+      "bytes": 2114497,
+      "sha256": "aa439c5ddde20fd896c73dff26744d93fa80a398f3cb8a4f2c6c246ff3244877",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_population_utility_v1/runs/population_readout/real_plus_pool/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_population_utility_v1\\runs\\population_readout\\real_plus_pool\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_population_utility_v1\\runs\\population_readout\\real_plus_pool\\selected.pt",
+      "bytes": 2115329,
+      "sha256": "9addf967bbd567a3ee65fdeef4bdd0f66fe578d9a6656796e03dd099b11515f8",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_population_utility_v1/runs/population_readout/synthetic_g1/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_population_utility_v1\\runs\\population_readout\\synthetic_g1\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_population_utility_v1\\runs\\population_readout\\synthetic_g1\\selected.pt",
+      "bytes": 2117825,
+      "sha256": "e883057c4ed3fbfb343b936bffa069c4368a1fd24525e0a688031322b6c00294",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_population_utility_v1/runs/population_readout/synthetic_g2/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_population_utility_v1\\runs\\population_readout\\synthetic_g2\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_population_utility_v1\\runs\\population_readout\\synthetic_g2\\selected.pt",
+      "bytes": 2117825,
+      "sha256": "91b9a4e07e2b3e4871c815baca25eb2476b6e50052dc2cf1b5442dc67a58951f",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_population_utility_v1/runs/population_readout/synthetic_g3/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_population_utility_v1\\runs\\population_readout\\synthetic_g3\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_population_utility_v1\\runs\\population_readout\\synthetic_g3\\selected.pt",
+      "bytes": 2117825,
+      "sha256": "bcd1d795899a5d778b2b9bcd4f4f8a1cb1d3286c2e6ac0b99d5a7a820df8b785",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_population_utility_v1/runs/population_readout/synthetic_g4/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_population_utility_v1\\runs\\population_readout\\synthetic_g4\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_population_utility_v1\\runs\\population_readout\\synthetic_g4\\selected.pt",
+      "bytes": 2117825,
+      "sha256": "a440c41760f201f95e6aa191d864785cf1fe2f1c77a975c054e458604c9163b2",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_population_utility_v1/runs/population_readout/synthetic_pool/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_population_utility_v1\\runs\\population_readout\\synthetic_pool\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_population_utility_v1\\runs\\population_readout\\synthetic_pool\\selected.pt",
+      "bytes": 2117889,
+      "sha256": "df44b023b563e05e988db704a871464b2fe8482cd2d6d07fab1aead1126a5c95",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_predictor_utility_sf_min30_v1/runs/sf_raw/real_plus_g1/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\sf_raw\\real_plus_g1\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\sf_raw\\real_plus_g1\\selected.pt",
+      "bytes": 8399778,
+      "sha256": "faa5af650cb9cf2207d1fe527b39de637de80ddcf2a2d63fda62920925cf4bcc",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_predictor_utility_sf_min30_v1/runs/sf_raw/real_plus_g2/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\sf_raw\\real_plus_g2\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\sf_raw\\real_plus_g2\\selected.pt",
+      "bytes": 8399778,
+      "sha256": "57d4e15d368d90652f06f9fd100790587528316e8af953da405d768f5947b481",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_predictor_utility_sf_min30_v1/runs/sf_raw/real_plus_g3/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\sf_raw\\real_plus_g3\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\sf_raw\\real_plus_g3\\selected.pt",
+      "bytes": 8399778,
+      "sha256": "c30606d8f719431d00c011a41beb01873b7eb71186df5d15a7b0d811bb2c6b58",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_predictor_utility_sf_min30_v1/runs/sf_raw/real_plus_g4/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\sf_raw\\real_plus_g4\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\sf_raw\\real_plus_g4\\selected.pt",
+      "bytes": 8399778,
+      "sha256": "def06c1f3b81de42a8b73060aa1cc46563afcade1cd265e5c5d8ebb66fab2271",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_predictor_utility_sf_min30_v1/runs/sf_raw/real_plus_half_g3/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\sf_raw\\real_plus_half_g3\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\sf_raw\\real_plus_half_g3\\selected.pt",
+      "bytes": 8399778,
+      "sha256": "ab905c99ac4e1a4205bcae462c6fe42dc3faaa561812c83d026424815577e5d2",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_predictor_utility_sf_min30_v1/runs/sf_raw/real_plus_half_g4/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\sf_raw\\real_plus_half_g4\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\sf_raw\\real_plus_half_g4\\selected.pt",
+      "bytes": 8399778,
+      "sha256": "db3b6576d3d97237fef29ade1e5964ae3dd4a29725de02bbf286f6529ea211cf",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_predictor_utility_sf_min30_v1/runs/sf_raw/real_plus_pool/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\sf_raw\\real_plus_pool\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\sf_raw\\real_plus_pool\\selected.pt",
+      "bytes": 8399778,
+      "sha256": "df2c4fcde223028059c1efe525de2c383eb63f96e015a4c1ad61edf82fc0d9ba",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_predictor_utility_sf_min30_v1/runs/sf_raw/synthetic_g1/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\sf_raw\\synthetic_g1\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\sf_raw\\synthetic_g1\\selected.pt",
+      "bytes": 8399778,
+      "sha256": "6a1c0749d30f0cad9585351b54757b7157ca2a5c82cb53dbcc78242611f104d4",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_predictor_utility_sf_min30_v1/runs/sf_raw/synthetic_g2/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\sf_raw\\synthetic_g2\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\sf_raw\\synthetic_g2\\selected.pt",
+      "bytes": 8399778,
+      "sha256": "aadca101cf3fa2d72b0d4174780dea4b572d87b362e39abdf625256949afecd0",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_predictor_utility_sf_min30_v1/runs/sf_raw/synthetic_g3/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\sf_raw\\synthetic_g3\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\sf_raw\\synthetic_g3\\selected.pt",
+      "bytes": 8399778,
+      "sha256": "e024a027b0557cf7d58da908f3684b809680a8b148019d8e4117393e5018c8f1",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_predictor_utility_sf_min30_v1/runs/sf_raw/synthetic_g4/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\sf_raw\\synthetic_g4\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\sf_raw\\synthetic_g4\\selected.pt",
+      "bytes": 8399778,
+      "sha256": "31c485ad067a3c78118c46ca74daa6bf3ab7f0d2460402abc1cb70e0f44c7ed1",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_predictor_utility_sf_min30_v1/runs/sf_raw/synthetic_pool/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\sf_raw\\synthetic_pool\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\sf_raw\\synthetic_pool\\selected.pt",
+      "bytes": 8399778,
+      "sha256": "4eb632db1be56097c06952279935225a0a954152034721f6221edafcf1b0aed2",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_predictor_utility_sf_min30_v1/runs/tcnet_no_tcn/real_duplicate/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\tcnet_no_tcn\\real_duplicate\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\tcnet_no_tcn\\real_duplicate\\selected.pt",
+      "bytes": 547348247,
+      "sha256": "9f78f9ecf0a2939cc0434c7aa24f9a54ccfccacb141699ec2fafb84d2ab7c316",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_predictor_utility_sf_min30_v1/runs/tcnet_no_tcn/real_plus_g1/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\tcnet_no_tcn\\real_plus_g1\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\tcnet_no_tcn\\real_plus_g1\\selected.pt",
+      "bytes": 547348247,
+      "sha256": "e92caa7f7da788f690c2920a88ece51a2db2ad7f84d54f899e0e2594f164a959",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_predictor_utility_sf_min30_v1/runs/tcnet_no_tcn/real_plus_g2/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\tcnet_no_tcn\\real_plus_g2\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\tcnet_no_tcn\\real_plus_g2\\selected.pt",
+      "bytes": 547348247,
+      "sha256": "3e3bfe4ad36c2cbdae06bb123d400dcca28dfea44a1c74215d905b3b6bd19e50",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_predictor_utility_sf_min30_v1/runs/tcnet_no_tcn/real_plus_g3/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\tcnet_no_tcn\\real_plus_g3\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\tcnet_no_tcn\\real_plus_g3\\selected.pt",
+      "bytes": 547348247,
+      "sha256": "3602e095d9801711edd67e93515033fd9917e6f595186654b02d3fe52c02bded",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_predictor_utility_sf_min30_v1/runs/tcnet_no_tcn/real_plus_g4/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\tcnet_no_tcn\\real_plus_g4\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\tcnet_no_tcn\\real_plus_g4\\selected.pt",
+      "bytes": 547348247,
+      "sha256": "c3289338e5fd9b4979ac0d29ae70649fd6f0702793f6c93c8d9dcaa1c0497d41",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_predictor_utility_sf_min30_v1/runs/tcnet_no_tcn/real_plus_half_g3/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\tcnet_no_tcn\\real_plus_half_g3\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\tcnet_no_tcn\\real_plus_half_g3\\selected.pt",
+      "bytes": 547348247,
+      "sha256": "aaa46d56358c31952bf9e87fc4c3d444885b4dc7186219b73b14a49bddf3598b",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_predictor_utility_sf_min30_v1/runs/tcnet_no_tcn/real_plus_half_g4/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\tcnet_no_tcn\\real_plus_half_g4\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\tcnet_no_tcn\\real_plus_half_g4\\selected.pt",
+      "bytes": 547348247,
+      "sha256": "da43e355031c409d3d6f926bbf38115efdbe5f6273e2847e8304cccd5ba67d9c",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_predictor_utility_sf_min30_v1/runs/tcnet_no_tcn/real_plus_pool/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\tcnet_no_tcn\\real_plus_pool\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\tcnet_no_tcn\\real_plus_pool\\selected.pt",
+      "bytes": 547348247,
+      "sha256": "62e17d80f84a76b5c7f774dccaec2c84118bd2fbc0f7289d2a345555aca7ecef",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_predictor_utility_sf_min30_v1/runs/tcnet_no_tcn/synthetic_g1/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\tcnet_no_tcn\\synthetic_g1\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\tcnet_no_tcn\\synthetic_g1\\selected.pt",
+      "bytes": 547348247,
+      "sha256": "7ca4ceddd0f6aed13317cf120223a170255627a20b44bdfc7a1cd43f29cccd8a",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_predictor_utility_sf_min30_v1/runs/tcnet_no_tcn/synthetic_g2/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\tcnet_no_tcn\\synthetic_g2\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\tcnet_no_tcn\\synthetic_g2\\selected.pt",
+      "bytes": 547348247,
+      "sha256": "7b1e0dd40cbc8bc1c8886ada60865ce09541cc370baa3d531a8d111cda686e70",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_predictor_utility_sf_min30_v1/runs/tcnet_no_tcn/synthetic_g3/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\tcnet_no_tcn\\synthetic_g3\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\tcnet_no_tcn\\synthetic_g3\\selected.pt",
+      "bytes": 547348247,
+      "sha256": "6dd512322631a0c523d420fd8935c89c2af887ea9403e912a2b806407fe155f5",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_predictor_utility_sf_min30_v1/runs/tcnet_no_tcn/synthetic_g4/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\tcnet_no_tcn\\synthetic_g4\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\tcnet_no_tcn\\synthetic_g4\\selected.pt",
+      "bytes": 547348247,
+      "sha256": "bc5928e887b8ba30cac1589287c8b1bfa819973726357e2433ac1a0526b90586",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_predictor_utility_sf_min30_v1/runs/tcnet_no_tcn/synthetic_pool/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\tcnet_no_tcn\\synthetic_pool\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_sf_min30_v1\\runs\\tcnet_no_tcn\\synthetic_pool\\selected.pt",
+      "bytes": 547348247,
+      "sha256": "e743b5ee414aed639f8356919843c80758b2d16e18785ad23094737739346351",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_predictor_utility_v1/runs/pyramidal_cnn/real_duplicate/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_v1\\runs\\pyramidal_cnn\\real_duplicate\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_v1\\runs\\pyramidal_cnn\\real_duplicate\\selected.pt",
+      "bytes": 1352945,
+      "sha256": "9fdcc16c379ff187faa88f57cd652149aee08617e1fb67883c326f7a8e7f43b8",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_predictor_utility_v1/runs/pyramidal_cnn/real_plus_g1/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_v1\\runs\\pyramidal_cnn\\real_plus_g1\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_v1\\runs\\pyramidal_cnn\\real_plus_g1\\selected.pt",
+      "bytes": 1352945,
+      "sha256": "36276477700b97a79b34d1c6108f042b800188459922298e704263aefd57fcbc",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_predictor_utility_v1/runs/pyramidal_cnn/real_plus_g2/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_v1\\runs\\pyramidal_cnn\\real_plus_g2\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_v1\\runs\\pyramidal_cnn\\real_plus_g2\\selected.pt",
+      "bytes": 1352945,
+      "sha256": "5e285a74a0afbe5ef3173c0664a0516d6fc8a6ee559c1efd4c32e76f0fba17d7",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_predictor_utility_v1/runs/pyramidal_cnn/real_plus_g3/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_v1\\runs\\pyramidal_cnn\\real_plus_g3\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_v1\\runs\\pyramidal_cnn\\real_plus_g3\\selected.pt",
+      "bytes": 1352945,
+      "sha256": "0ae35535fa4af81d0373430f6689097877919dac5baa0a5da451fc4ff3dc8b2d",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_predictor_utility_v1/runs/pyramidal_cnn/real_plus_g4/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_v1\\runs\\pyramidal_cnn\\real_plus_g4\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_v1\\runs\\pyramidal_cnn\\real_plus_g4\\selected.pt",
+      "bytes": 1352945,
+      "sha256": "72118a7ac66c34d12f7f5a21b471bd357a161e62504803033a066350a597345b",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_predictor_utility_v1/runs/pyramidal_cnn/real_plus_half_g3/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_v1\\runs\\pyramidal_cnn\\real_plus_half_g3\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_v1\\runs\\pyramidal_cnn\\real_plus_half_g3\\selected.pt",
+      "bytes": 1352945,
+      "sha256": "ff484ece03d905214974e9d6ebd6e99811da3d972346120bf22d31328e4584b1",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_predictor_utility_v1/runs/pyramidal_cnn/real_plus_half_g4/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_v1\\runs\\pyramidal_cnn\\real_plus_half_g4\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_v1\\runs\\pyramidal_cnn\\real_plus_half_g4\\selected.pt",
+      "bytes": 1352945,
+      "sha256": "93f4e729b2ae45736197155c7fcb56f821e20e176e9beb35714122475949c72c",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_predictor_utility_v1/runs/pyramidal_cnn/real_plus_pool/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_v1\\runs\\pyramidal_cnn\\real_plus_pool\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_v1\\runs\\pyramidal_cnn\\real_plus_pool\\selected.pt",
+      "bytes": 1352945,
+      "sha256": "125a20b176322fc5b5a93655d142ffbea4244f2e48df67939bee7b7c1e10c6bb",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_predictor_utility_v1/runs/pyramidal_cnn/synthetic_g1/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_v1\\runs\\pyramidal_cnn\\synthetic_g1\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_v1\\runs\\pyramidal_cnn\\synthetic_g1\\selected.pt",
+      "bytes": 1352945,
+      "sha256": "5b06d06c70aed0e06dc6077b9a0148f834fabd41b5a0cf25ab8ea27c13281205",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_predictor_utility_v1/runs/pyramidal_cnn/synthetic_g2/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_v1\\runs\\pyramidal_cnn\\synthetic_g2\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_v1\\runs\\pyramidal_cnn\\synthetic_g2\\selected.pt",
+      "bytes": 1352945,
+      "sha256": "3ef6bcf2f3637b56586a0ac54f2144fa1fff59073329e97daa565a6c439d5569",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_predictor_utility_v1/runs/pyramidal_cnn/synthetic_g3/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_v1\\runs\\pyramidal_cnn\\synthetic_g3\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_v1\\runs\\pyramidal_cnn\\synthetic_g3\\selected.pt",
+      "bytes": 1352945,
+      "sha256": "9975909581aac364b65e44c73a3e161acc1da20b518288450602ef656174972a",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_predictor_utility_v1/runs/pyramidal_cnn/synthetic_g4/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_v1\\runs\\pyramidal_cnn\\synthetic_g4\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_v1\\runs\\pyramidal_cnn\\synthetic_g4\\selected.pt",
+      "bytes": 1352945,
+      "sha256": "2b716c1207b1d13873af64fa8ac56a75710ef75ec4ddb72b87f936cf52be6203",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_predictor_utility_v1/runs/pyramidal_cnn/synthetic_pool/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_v1\\runs\\pyramidal_cnn\\synthetic_pool\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_v1\\runs\\pyramidal_cnn\\synthetic_pool\\selected.pt",
+      "bytes": 1352945,
+      "sha256": "2187c2682aa2cdfcbb846095db8b3569f46226046e1d0601676c8f1d9e874ce7",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_predictor_utility_v1/runs/sf_raw/real_duplicate/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_v1\\runs\\sf_raw\\real_duplicate\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_predictor_utility_v1\\runs\\sf_raw\\real_duplicate\\selected.pt",
+      "bytes": 8399650,
+      "sha256": "68de688a0873a623da7b0d492f54a2dc7b0a86640398e9c5310f8323193abf2a",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/population_readout/mixed_r10_g1/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\population_readout\\mixed_r10_g1\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\population_readout\\mixed_r10_g1\\selected.pt",
+      "bytes": 2130177,
+      "sha256": "9f898911b3c5a2ca84606cd2a65e9bea5d2bca2804753ba89d4c9939678eabc2",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/population_readout/mixed_r10_g2/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\population_readout\\mixed_r10_g2\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\population_readout\\mixed_r10_g2\\selected.pt",
+      "bytes": 2164033,
+      "sha256": "82f40a71cf9fae474cea8a912a2184813cd2333dbc20c84450ea04646586e9fc",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/population_readout/mixed_r10_g3/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\population_readout\\mixed_r10_g3\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\population_readout\\mixed_r10_g3\\selected.pt",
+      "bytes": 2164033,
+      "sha256": "8aba7d3c1076c407c2f484c7604b01abb4f98b4e0f1a28384744814f6e36bb2d",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/population_readout/mixed_r10_g4/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\population_readout\\mixed_r10_g4\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\population_readout\\mixed_r10_g4\\selected.pt",
+      "bytes": 2164033,
+      "sha256": "6910df71a547778409d0493402dfd1497fd1f997719d952216cd67e53f74f759",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/population_readout/mixed_r20_g1/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\population_readout\\mixed_r20_g1\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\population_readout\\mixed_r20_g1\\selected.pt",
+      "bytes": 2163585,
+      "sha256": "ea50bf7c591023164de8129f4b0bd54cbb647cc6a3a4153962924d0ceedecf9f",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/population_readout/mixed_r20_g2/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\population_readout\\mixed_r20_g2\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\population_readout\\mixed_r20_g2\\selected.pt",
+      "bytes": 2163585,
+      "sha256": "4cfc70c46c2384c4dcfa8546296e11142977364aa618ff5a000064ccb7fdc9d2",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/population_readout/mixed_r20_g3/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\population_readout\\mixed_r20_g3\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\population_readout\\mixed_r20_g3\\selected.pt",
+      "bytes": 2129089,
+      "sha256": "e810a0eecba2064d494fc1b015c2e9da18c5bf5e19f354ea249371612fab6872",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/population_readout/mixed_r20_g4/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\population_readout\\mixed_r20_g4\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\population_readout\\mixed_r20_g4\\selected.pt",
+      "bytes": 2163585,
+      "sha256": "ad70a8807b7a40649226481e08eeda5ad59f10f8929cdd8983a42b86f5c35af6",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/population_readout/mixed_r30_g1/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\population_readout\\mixed_r30_g1\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\population_readout\\mixed_r30_g1\\selected.pt",
+      "bytes": 2163073,
+      "sha256": "3bc49e20c2814c89009d7ded543bfe76090c10d631d8d800cc6256f1591fe88a",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/population_readout/mixed_r30_g2/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\population_readout\\mixed_r30_g2\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\population_readout\\mixed_r30_g2\\selected.pt",
+      "bytes": 2163073,
+      "sha256": "3a4ab763184d92adff481f1af826fb8f164593a4aa187286fc8b6563cb9978d8",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/population_readout/mixed_r30_g3/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\population_readout\\mixed_r30_g3\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\population_readout\\mixed_r30_g3\\selected.pt",
+      "bytes": 2163073,
+      "sha256": "82212e3e1d07d615405d560b5edc972ef6d2f6e7c8b456421a4ec2032054c012",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/population_readout/mixed_r30_g4/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\population_readout\\mixed_r30_g4\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\population_readout\\mixed_r30_g4\\selected.pt",
+      "bytes": 2163073,
+      "sha256": "121ff7ffd0458599f002a75a097fb5b2364627ec2cc8b6520b6ca54fc6ab13fc",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/population_readout/real_only_r10/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\population_readout\\real_only_r10\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\population_readout\\real_only_r10\\selected.pt",
+      "bytes": 2159425,
+      "sha256": "98cf1c298fc7a884c287e7a4aa2f63604e483c3a6edb4da57e79806f131ed8f4",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/population_readout/real_only_r20/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\population_readout\\real_only_r20\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\population_readout\\real_only_r20\\selected.pt",
+      "bytes": 2159489,
+      "sha256": "696cd02a633c15d8b9d55a37f142095f65a088c5b88d9f2f4353fd123950c035",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/population_readout/real_only_r30/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\population_readout\\real_only_r30\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\population_readout\\real_only_r30\\selected.pt",
+      "bytes": 2159489,
+      "sha256": "1f50673c87d130ed6373ff7d1a0d99c781e1c7db19c24a090321059a9211180b",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/pyramidal_cnn/mixed_r10_g1/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\pyramidal_cnn\\mixed_r10_g1\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\pyramidal_cnn\\mixed_r10_g1\\selected.pt",
+      "bytes": 1354801,
+      "sha256": "c1e525c6d788930070952dc62e10c3c088a6a154c179599b54346ede0bf842ad",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/pyramidal_cnn/mixed_r10_g2/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\pyramidal_cnn\\mixed_r10_g2\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\pyramidal_cnn\\mixed_r10_g2\\selected.pt",
+      "bytes": 1354801,
+      "sha256": "b5e4f1d74e4fab26d822e2908ee17ff66e63ee7b59f630af64b4b4389413674a",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/pyramidal_cnn/mixed_r10_g3/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\pyramidal_cnn\\mixed_r10_g3\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\pyramidal_cnn\\mixed_r10_g3\\selected.pt",
+      "bytes": 1354801,
+      "sha256": "9025f5e60a07d2cc8b8740726f4257c23e159fc0fc81072b24475e34b8a4c822",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/pyramidal_cnn/mixed_r10_g4/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\pyramidal_cnn\\mixed_r10_g4\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\pyramidal_cnn\\mixed_r10_g4\\selected.pt",
+      "bytes": 1354801,
+      "sha256": "11d58a696716d2516c2a04a3cc0a1b39227f50dddb48d1d455bd4cd118b698b7",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/pyramidal_cnn/mixed_r20_g1/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\pyramidal_cnn\\mixed_r20_g1\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\pyramidal_cnn\\mixed_r20_g1\\selected.pt",
+      "bytes": 1354801,
+      "sha256": "762746d6ad0b1525706c01680fd752557242e13e8a67c4a9eb981d2cbe9eb8b9",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/pyramidal_cnn/mixed_r20_g2/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\pyramidal_cnn\\mixed_r20_g2\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\pyramidal_cnn\\mixed_r20_g2\\selected.pt",
+      "bytes": 1354801,
+      "sha256": "3089e7b2feb3d1f18c8e6673c2c937b5140d3975e6a3bc251faca5869ad848f4",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/pyramidal_cnn/mixed_r20_g3/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\pyramidal_cnn\\mixed_r20_g3\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\pyramidal_cnn\\mixed_r20_g3\\selected.pt",
+      "bytes": 1354801,
+      "sha256": "8ac8b3b5cfdcedabc6f2e29994c9a18bebad7f073d673c443b211385c80c7ef8",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/pyramidal_cnn/mixed_r20_g4/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\pyramidal_cnn\\mixed_r20_g4\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\pyramidal_cnn\\mixed_r20_g4\\selected.pt",
+      "bytes": 1354801,
+      "sha256": "d1c77fc2c6b5e58abaf02895eee1d6dad01b799d6ae2048647d73355091b79a1",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/pyramidal_cnn/mixed_r30_g1/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\pyramidal_cnn\\mixed_r30_g1\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\pyramidal_cnn\\mixed_r30_g1\\selected.pt",
+      "bytes": 1354801,
+      "sha256": "44ffa1df5061772dc483ff176f5d34e064f7c0a3d5a8902fd5f843ed027bcecc",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/pyramidal_cnn/mixed_r30_g2/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\pyramidal_cnn\\mixed_r30_g2\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\pyramidal_cnn\\mixed_r30_g2\\selected.pt",
+      "bytes": 1354801,
+      "sha256": "77f3e3e79d4ed0393bf3eb975252e465938e819b053adfe0814b8b1e7c4ed4a1",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/pyramidal_cnn/mixed_r30_g3/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\pyramidal_cnn\\mixed_r30_g3\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\pyramidal_cnn\\mixed_r30_g3\\selected.pt",
+      "bytes": 1354801,
+      "sha256": "19ffb4fdfea21d1428c9f9871a124c43b9909520e9db249c197d36f79adbc87c",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/pyramidal_cnn/mixed_r30_g4/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\pyramidal_cnn\\mixed_r30_g4\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\pyramidal_cnn\\mixed_r30_g4\\selected.pt",
+      "bytes": 1354801,
+      "sha256": "dd6aa9b7e653f8deb848755bc75969e92ea959203e638a3556f0586f7608e472",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/pyramidal_cnn/real_only_r10/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\pyramidal_cnn\\real_only_r10\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\pyramidal_cnn\\real_only_r10\\selected.pt",
+      "bytes": 1354865,
+      "sha256": "26886b93bd111fbf922ef46dd0ad1ebcd15dd0741a5dd73203c90c36672a7ce6",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/pyramidal_cnn/real_only_r20/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\pyramidal_cnn\\real_only_r20\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\pyramidal_cnn\\real_only_r20\\selected.pt",
+      "bytes": 1354865,
+      "sha256": "90ec22b057f0ef1475756b1fbe5ca25f96a293fc8147f2e887b3af11ac7a3ca8",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/sf_raw/mixed_r10_g1/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\sf_raw\\mixed_r10_g1\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\sf_raw\\mixed_r10_g1\\selected.pt",
+      "bytes": 8401570,
+      "sha256": "c006701f13cd67728b6dc83017eb7810ba7b3e95394a67fd5c58a0162d914dcf",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/sf_raw/mixed_r10_g2/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\sf_raw\\mixed_r10_g2\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\sf_raw\\mixed_r10_g2\\selected.pt",
+      "bytes": 8401570,
+      "sha256": "6e20541942ae32a059ce6968f3b3c1e842e2d74cc919069c4f52c5954c7f1657",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/sf_raw/mixed_r10_g3/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\sf_raw\\mixed_r10_g3\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\sf_raw\\mixed_r10_g3\\selected.pt",
+      "bytes": 8401570,
+      "sha256": "80a0fe32086947737dc129a34748fb6f3772b1167bbc73314caa9be93dafb15c",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/sf_raw/mixed_r10_g4/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\sf_raw\\mixed_r10_g4\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\sf_raw\\mixed_r10_g4\\selected.pt",
+      "bytes": 8401570,
+      "sha256": "401ade1208362d5a8054c20b276200321420dc8c659b76fd2b2a5a3698f58b98",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/sf_raw/mixed_r20_g1/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\sf_raw\\mixed_r20_g1\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\sf_raw\\mixed_r20_g1\\selected.pt",
+      "bytes": 8401570,
+      "sha256": "12e341636811dd102a7c511873e92b4c07b0362396dc6cbfe300d7447505ebdf",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/sf_raw/mixed_r20_g2/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\sf_raw\\mixed_r20_g2\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\sf_raw\\mixed_r20_g2\\selected.pt",
+      "bytes": 8401570,
+      "sha256": "0e5829283c3fac85cb21328679ff2f543cd944cdda92cc84ccf6e26954984530",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/sf_raw/mixed_r20_g3/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\sf_raw\\mixed_r20_g3\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\sf_raw\\mixed_r20_g3\\selected.pt",
+      "bytes": 8401570,
+      "sha256": "d4e38484db681b3c6a1b2f3f651a6d791006b0c5d5b8334f10aba1a3a1cbebc4",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/sf_raw/mixed_r20_g4/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\sf_raw\\mixed_r20_g4\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\sf_raw\\mixed_r20_g4\\selected.pt",
+      "bytes": 8401570,
+      "sha256": "c9a7dd14bd964999d3247a45869a01c74f8ef23ea42bbf29142307a861b538d0",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/sf_raw/mixed_r30_g1/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\sf_raw\\mixed_r30_g1\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\sf_raw\\mixed_r30_g1\\selected.pt",
+      "bytes": 8401570,
+      "sha256": "607193447b93e9df58f23f72a128d5a9cfa32425a750eefa27b89a747f92054e",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/sf_raw/mixed_r30_g2/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\sf_raw\\mixed_r30_g2\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\sf_raw\\mixed_r30_g2\\selected.pt",
+      "bytes": 8401570,
+      "sha256": "705705a12d62497ffdc60142dd39c041c189b3c77d9d355e94c4ad427cb9a0ac",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/sf_raw/mixed_r30_g3/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\sf_raw\\mixed_r30_g3\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\sf_raw\\mixed_r30_g3\\selected.pt",
+      "bytes": 8401570,
+      "sha256": "508638a1f778733f1303de2711293fa36e32847d3cc2b5750140b6a51552bbf6",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/sf_raw/mixed_r30_g4/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\sf_raw\\mixed_r30_g4\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\sf_raw\\mixed_r30_g4\\selected.pt",
+      "bytes": 8401570,
+      "sha256": "39bdf480389fc399fe226cb16647226ef44d0488da860f777c6f05a6237c7859",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/sf_raw/real_only_r10/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\sf_raw\\real_only_r10\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\sf_raw\\real_only_r10\\selected.pt",
+      "bytes": 8401570,
+      "sha256": "4d397573dae40b8e61c64af22ea77bbf6056170542e68bb65424d3210ea7bf9c",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/sf_raw/real_only_r20/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\sf_raw\\real_only_r20\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\sf_raw\\real_only_r20\\selected.pt",
+      "bytes": 8401570,
+      "sha256": "575e502db5ae27df0d8017d42bcd7941b1491e0f0eb5c458bf71a4cdfbcb4714",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/tcnet_no_tcn/mixed_r10_g1/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\tcnet_no_tcn\\mixed_r10_g1\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\tcnet_no_tcn\\mixed_r10_g1\\selected.pt",
+      "bytes": 547350103,
+      "sha256": "f6400a86b0d690939ae12a50ec1c458d444101a3daca187124a3fa65094b2854",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/tcnet_no_tcn/mixed_r10_g2/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\tcnet_no_tcn\\mixed_r10_g2\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\tcnet_no_tcn\\mixed_r10_g2\\selected.pt",
+      "bytes": 547350039,
+      "sha256": "6da6f6a1e56834bf10f57ae55b6fd46cea95f486f07c40dcf5ba830e52dc3b1e",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/tcnet_no_tcn/mixed_r10_g3/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\tcnet_no_tcn\\mixed_r10_g3\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\tcnet_no_tcn\\mixed_r10_g3\\selected.pt",
+      "bytes": 547350039,
+      "sha256": "72f0e90ea1760db04ac31ec9d51cbc77575890bd62330d6003177cb69aff06a7",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/tcnet_no_tcn/mixed_r10_g4/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\tcnet_no_tcn\\mixed_r10_g4\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\tcnet_no_tcn\\mixed_r10_g4\\selected.pt",
+      "bytes": 547350039,
+      "sha256": "089570eb2737780e7e2c2f66768d4392f323505e1412524c3def2231e3e1fe62",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/tcnet_no_tcn/mixed_r20_g1/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\tcnet_no_tcn\\mixed_r20_g1\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\tcnet_no_tcn\\mixed_r20_g1\\selected.pt",
+      "bytes": 547350039,
+      "sha256": "e34a02ad3ae64b943d2dce6387d193b5af86bd88d5d014ee158e8c944dbe19d6",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/tcnet_no_tcn/mixed_r20_g2/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\tcnet_no_tcn\\mixed_r20_g2\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\tcnet_no_tcn\\mixed_r20_g2\\selected.pt",
+      "bytes": 547350039,
+      "sha256": "8955cc2c1abf14a351a772b5ccc8988e3cff8651228cefef0e5d6d171ff6a7f9",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/tcnet_no_tcn/mixed_r20_g3/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\tcnet_no_tcn\\mixed_r20_g3\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\tcnet_no_tcn\\mixed_r20_g3\\selected.pt",
+      "bytes": 547350039,
+      "sha256": "30710fefd2a12c77777252bd9f2535899eeeba33bc7a0f6d1e02fdc001a86e80",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/tcnet_no_tcn/mixed_r20_g4/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\tcnet_no_tcn\\mixed_r20_g4\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\tcnet_no_tcn\\mixed_r20_g4\\selected.pt",
+      "bytes": 547350039,
+      "sha256": "efa9a3cc40e02a30eba2eecd7158a7aebd6cf5458b740803ab6ae6c7ae69cf0e",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/tcnet_no_tcn/mixed_r30_g1/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\tcnet_no_tcn\\mixed_r30_g1\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\tcnet_no_tcn\\mixed_r30_g1\\selected.pt",
+      "bytes": 547350039,
+      "sha256": "6fae24a1e22ea35d4a09cdaa5c0785db5adc94a543119f4e4dcec6179bbdb0f9",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/tcnet_no_tcn/mixed_r30_g2/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\tcnet_no_tcn\\mixed_r30_g2\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\tcnet_no_tcn\\mixed_r30_g2\\selected.pt",
+      "bytes": 547350039,
+      "sha256": "2cc5446c6322a3640255a1055db6d2406240f219d9c371da24c5276bf3347779",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/tcnet_no_tcn/mixed_r30_g3/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\tcnet_no_tcn\\mixed_r30_g3\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\tcnet_no_tcn\\mixed_r30_g3\\selected.pt",
+      "bytes": 547350039,
+      "sha256": "22f3e9a285785507c9bc4a317f3cfa6ba7472293f000ac2900e5d018f26f6804",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/tcnet_no_tcn/mixed_r30_g4/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\tcnet_no_tcn\\mixed_r30_g4\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\tcnet_no_tcn\\mixed_r30_g4\\selected.pt",
+      "bytes": 547350039,
+      "sha256": "bffe056eddb6d6c8b2822ce05a7c1169924b501053f7a930841af56fc1597a9b",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/tcnet_no_tcn/real_only_r10/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\tcnet_no_tcn\\real_only_r10\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\tcnet_no_tcn\\real_only_r10\\selected.pt",
+      "bytes": 547350039,
+      "sha256": "c9f5a9432da64644b7087428744ad6071714b8d28799fdcadd70514929e59726",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/tcnet_no_tcn/real_only_r20/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\tcnet_no_tcn\\real_only_r20\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\tcnet_no_tcn\\real_only_r20\\selected.pt",
+      "bytes": 547350039,
+      "sha256": "6edbbfb43986b88ae81364ccb4105d284e79bd1a356ac29412ab286c648a4e46",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_ratio_utility_v1/runs/tcnet_no_tcn/real_only_r30/selected.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\tcnet_no_tcn\\real_only_r30\\selected.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_ratio_utility_v1\\runs\\tcnet_no_tcn\\real_only_r30\\selected.pt",
+      "bytes": 547350039,
+      "sha256": "592fff2dc99ea28a6250fe0f8662303d9ee72889b2afb56fd86cdda20d0a72e2",
+      "category": "completed_c_predictors"
+    },
+    {
+      "path": "artifacts/c_synthetic_banks_v1/n13793/g1_epoch_100_ddim_100/eeg.npy",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_synthetic_banks_v1\\n13793\\g1_epoch_100_ddim_100\\eeg.npy",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_synthetic_banks_v1\\n13793\\g1_epoch_100_ddim_100\\eeg.npy",
+      "bytes": 3531008128,
+      "sha256": "69edfa3353b01722e2ef236778f37782ef113df26e0eb3e6e579b2786ebf3604",
+      "category": "old_g1_g4_banks"
+    },
+    {
+      "path": "artifacts/c_synthetic_banks_v1/n13793/g2_epoch_099_ddim_100/eeg.npy",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_synthetic_banks_v1\\n13793\\g2_epoch_099_ddim_100\\eeg.npy",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_synthetic_banks_v1\\n13793\\g2_epoch_099_ddim_100\\eeg.npy",
+      "bytes": 3531008128,
+      "sha256": "1a7107241b722015fedcc49944838b66d8538632598157afd20d78cb9f13c607",
+      "category": "old_g1_g4_banks"
+    },
+    {
+      "path": "artifacts/c_synthetic_banks_v1/n13793/g3_epoch_060_ddim_250/eeg.npy",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_synthetic_banks_v1\\n13793\\g3_epoch_060_ddim_250\\eeg.npy",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_synthetic_banks_v1\\n13793\\g3_epoch_060_ddim_250\\eeg.npy",
+      "bytes": 3531008128,
+      "sha256": "c1451b776666771720502841a4223bf8a77b8e5d5e0ad633107f3798cf0900e8",
+      "category": "old_g1_g4_banks"
+    },
+    {
+      "path": "artifacts/c_synthetic_banks_v1/n13793/g4_epoch_037_ddim_250/eeg.npy",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_synthetic_banks_v1\\n13793\\g4_epoch_037_ddim_250\\eeg.npy",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_synthetic_banks_v1\\n13793\\g4_epoch_037_ddim_250\\eeg.npy",
+      "bytes": 3531008128,
+      "sha256": "8012c8fa15230eb299d112d25e17959c168e64669ec3630b3de6e39ed37a2b17",
+      "category": "old_g1_g4_banks"
+    },
+    {
+      "path": "artifacts/c_synthetic_g5_banks_v1/n13793/g5_base_epoch_040_euler_100/eeg.npy",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_synthetic_g5_banks_v1\\n13793\\g5_base_epoch_040_euler_100\\eeg.npy",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_synthetic_g5_banks_v1\\n13793\\g5_base_epoch_040_euler_100\\eeg.npy",
+      "bytes": 3531008128,
+      "sha256": "dcdb443c66a8ecdaa1c3f340b98779767371837f271a1446de34b6ad3ddf1b03",
+      "category": "old_g5_banks"
+    },
+    {
+      "path": "artifacts/c_synthetic_g5_banks_v1/n13793/g5_base_epoch_082_euler_100/eeg.npy",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_synthetic_g5_banks_v1\\n13793\\g5_base_epoch_082_euler_100\\eeg.npy",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_synthetic_g5_banks_v1\\n13793\\g5_base_epoch_082_euler_100\\eeg.npy",
+      "bytes": 3531008128,
+      "sha256": "a72dd07e9564ea14644c0a12f459442c4322ab369fd936af237f18d827b16d69",
+      "category": "old_g5_banks"
+    },
+    {
+      "path": "artifacts/c_synthetic_g5_banks_v1/n13793/g5_response_epoch_074_euler_100/eeg.npy",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\c_synthetic_g5_banks_v1\\n13793\\g5_response_epoch_074_euler_100\\eeg.npy",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\c_synthetic_g5_banks_v1\\n13793\\g5_response_epoch_074_euler_100\\eeg.npy",
+      "bytes": 3531008128,
+      "sha256": "49bbe50de72b1f66d2421090ca73e4605d9f52c6423b6e8500683b5924e79cc8",
+      "category": "old_g5_banks"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/adaboost/seed_11/20261023T231002205340Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\adaboost\\seed_11\\20261023T231002205340Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\adaboost\\seed_11\\20261023T231002205340Z\\estimators.pkl",
+      "bytes": 133189,
+      "sha256": "2f785578c956fd7503e6ddce16b11301290d7dcc506bcfac6ba62cf1ec41b250",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/adaboost/seed_22/20261023T231129670161Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\adaboost\\seed_22\\20261023T231129670161Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\adaboost\\seed_22\\20261023T231129670161Z\\estimators.pkl",
+      "bytes": 133189,
+      "sha256": "c2786637105bd7e6b9742dafda9bd8466c577192138cfdb06dc6f4f6ffc1517d",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/adaboost/seed_33/20261023T231256630086Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\adaboost\\seed_33\\20261023T231256630086Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\adaboost\\seed_33\\20261023T231256630086Z\\estimators.pkl",
+      "bytes": 133189,
+      "sha256": "0a36467114e2565971e51e1adaa676c021072618b6e926b74982ba240e41180b",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/adaboost/seed_44/20261023T231426161776Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\adaboost\\seed_44\\20261023T231426161776Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\adaboost\\seed_44\\20261023T231426161776Z\\estimators.pkl",
+      "bytes": 133189,
+      "sha256": "edd042901ec9e23c90513cdc5859ede7a47ad9b4630ba5bc4e8c74316ce39abe",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/adaboost/seed_55/20261023T231553178046Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\adaboost\\seed_55\\20261023T231553178046Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\adaboost\\seed_55\\20261023T231553178046Z\\estimators.pkl",
+      "bytes": 133189,
+      "sha256": "72f2c4ac4554cd29dfcac26da7bfff5b18191fc5456c0e3671568ec2682c108c",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/elastic_net/seed_11/20261023T213751892775Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\elastic_net\\seed_11\\20261023T213751892775Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\elastic_net\\seed_11\\20261023T213751892775Z\\estimators.pkl",
+      "bytes": 5330,
+      "sha256": "1151a83a3b394ccf0d931b164719b1e17a4f756a6987f60b263b0d9c59828c2c",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/elastic_net/seed_22/20261023T213817422148Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\elastic_net\\seed_22\\20261023T213817422148Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\elastic_net\\seed_22\\20261023T213817422148Z\\estimators.pkl",
+      "bytes": 5330,
+      "sha256": "e1ebedf72ac436c8848a823cfc6abb500f981eb7991ea724db5abf8ac6e23af4",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/elastic_net/seed_33/20261023T213842849652Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\elastic_net\\seed_33\\20261023T213842849652Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\elastic_net\\seed_33\\20261023T213842849652Z\\estimators.pkl",
+      "bytes": 5330,
+      "sha256": "d15208888e47b8f43340972187e391e624893ea6ba0f5f9ae7c433a07ba8bc58",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/elastic_net/seed_44/20261023T213908231584Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\elastic_net\\seed_44\\20261023T213908231584Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\elastic_net\\seed_44\\20261023T213908231584Z\\estimators.pkl",
+      "bytes": 5330,
+      "sha256": "fb2bc08c922b736a0062b404110ce0c5465d79044a29bb0932790b2f33ce992c",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/elastic_net/seed_55/20261023T213933406025Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\elastic_net\\seed_55\\20261023T213933406025Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\elastic_net\\seed_55\\20261023T213933406025Z\\estimators.pkl",
+      "bytes": 5330,
+      "sha256": "456b29276a22feddc7f45c71a1580c394d67cbb99dbb70b454d6e1f5618cee9b",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/gradient_boost/seed_11/20261023T222620931201Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\gradient_boost\\seed_11\\20261023T222620931201Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\gradient_boost\\seed_11\\20261023T222620931201Z\\estimators.pkl",
+      "bytes": 15227799,
+      "sha256": "61a6643c663f2390485cd1f0b1f9efed84ecd32be82b83eab8040aec2bd5eb4d",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/gradient_boost/seed_22/20261023T223620446288Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\gradient_boost\\seed_22\\20261023T223620446288Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\gradient_boost\\seed_22\\20261023T223620446288Z\\estimators.pkl",
+      "bytes": 15227799,
+      "sha256": "aa1b281ffa27598acfe543c0fbfdc801f0b713fbd1916f2f45d7dac738931b4a",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/gradient_boost/seed_33/20261023T224618290428Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\gradient_boost\\seed_33\\20261023T224618290428Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\gradient_boost\\seed_33\\20261023T224618290428Z\\estimators.pkl",
+      "bytes": 15227799,
+      "sha256": "cf3ff61917a43b3c6c2b945ed1257bae8eadfda2d44b27f6d5367831028aa7b0",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/gradient_boost/seed_44/20261023T225619436749Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\gradient_boost\\seed_44\\20261023T225619436749Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\gradient_boost\\seed_44\\20261023T225619436749Z\\estimators.pkl",
+      "bytes": 15227799,
+      "sha256": "99e5441b91dcbffef7167b6cebb8bb5f23d21da346b4c01d4903402e5930a946",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/gradient_boost/seed_55/20261023T230314846967Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\gradient_boost\\seed_55\\20261023T230314846967Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\gradient_boost\\seed_55\\20261023T230314846967Z\\estimators.pkl",
+      "bytes": 15124227,
+      "sha256": "fdba1ec4ebf38e43f4bd8991b2458e8addb480c3b81a7e3f5bd239837034a5f1",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/knn/seed_11/20261023T212524881055Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\knn\\seed_11\\20261023T212524881055Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\knn\\seed_11\\20261023T212524881055Z\\estimators.pkl",
+      "bytes": 28690693,
+      "sha256": "9ae1d03bff61cf06eb0013580da13fb512932f293250029c86e10087b6edc40d",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/knn/seed_22/20261023T212548111179Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\knn\\seed_22\\20261023T212548111179Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\knn\\seed_22\\20261023T212548111179Z\\estimators.pkl",
+      "bytes": 28690693,
+      "sha256": "424e250acfb5fed7d1d35a91481bfcec59c4d26b3844c32e1c885ef6f89ec06c",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/knn/seed_33/20261023T212611774411Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\knn\\seed_33\\20261023T212611774411Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\knn\\seed_33\\20261023T212611774411Z\\estimators.pkl",
+      "bytes": 28690693,
+      "sha256": "af7d317a0916df334599323829c6a2f05a891c3a904642bcb50e4078d9b35c5e",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/knn/seed_44/20261023T212634717426Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\knn\\seed_44\\20261023T212634717426Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\knn\\seed_44\\20261023T212634717426Z\\estimators.pkl",
+      "bytes": 28690693,
+      "sha256": "14cd424b3cdc230271a737db1e30075bc318c1f387be974875781c303c9a7b4a",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/knn/seed_55/20261023T212657876026Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\knn\\seed_55\\20261023T212657876026Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\knn\\seed_55\\20261023T212657876026Z\\estimators.pkl",
+      "bytes": 28690693,
+      "sha256": "674b3d39784b993254c42e378f704897d6bdcbd3d83094a44a313309a1ea2980",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/lasso/seed_11/20261023T213548170591Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\lasso\\seed_11\\20261023T213548170591Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\lasso\\seed_11\\20261023T213548170591Z\\estimators.pkl",
+      "bytes": 5331,
+      "sha256": "4c5c10a93165ab3cbe8f1f6df8b72b26cb58bc73dfe367b765b7fb53c06bda94",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/lasso/seed_22/20261023T213612969967Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\lasso\\seed_22\\20261023T213612969967Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\lasso\\seed_22\\20261023T213612969967Z\\estimators.pkl",
+      "bytes": 5331,
+      "sha256": "be3e0d69a552c7e6c03156a55f22ce76630d16e950817c2a3b8134d8a8e314bb",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/lasso/seed_33/20261023T213637484288Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\lasso\\seed_33\\20261023T213637484288Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\lasso\\seed_33\\20261023T213637484288Z\\estimators.pkl",
+      "bytes": 5331,
+      "sha256": "b20110f111e669907ce95704fd0f963771cc5ef2ca4e4065809770f5f50af668",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/lasso/seed_44/20261023T213701874409Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\lasso\\seed_44\\20261023T213701874409Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\lasso\\seed_44\\20261023T213701874409Z\\estimators.pkl",
+      "bytes": 5331,
+      "sha256": "a534fa0332f12badd2bd3417cf482650af1e173cd4e713719186b74e93d2e946",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/lasso/seed_55/20261023T213727545224Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\lasso\\seed_55\\20261023T213727545224Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\lasso\\seed_55\\20261023T213727545224Z\\estimators.pkl",
+      "bytes": 5331,
+      "sha256": "4085428031a8e60e5b9dfc4845c2a641f0de757612c56770357135af9ca428c3",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/linear_regression/seed_11/20261023T213109213768Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\linear_regression\\seed_11\\20261023T213109213768Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\linear_regression\\seed_11\\20261023T213109213768Z\\estimators.pkl",
+      "bytes": 9405,
+      "sha256": "0522c9271476729bdc9b571825cbe47c7b9f6b0173b8b2bc6d69ae33fac1e743",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/linear_regression/seed_22/20261023T213143479972Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\linear_regression\\seed_22\\20261023T213143479972Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\linear_regression\\seed_22\\20261023T213143479972Z\\estimators.pkl",
+      "bytes": 9405,
+      "sha256": "71df4a572734b4eaf7301ac7e1f44a1e8a12a905890fb31b8bc0e902c3dbebf5",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/linear_regression/seed_33/20261023T213207523501Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\linear_regression\\seed_33\\20261023T213207523501Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\linear_regression\\seed_33\\20261023T213207523501Z\\estimators.pkl",
+      "bytes": 9405,
+      "sha256": "954b21e1b4696311bbbbba047ed26d8f9e2a8f6df8965e739a9a0e33568d222a",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/linear_regression/seed_44/20261023T213239718920Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\linear_regression\\seed_44\\20261023T213239718920Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\linear_regression\\seed_44\\20261023T213239718920Z\\estimators.pkl",
+      "bytes": 9405,
+      "sha256": "88662269616878284cc3376df7080d9a5cbe49299cb73f79e09fd9e8e1732e25",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/linear_regression/seed_55/20261023T213304197428Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\linear_regression\\seed_55\\20261023T213304197428Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\linear_regression\\seed_55\\20261023T213304197428Z\\estimators.pkl",
+      "bytes": 9405,
+      "sha256": "9274c1fe645c62df0c725a2d53d502a699f0c3f77c0d0cec84c5a3b5a638aac7",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/random_forest/seed_11/20261023T213958578557Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\random_forest\\seed_11\\20261023T213958578557Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\random_forest\\seed_11\\20261023T213958578557Z\\estimators.pkl",
+      "bytes": 625606865,
+      "sha256": "c8d72b1bac4957cea2f8aab58e6616c02e98921caa1da1419e135298ac75ccf8",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/random_forest/seed_22/20261023T214725549198Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\random_forest\\seed_22\\20261023T214725549198Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\random_forest\\seed_22\\20261023T214725549198Z\\estimators.pkl",
+      "bytes": 625708241,
+      "sha256": "5de2188f714d0635cf82ea5ad6d434a4e397160ecf67909d61ed714591a81794",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/random_forest/seed_33/20261023T215518253347Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\random_forest\\seed_33\\20261023T215518253347Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\random_forest\\seed_33\\20261023T215518253347Z\\estimators.pkl",
+      "bytes": 626226785,
+      "sha256": "808586b1844a202624e50433b197676e12c6acf33d839a903434e6d2e3aaf10f",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/random_forest/seed_44/20261023T220408091043Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\random_forest\\seed_44\\20261023T220408091043Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\random_forest\\seed_44\\20261023T220408091043Z\\estimators.pkl",
+      "bytes": 625967009,
+      "sha256": "362b694be6ce555935acaff73d01353d271d0618075ff3b8d06667dacf8f125c",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/random_forest/seed_55/20261023T221517193230Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\random_forest\\seed_55\\20261023T221517193230Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\random_forest\\seed_55\\20261023T221517193230Z\\estimators.pkl",
+      "bytes": 625752161,
+      "sha256": "d329b512c1a8a980344a2966d1d05e98d0311b7dcf269602cef638fe402f9dcf",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/rbf_svr/seed_11/20261023T212721392905Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\rbf_svr\\seed_11\\20261023T212721392905Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\rbf_svr\\seed_11\\20261023T212721392905Z\\estimators.pkl",
+      "bytes": 9966737,
+      "sha256": "b9d2638acdca8e91bc71afe41581da8fc00c448171fa854d0546a67ec1978f4c",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/rbf_svr/seed_22/20261023T212752986227Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\rbf_svr\\seed_22\\20261023T212752986227Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\rbf_svr\\seed_22\\20261023T212752986227Z\\estimators.pkl",
+      "bytes": 9966737,
+      "sha256": "f8989d4584eb8e1ae74dc1cce9fb75e51a9b1255b2d72b361d7a3690089f209d",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/rbf_svr/seed_33/20261023T212836410811Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\rbf_svr\\seed_33\\20261023T212836410811Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\rbf_svr\\seed_33\\20261023T212836410811Z\\estimators.pkl",
+      "bytes": 9966737,
+      "sha256": "6372b882f2fb1ff93860d315fca2c7f974244944d93b88900367f7a5da3cfabe",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/rbf_svr/seed_44/20261023T212920708522Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\rbf_svr\\seed_44\\20261023T212920708522Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\rbf_svr\\seed_44\\20261023T212920708522Z\\estimators.pkl",
+      "bytes": 9966737,
+      "sha256": "18d78bd2ef8fb865d24d85c5d2c2fc6d12aee1091966df2ec1bda99fba894669",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/rbf_svr/seed_55/20261023T213007537084Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\rbf_svr\\seed_55\\20261023T213007537084Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\rbf_svr\\seed_55\\20261023T213007537084Z\\estimators.pkl",
+      "bytes": 9966737,
+      "sha256": "87e8e909fbc57417e92d2fd7fb8512dab7ea2acc0079d67ab69b37b0aa91fd50",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/ridge/seed_11/20261023T213337343361Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\ridge\\seed_11\\20261023T213337343361Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\ridge\\seed_11\\20261023T213337343361Z\\estimators.pkl",
+      "bytes": 5207,
+      "sha256": "98666de743347320f7bacce8bad9301a0ab89556c22a64ee818f3fd3a743d029",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/ridge/seed_22/20261023T213409726386Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\ridge\\seed_22\\20261023T213409726386Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\ridge\\seed_22\\20261023T213409726386Z\\estimators.pkl",
+      "bytes": 5207,
+      "sha256": "72df465bcb6d109f56bd71c0db6d4d0e95cd8ad232a65bc08e35d9b5a83c7073",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/ridge/seed_33/20261023T213440417856Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\ridge\\seed_33\\20261023T213440417856Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\ridge\\seed_33\\20261023T213440417856Z\\estimators.pkl",
+      "bytes": 5207,
+      "sha256": "1d4adb51212baa099aa39646752be2689e674b4e8ffb492b039c48e917ffa5cc",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/ridge/seed_44/20261023T213502884160Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\ridge\\seed_44\\20261023T213502884160Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\ridge\\seed_44\\20261023T213502884160Z\\estimators.pkl",
+      "bytes": 5207,
+      "sha256": "0fe3c2f9e61ab8221388145f59f091afd06da8c5511be4e37070ea064d8623ba",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/ridge/seed_55/20261023T213525518074Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\ridge\\seed_55\\20261023T213525518074Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\ridge\\seed_55\\20261023T213525518074Z\\estimators.pkl",
+      "bytes": 5207,
+      "sha256": "5f9b527de0c7a7c6b67247d233a343a3514cf5d41b335b477611ca5cc3c417ed",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/xgboost/seed_11/20261023T231720591002Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\xgboost\\seed_11\\20261023T231720591002Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\xgboost\\seed_11\\20261023T231720591002Z\\estimators.pkl",
+      "bytes": 13269447,
+      "sha256": "7593bcc329c977f24a5947d88145ceb45a5e4a7ab3c6e19d7fde4878d36ca64f",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/xgboost/seed_22/20261023T231929749677Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\xgboost\\seed_22\\20261023T231929749677Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\xgboost\\seed_22\\20261023T231929749677Z\\estimators.pkl",
+      "bytes": 13269475,
+      "sha256": "468ff6d96c10e2357b272df8b6403928c50d532164c1c7af3db8b757ccaab5eb",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/xgboost/seed_33/20261023T232138704937Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\xgboost\\seed_33\\20261023T232138704937Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\xgboost\\seed_33\\20261023T232138704937Z\\estimators.pkl",
+      "bytes": 13269467,
+      "sha256": "ba453be9d180583b6759196be9ead72a07ddb58782460970efed5efcfe460dc6",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/xgboost/seed_44/20261023T232347608566Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\xgboost\\seed_44\\20261023T232347608566Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\xgboost\\seed_44\\20261023T232347608566Z\\estimators.pkl",
+      "bytes": 13269431,
+      "sha256": "2c6a11fcd591cb988a60ee01f2bd14cd93a19a492b5abfeb2975e052a5994680",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/classical/xgboost/seed_55/20261023T232556087785Z/estimators.pkl",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\xgboost\\seed_55\\20261023T232556087785Z\\estimators.pkl",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\classical\\xgboost\\seed_55\\20261023T232556087785Z\\estimators.pkl",
+      "bytes": 13269447,
+      "sha256": "c1d2f8aa9b34f67466811c6d9894802ae7fbfa7078fd7dec89f3a71924e9a029",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/runs/cnn/seed_11/registered_20261022T193524103837Z/last.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\cnn\\seed_11\\registered_20261022T193524103837Z\\last.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\cnn\\seed_11\\registered_20261022T193524103837Z\\last.pt",
+      "bytes": 4189545,
+      "sha256": "42f9d146e51f10446a04c8dade7cf186e8125ef900a6f75f32a6e7920a0ee6ed",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/runs/cnn/seed_22/cnn_500_10_20261022T204831265364Z/last.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\cnn\\seed_22\\cnn_500_10_20261022T204831265364Z\\last.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\cnn\\seed_22\\cnn_500_10_20261022T204831265364Z\\last.pt",
+      "bytes": 4180009,
+      "sha256": "31ba28c397669dd4b2b4992122e8a5f5a4cebc0b93b10ed32c0b61e23b005864",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/runs/cnn/seed_33/cnn_500_10_20261022T212512713224Z/last.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\cnn\\seed_33\\cnn_500_10_20261022T212512713224Z\\last.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\cnn\\seed_33\\cnn_500_10_20261022T212512713224Z\\last.pt",
+      "bytes": 4192297,
+      "sha256": "da1e1eb55032a858d3a643d9a0130f71664bc3b71543b28dd03508280be40034",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/runs/cnn/seed_44/cnn_500_10_20261022T220216947420Z/last.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\cnn\\seed_44\\cnn_500_10_20261022T220216947420Z\\last.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\cnn\\seed_44\\cnn_500_10_20261022T220216947420Z\\last.pt",
+      "bytes": 4206313,
+      "sha256": "684e5edbcf9e854f0813f30a186db1a85967ecc28fa3275ba6e091ffd43d29c2",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/runs/cnn/seed_55/cnn_500_10_20261022T224852692504Z/last.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\cnn\\seed_55\\cnn_500_10_20261022T224852692504Z\\last.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\cnn\\seed_55\\cnn_500_10_20261022T224852692504Z\\last.pt",
+      "bytes": 4192297,
+      "sha256": "31b5fca334529b46e55a506bbd204b8e85c450eb6c5ead943acb7197d101f4b4",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/runs/eegnet/seed_11/cnn_baseline_500_10_20261023T004129316072Z/last.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\eegnet\\seed_11\\cnn_baseline_500_10_20261023T004129316072Z\\last.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\eegnet\\seed_11\\cnn_baseline_500_10_20261023T004129316072Z\\last.pt",
+      "bytes": 559565,
+      "sha256": "7a60fe2b037638051412b96529b87416c25b7fc94686582d779bb0ccfd7eaf00",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/runs/eegnet/seed_22/cnn_baseline_500_10_20261023T012437529641Z/last.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\eegnet\\seed_22\\cnn_baseline_500_10_20261023T012437529641Z\\last.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\eegnet\\seed_22\\cnn_baseline_500_10_20261023T012437529641Z\\last.pt",
+      "bytes": 580621,
+      "sha256": "5c45a2da13c410e55c62de8a9d384f873291cc1155c64686a6791c9d1b3ce178",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/runs/eegnet/seed_33/cnn_baseline_500_10_20261023T021853960600Z/last.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\eegnet\\seed_33\\cnn_baseline_500_10_20261023T021853960600Z\\last.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\eegnet\\seed_33\\cnn_baseline_500_10_20261023T021853960600Z\\last.pt",
+      "bytes": 573581,
+      "sha256": "0e4d3d081f41204c88831a94c58466562a4de47c4761910259c0436d37b42049",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/runs/eegnet/seed_44/cnn_baseline_500_10_20261023T030924610181Z/last.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\eegnet\\seed_44\\cnn_baseline_500_10_20261023T030924610181Z\\last.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\eegnet\\seed_44\\cnn_baseline_500_10_20261023T030924610181Z\\last.pt",
+      "bytes": 591117,
+      "sha256": "03f9363469886248f8d1292c99677c1cb00163122d35cee70d6724acc48a5ae1",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/runs/eegnet/seed_55/cnn_baseline_500_10_20261023T040900577314Z/last.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\eegnet\\seed_55\\cnn_baseline_500_10_20261023T040900577314Z\\last.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\eegnet\\seed_55\\cnn_baseline_500_10_20261023T040900577314Z\\last.pt",
+      "bytes": 582349,
+      "sha256": "c3b991999bed4dadf0ce9e79b28120bb12096a282fb613f14322fec264326fce",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/runs/inception_time/seed_11/cnn_baseline_500_10_20261023T053442558940Z/last.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\inception_time\\seed_11\\cnn_baseline_500_10_20261023T053442558940Z\\last.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\inception_time\\seed_11\\cnn_baseline_500_10_20261023T053442558940Z\\last.pt",
+      "bytes": 5028617,
+      "sha256": "7bf10d84154a8528da7b905a0f729aa33a530b1512bb814b740b87c4dbfea016",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/runs/inception_time/seed_22/cnn_baseline_500_10_20261023T060932810003Z/last.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\inception_time\\seed_22\\cnn_baseline_500_10_20261023T060932810003Z\\last.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\inception_time\\seed_22\\cnn_baseline_500_10_20261023T060932810003Z\\last.pt",
+      "bytes": 5035657,
+      "sha256": "3232a685ac01b91f2569a609e860e7338e527bde5bff0f010956116b21c3f8a9",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/runs/inception_time/seed_33/cnn_baseline_500_10_20261023T064556903363Z/last.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\inception_time\\seed_33\\cnn_baseline_500_10_20261023T064556903363Z\\last.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\inception_time\\seed_33\\cnn_baseline_500_10_20261023T064556903363Z\\last.pt",
+      "bytes": 5058441,
+      "sha256": "2f8ea081898a9a1e01cafcca4c22df677de6f50d5a889fa25f958e2dbed36c89",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/runs/inception_time/seed_44/cnn_baseline_500_10_20261023T072924294178Z/last.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\inception_time\\seed_44\\cnn_baseline_500_10_20261023T072924294178Z\\last.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\inception_time\\seed_44\\cnn_baseline_500_10_20261023T072924294178Z\\last.pt",
+      "bytes": 5044745,
+      "sha256": "5ca8763d06ad4573ec6c5282e3ea55d98117faa1fb662ef0c3b828718a7a4f3d",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/runs/inception_time/seed_55/cnn_baseline_500_10_20261023T084618541786Z/last.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\inception_time\\seed_55\\cnn_baseline_500_10_20261023T084618541786Z\\last.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\inception_time\\seed_55\\cnn_baseline_500_10_20261023T084618541786Z\\last.pt",
+      "bytes": 5044361,
+      "sha256": "c2f4d123180598d5f572b9e7b695a8818881ba0731295a6b29d49d85550c7c74",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/runs/pyramidal_cnn/seed_22/cnn_baseline_500_10_20261022T235715935926Z/last.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\pyramidal_cnn\\seed_22\\cnn_baseline_500_10_20261022T235715935926Z\\last.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\pyramidal_cnn\\seed_22\\cnn_baseline_500_10_20261022T235715935926Z\\last.pt",
+      "bytes": 4059242,
+      "sha256": "592fbe012aecdbdae9b2302b24ab1c12cd62eabc74fdb0b1a6801fb5d482daec",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/runs/pyramidal_cnn/seed_33/cnn_baseline_500_10_20261023T000648513650Z/last.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\pyramidal_cnn\\seed_33\\cnn_baseline_500_10_20261023T000648513650Z\\last.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\pyramidal_cnn\\seed_33\\cnn_baseline_500_10_20261023T000648513650Z\\last.pt",
+      "bytes": 4071530,
+      "sha256": "e883291abfced4763ed73cab7d3befbc8d0525a54254685bbe14f5df18b40b66",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/runs/pyramidal_cnn/seed_44/cnn_baseline_500_10_20261023T001653646853Z/last.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\pyramidal_cnn\\seed_44\\cnn_baseline_500_10_20261023T001653646853Z\\last.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\pyramidal_cnn\\seed_44\\cnn_baseline_500_10_20261023T001653646853Z\\last.pt",
+      "bytes": 4085546,
+      "sha256": "48014c5426084c5653843610dda51d5e4f6c8e5ef82d259119b6498ec57416c7",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/runs/pyramidal_cnn/seed_55/cnn_baseline_500_10_20261023T002908620836Z/last.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\pyramidal_cnn\\seed_55\\cnn_baseline_500_10_20261023T002908620836Z\\last.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\pyramidal_cnn\\seed_55\\cnn_baseline_500_10_20261023T002908620836Z\\last.pt",
+      "bytes": 4057514,
+      "sha256": "ee192b09c1827f6a670658677318751551add2f32706f036c382ae938b288718",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/runs/xception/seed_11/cnn_baseline_500_10_20261023T094414866697Z/last.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\xception\\seed_11\\cnn_baseline_500_10_20261023T094414866697Z\\last.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\xception\\seed_11\\cnn_baseline_500_10_20261023T094414866697Z\\last.pt",
+      "bytes": 2251901,
+      "sha256": "e201761bad3a77221339fbdf96a5f48301b6c8390dfd1732dc5bd48927954fd4",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/runs/xception/seed_22/cnn_baseline_500_10_20261023T103240760477Z/last.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\xception\\seed_22\\cnn_baseline_500_10_20261023T103240760477Z\\last.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\xception\\seed_22\\cnn_baseline_500_10_20261023T103240760477Z\\last.pt",
+      "bytes": 2218621,
+      "sha256": "571e237802529561836fc1261536b86ce56370d1516f9bdcb30d133bb315fa44",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/runs/xception/seed_33/cnn_baseline_500_10_20261023T111447306928Z/last.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\xception\\seed_33\\cnn_baseline_500_10_20261023T111447306928Z\\last.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\xception\\seed_33\\cnn_baseline_500_10_20261023T111447306928Z\\last.pt",
+      "bytes": 2230909,
+      "sha256": "d258d1221b5e74563d4ec7c525e4ee7375c5d1870c78ea248d443daa5eb87a7d",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/runs/xception/seed_44/cnn_baseline_500_10_20261023T134053604270Z/last.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\xception\\seed_44\\cnn_baseline_500_10_20261023T134053604270Z\\last.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\xception\\seed_44\\cnn_baseline_500_10_20261023T134053604270Z\\last.pt",
+      "bytes": 2227389,
+      "sha256": "70adaf1b4dbb125996ce08b48d7a0c83f04f1b04d7b516aeb701cff845b9d616",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_a_development/runs/xception/seed_55/cnn_baseline_500_10_20261023T144656445808Z/last.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\xception\\seed_55\\cnn_baseline_500_10_20261023T144656445808Z\\last.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_a_development\\runs\\xception\\seed_55\\cnn_baseline_500_10_20261023T144656445808Z\\last.pt",
+      "bytes": 2243133,
+      "sha256": "f9a4cf71a346eb6f0e43a282f3d6e18e33566d6813591b868d82dc078ac4bbf2",
+      "category": "historical_part_a_weights"
+    },
+    {
+      "path": "artifacts/part_b_development/runs/full/sf_raw/seed_22/best.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_b_development\\runs\\full\\sf_raw\\seed_22\\best.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_b_development\\runs\\full\\sf_raw\\seed_22\\best.pt",
+      "bytes": 8348962,
+      "sha256": "07725d6405b1c6c275ffc85469c6ebf4ba303885e104c53c858b2e0f4b94815d",
+      "category": "historical_b_route4_weights"
+    },
+    {
+      "path": "artifacts/part_b_development/runs/full/sf_raw/seed_33/best.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_b_development\\runs\\full\\sf_raw\\seed_33\\best.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_b_development\\runs\\full\\sf_raw\\seed_33\\best.pt",
+      "bytes": 8348962,
+      "sha256": "4141b98f6b265b72d5f10c1c016d74f4c65acc398f4a83ce1228aa026fa2ee85",
+      "category": "historical_b_route4_weights"
+    },
+    {
+      "path": "artifacts/part_b_development/runs/full/sf_raw/seed_44/best.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_b_development\\runs\\full\\sf_raw\\seed_44\\best.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_b_development\\runs\\full\\sf_raw\\seed_44\\best.pt",
+      "bytes": 8348962,
+      "sha256": "c1178e85b3f44ad96f5cccded0b318372dda3120309b4910ddd708f151536e2c",
+      "category": "historical_b_route4_weights"
+    },
+    {
+      "path": "artifacts/part_b_development/runs/full/sf_raw/seed_55/best.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_b_development\\runs\\full\\sf_raw\\seed_55\\best.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_b_development\\runs\\full\\sf_raw\\seed_55\\best.pt",
+      "bytes": 8348962,
+      "sha256": "e8db6ab6b6ee8642ea92516f302be5d2a112cf85c80b05a8ed335ff9e5d4f5b9",
+      "category": "historical_b_route4_weights"
+    },
+    {
+      "path": "artifacts/part_b_development/runs/full/sf_rms250/seed_11/best.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_b_development\\runs\\full\\sf_rms250\\seed_11\\best.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_b_development\\runs\\full\\sf_rms250\\seed_11\\best.pt",
+      "bytes": 4220194,
+      "sha256": "e7c2719d64b01d3b118ca7e4da08ab364759b06f0a54a874dd972cd246904250",
+      "category": "historical_b_route4_weights"
+    },
+    {
+      "path": "artifacts/part_b_development/runs/full/sf_rms250/seed_22/best.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_b_development\\runs\\full\\sf_rms250\\seed_22\\best.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_b_development\\runs\\full\\sf_rms250\\seed_22\\best.pt",
+      "bytes": 4220194,
+      "sha256": "8d40610d78fb018044011b054cef1a369990c7066b3d5a8d2b97c3965f7b1d38",
+      "category": "historical_b_route4_weights"
+    },
+    {
+      "path": "artifacts/part_b_development/runs/full/sf_rms250/seed_33/best.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_b_development\\runs\\full\\sf_rms250\\seed_33\\best.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_b_development\\runs\\full\\sf_rms250\\seed_33\\best.pt",
+      "bytes": 4220194,
+      "sha256": "6a75a2255b1edf6af72f5c5d772af76f39c78d9a78463b1b1ce6ab350f0d9a03",
+      "category": "historical_b_route4_weights"
+    },
+    {
+      "path": "artifacts/part_b_development/runs/full/sf_rms250/seed_44/best.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_b_development\\runs\\full\\sf_rms250\\seed_44\\best.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_b_development\\runs\\full\\sf_rms250\\seed_44\\best.pt",
+      "bytes": 4220194,
+      "sha256": "b9715c9c921d308bb33641603aa6c23c5d82c09db87f6f5879f329c8ab729122",
+      "category": "historical_b_route4_weights"
+    },
+    {
+      "path": "artifacts/part_b_development/runs/full/sf_rms250/seed_55/best.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\part_b_development\\runs\\full\\sf_rms250\\seed_55\\best.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\part_b_development\\runs\\full\\sf_rms250\\seed_55\\best.pt",
+      "bytes": 4220194,
+      "sha256": "64442440b04cc4fabe7b5240858f5cd322ca663888e4ee6b76c637856b2b03d5",
+      "category": "historical_b_route4_weights"
+    },
+    {
+      "path": "artifacts/research_route1_direct_full_v2/runs/full/tcnet_no_tcn/seed_22/best.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\research_route1_direct_full_v2\\runs\\full\\tcnet_no_tcn\\seed_22\\best.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\research_route1_direct_full_v2\\runs\\full\\tcnet_no_tcn\\seed_22\\best.pt",
+      "bytes": 547297111,
+      "sha256": "c9dee8548909ad999182063a1eca84daca05d16c81495db906bb84bc81336bc4",
+      "category": "historical_route1_weights"
+    },
+    {
+      "path": "artifacts/research_route1_direct_full_v2/runs/full/tcnet_no_tcn/seed_33/best.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\research_route1_direct_full_v2\\runs\\full\\tcnet_no_tcn\\seed_33\\best.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\research_route1_direct_full_v2\\runs\\full\\tcnet_no_tcn\\seed_33\\best.pt",
+      "bytes": 547297111,
+      "sha256": "5c07fccdb5bdc6540892bce3337bcfeee1f1a23b8f4cc2dd5b6bdb903c2f9057",
+      "category": "historical_route1_weights"
+    },
+    {
+      "path": "artifacts/research_route1_direct_full_v2/runs/full/tcnet_no_tcn/seed_44/best.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\research_route1_direct_full_v2\\runs\\full\\tcnet_no_tcn\\seed_44\\best.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\research_route1_direct_full_v2\\runs\\full\\tcnet_no_tcn\\seed_44\\best.pt",
+      "bytes": 547297111,
+      "sha256": "dfb9f8d2b865cf8dd128ea237ffe641b0fa7db45a90c360f0a726dfac598416d",
+      "category": "historical_route1_weights"
+    },
+    {
+      "path": "artifacts/research_route1_direct_full_v2/runs/full/tcnet_no_tcn/seed_55/best.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\research_route1_direct_full_v2\\runs\\full\\tcnet_no_tcn\\seed_55\\best.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\research_route1_direct_full_v2\\runs\\full\\tcnet_no_tcn\\seed_55\\best.pt",
+      "bytes": 547297111,
+      "sha256": "fce69a491a8b5cf3e078e596185feeb6cebd17bcde1d1a38e321e54eabd2297d",
+      "category": "historical_route1_weights"
+    },
+    {
+      "path": "artifacts/research_route1_direct_full_v2/runs/full/tcnet_pretrained/seed_11/best.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\research_route1_direct_full_v2\\runs\\full\\tcnet_pretrained\\seed_11\\best.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\research_route1_direct_full_v2\\runs\\full\\tcnet_pretrained\\seed_11\\best.pt",
+      "bytes": 548999851,
+      "sha256": "1d8a2639dfc420ae06b6171eec4f13008c0d796e836017480eb36785c75de371",
+      "category": "historical_route1_weights"
+    },
+    {
+      "path": "artifacts/research_route1_direct_full_v2/runs/full/tcnet_pretrained/seed_22/best.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\research_route1_direct_full_v2\\runs\\full\\tcnet_pretrained\\seed_22\\best.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\research_route1_direct_full_v2\\runs\\full\\tcnet_pretrained\\seed_22\\best.pt",
+      "bytes": 548999851,
+      "sha256": "0353c128e497708be0b060661bbd26ccb76f908ce46cd8559741687111f818d3",
+      "category": "historical_route1_weights"
+    },
+    {
+      "path": "artifacts/research_route1_direct_full_v2/runs/full/tcnet_pretrained/seed_33/best.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\research_route1_direct_full_v2\\runs\\full\\tcnet_pretrained\\seed_33\\best.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\research_route1_direct_full_v2\\runs\\full\\tcnet_pretrained\\seed_33\\best.pt",
+      "bytes": 548999851,
+      "sha256": "b3b719c4b700dffd344897abbf08c41f92ee457c7dee5c3c6acb6e0814932db8",
+      "category": "historical_route1_weights"
+    },
+    {
+      "path": "artifacts/research_route1_direct_full_v2/runs/full/tcnet_pretrained/seed_44/best.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\research_route1_direct_full_v2\\runs\\full\\tcnet_pretrained\\seed_44\\best.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\research_route1_direct_full_v2\\runs\\full\\tcnet_pretrained\\seed_44\\best.pt",
+      "bytes": 548999851,
+      "sha256": "5ddd9892b84cfc320c9c348ef358737270e4ea9aa0277a85c437a0dac8da4d5e",
+      "category": "historical_route1_weights"
+    },
+    {
+      "path": "artifacts/research_route1_direct_full_v2/runs/full/tcnet_pretrained/seed_55/best.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\research_route1_direct_full_v2\\runs\\full\\tcnet_pretrained\\seed_55\\best.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\research_route1_direct_full_v2\\runs\\full\\tcnet_pretrained\\seed_55\\best.pt",
+      "bytes": 548999851,
+      "sha256": "00436a0f0f16d261d551f0032f23ee2e2af22a7c3eb2211ffc35b5448b8bf758",
+      "category": "historical_route1_weights"
+    },
+    {
+      "path": "artifacts/research_route4_direct_full_v2/runs/full/concat_control/seed_11/best.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\research_route4_direct_full_v2\\runs\\full\\concat_control\\seed_11\\best.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\research_route4_direct_full_v2\\runs\\full\\concat_control\\seed_11\\best.pt",
+      "bytes": 2024839,
+      "sha256": "9af38811c3c87218f4c50d45a1444f1c98677fb15c56bf8d7529a754383e5325",
+      "category": "historical_b_route4_weights"
+    },
+    {
+      "path": "artifacts/research_route4_direct_full_v2/runs/full/concat_control/seed_22/best.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\research_route4_direct_full_v2\\runs\\full\\concat_control\\seed_22\\best.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\research_route4_direct_full_v2\\runs\\full\\concat_control\\seed_22\\best.pt",
+      "bytes": 2024839,
+      "sha256": "dec805ec0c91f1beac6fce3865f33b30925ecf5318d17bbf6808ad452c1ccc7c",
+      "category": "historical_b_route4_weights"
+    },
+    {
+      "path": "artifacts/research_route4_direct_full_v2/runs/full/concat_control/seed_33/best.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\research_route4_direct_full_v2\\runs\\full\\concat_control\\seed_33\\best.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\research_route4_direct_full_v2\\runs\\full\\concat_control\\seed_33\\best.pt",
+      "bytes": 2024839,
+      "sha256": "ff6e11104b1d6bf8524b85587f9e5d8bacdca08f1d461a7758448ab1e47019d8",
+      "category": "historical_b_route4_weights"
+    },
+    {
+      "path": "artifacts/research_route4_direct_full_v2/runs/full/concat_control/seed_44/best.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\research_route4_direct_full_v2\\runs\\full\\concat_control\\seed_44\\best.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\research_route4_direct_full_v2\\runs\\full\\concat_control\\seed_44\\best.pt",
+      "bytes": 2024839,
+      "sha256": "852b70f87852935e30d8a03fb392c3e1125f05b367df6f20e8589610720a8d3e",
+      "category": "historical_b_route4_weights"
+    },
+    {
+      "path": "artifacts/research_route4_direct_full_v2/runs/full/concat_control/seed_55/best.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\research_route4_direct_full_v2\\runs\\full\\concat_control\\seed_55\\best.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\research_route4_direct_full_v2\\runs\\full\\concat_control\\seed_55\\best.pt",
+      "bytes": 2024839,
+      "sha256": "14cf0dc1ba99264a663ca72206f720639a445ef328cfad9353c253481661e554",
+      "category": "historical_b_route4_weights"
+    },
+    {
+      "path": "artifacts/research_route4_direct_full_v2/runs/full/population_readout/seed_22/best.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\research_route4_direct_full_v2\\runs\\full\\population_readout\\seed_22\\best.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\research_route4_direct_full_v2\\runs\\full\\population_readout\\seed_22\\best.pt",
+      "bytes": 2038785,
+      "sha256": "ef5cac174a1eef03f319b2ecb717a23f809db82cb929def8e40630a83c66d8ce",
+      "category": "historical_b_route4_weights"
+    },
+    {
+      "path": "artifacts/research_route4_direct_full_v2/runs/full/population_readout/seed_33/best.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\research_route4_direct_full_v2\\runs\\full\\population_readout\\seed_33\\best.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\research_route4_direct_full_v2\\runs\\full\\population_readout\\seed_33\\best.pt",
+      "bytes": 2038785,
+      "sha256": "ba16382c7e9702964b8368e52bb8c948c29188a4827314283bab08e93c7a6df6",
+      "category": "historical_b_route4_weights"
+    },
+    {
+      "path": "artifacts/research_route4_direct_full_v2/runs/full/population_readout/seed_44/best.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\research_route4_direct_full_v2\\runs\\full\\population_readout\\seed_44\\best.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\research_route4_direct_full_v2\\runs\\full\\population_readout\\seed_44\\best.pt",
+      "bytes": 2038785,
+      "sha256": "44424ae306ed74ec94734c3cfd9b94458ff2af0e309b070db72bde50ba633080",
+      "category": "historical_b_route4_weights"
+    },
+    {
+      "path": "artifacts/research_route4_direct_full_v2/runs/full/population_readout/seed_55/best.pt",
+      "source": "D:\\SHARIF\\PROJECT\\eeg-gaze-conditioned-diffusion\\artifacts\\research_route4_direct_full_v2\\runs\\full\\population_readout\\seed_55\\best.pt",
+      "destination": "F:\\sharif\\project\\eeg-gaze-conditioned-diffusion\\artifacts\\research_route4_direct_full_v2\\runs\\full\\population_readout\\seed_55\\best.pt",
+      "bytes": 2038785,
+      "sha256": "e4926d95d668b5463c09efbeffaff72030c0d15933bbcad0816de328e8c85f09",
+      "category": "historical_b_route4_weights"
+    }
+  ]
+}

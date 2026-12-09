@@ -1,0 +1,244 @@
+{
+  "created_at_utc": "2026-11-16T19:00:34.556899+00:00",
+  "identity": {
+    "bank_sha256": "e1665e30882be6ffa84efaee15fe60c05a5b3025d981d59f9a89afe47697d2e2",
+    "role": "g8_memory/report",
+    "signature": "b063464a5bbfd798a2a600b3c0dfc89a99a37b2c3bd8149dbe2cc31db0850ba1"
+  },
+  "report": {
+    "checkpoint_sha256": "6c9575cb9f93db53d1f802841d589be65e95aff5eaa4902154fb6e1fc4efd768",
+    "epoch": 32,
+    "gaze_moments": {
+      "interpretation": "Within-person centered correlation, descriptive only; no predictor accuracy, causal claim or repeated-condition diversity.",
+      "mean": {
+        "compared_mean_absolute_correlation": 0.3256443417122759,
+        "correlation_mae": 0.04824237326310984,
+        "real_mean_absolute_correlation": 0.29879989011341646,
+        "valid_feature_axis_pairs": 256
+      },
+      "std": {
+        "compared_mean_absolute_correlation": 0.04959244802667655,
+        "correlation_mae": 0.04963059914520694,
+        "real_mean_absolute_correlation": 0.03980742578677589,
+        "valid_feature_axis_pairs": 256
+      },
+      "uses_compared_panels_own_measured_gaze": false
+    },
+    "generation_seconds": 672.2000000000407,
+    "id": "g8_memory_epoch_032_euler_100",
+    "metrics": {
+      "amplitude": {
+        "channel_mean_offset_mae_original_units": 0.5348912922736117,
+        "compared_mean_temporal_std": 5.485141768156086,
+        "mean_absolute_relative_channel_std_error": 0.06294975227353727,
+        "mean_channel_std_ratio": 0.93715688921803,
+        "real_mean_temporal_std": 5.856788426527986,
+        "valid_reference_channels": 128
+      },
+      "automatic_checkpoint_selection": false,
+      "channel_correlation": {
+        "available": true,
+        "off_diagonal_mean_absolute_error": 0.017553887848320005,
+        "total_directed_pairs": 16256,
+        "valid_directed_pairs": 16256
+      },
+      "channel_count": 128,
+      "comparison_kind": "real_vs_generated",
+      "diversity": {
+        "global_standardized_log_band_variance_ratio": 0.5499149352212254,
+        "interpretation": "Across-window variation includes gaze variation; one sample per condition does not measure repeated-condition diversity.",
+        "within_subject_standardized_log_band_variance_ratio": 0.501380902179487
+      },
+      "feature_schema_version": 1,
+      "gaze_association": {
+        "compared_mean_absolute_correlation": 0.04146900717859357,
+        "compared_strength_permutation_null": {
+          "null_mean": 0.03603625835736597,
+          "null_percentile_95": [
+            0.031161085981901746,
+            0.04304517294958887
+          ],
+          "p_value": 0.06,
+          "replicates": 199
+        },
+        "preservation_permutation_null": {
+          "null_mean": 0.049992329043784596,
+          "null_percentile_95": [
+            0.040323590981953976,
+            0.06369294664279948
+          ],
+          "p_value": 0.09,
+          "replicates": 199
+        },
+        "real_mean_absolute_correlation": 0.03480661758041733,
+        "real_strength_permutation_null": {
+          "null_mean": 0.03637781116196939,
+          "null_percentile_95": [
+            0.023136483814357324,
+            0.05963560791547638
+          ],
+          "p_value": 0.475,
+          "replicates": 199
+        },
+        "uses_compared_panels_own_measured_gaze": false,
+        "valid_compared_feature_axis_pairs": 1280,
+        "valid_reference_feature_axis_pairs": 1280,
+        "within_subject_feature_correlation_mae": 0.04229982780322173
+      },
+      "limitations": [
+        "Repeated development-panel metrics; no untouched-test evaluation or downstream accuracy.",
+        "Permutation p-values are descriptive, unadjusted across metrics/checkpoints; not selection thresholds.",
+        "Subject permutation assumes exchangeable identities; gaze permutation is within subject.",
+        "Bootstrap uses supplied conservative components when provided; grouping is not proof of biological identity.",
+        "Same-panel nearest-identity fraction is not held-out subject classification accuracy.",
+        "Bandpower/gaze association can reflect ocular contamination; no causal interpretation.",
+        "Welch resolution is 2 Hz; delta contains only the 2 Hz bin.",
+        "No arbitrary pairing of real and generated waveforms is scored."
+      ],
+      "permutation_seed": 20261112,
+      "sample_count": 500,
+      "spectral": {
+        "bandpower_floor": 2.4106924533843993e-12,
+        "bands": {
+          "alpha": {
+            "channel_mean_log_power_mae_db": 0.387717495858452,
+            "compared_mean_power": 4.793754426358035,
+            "frequency_bins_hz": [
+              8.0,
+              10.0,
+              12.0
+            ],
+            "real_mean_power": 7.511520208504187
+          },
+          "beta": {
+            "channel_mean_log_power_mae_db": 0.3716346188944118,
+            "compared_mean_power": 3.64544801367959,
+            "frequency_bins_hz": [
+              14.0,
+              16.0,
+              18.0,
+              20.0,
+              22.0,
+              24.0,
+              26.0,
+              28.0
+            ],
+            "real_mean_power": 3.9161110730819018
+          },
+          "delta": {
+            "channel_mean_log_power_mae_db": 0.3720014095529267,
+            "compared_mean_power": 5.102351575256151,
+            "frequency_bins_hz": [
+              2.0
+            ],
+            "real_mean_power": 6.253310213899144
+          },
+          "gamma": {
+            "channel_mean_log_power_mae_db": 0.2554688884226838,
+            "compared_mean_power": 1.3965399164483825,
+            "frequency_bins_hz": [
+              30.0,
+              32.0,
+              34.0,
+              36.0,
+              38.0,
+              40.0,
+              42.0,
+              44.0
+            ],
+            "real_mean_power": 1.6917623308915226
+          },
+          "theta": {
+            "channel_mean_log_power_mae_db": 0.7904987264039758,
+            "compared_mean_power": 5.413804112547077,
+            "frequency_bins_hz": [
+              4.0,
+              6.0
+            ],
+            "real_mean_power": 5.24330498655565
+          }
+        },
+        "mean_psd_log_rmse_db": 1.310623904823902,
+        "normalized_psd_shape_log_rmse_db": 1.0278233831739958,
+        "psd_floor": 1.2873118370771407e-13
+      },
+      "subject_cluster_bootstrap": {
+        "estimand": "macro-subject mean; paired cluster resampling with sum/count; reference scaling held fixed",
+        "independent_cluster_count": 18,
+        "macro_subject_amplitude_relative_error": {
+          "estimate": 0.12350448274883052,
+          "independent_cluster_count": 18,
+          "percentile_95": [
+            0.10709799113568728,
+            0.1443588918004579
+          ],
+          "subjects": 20
+        },
+        "macro_subject_log_bandpower_mae_db": {
+          "estimate": 1.3313664514023675,
+          "independent_cluster_count": 18,
+          "percentile_95": [
+            1.121619062360678,
+            1.6455150864532582
+          ],
+          "subjects": 20
+        },
+        "macro_subject_standardized_bandpower_rmse": {
+          "estimate": 0.31553454678393283,
+          "independent_cluster_count": 18,
+          "percentile_95": [
+            0.26756952669662554,
+            0.37415036441312327
+          ],
+          "subjects": 20
+        },
+        "replicates": 199,
+        "seed": 20261114,
+        "subject_count": 20,
+        "unit": "supplied identity component"
+      },
+      "subject_count": 20,
+      "subject_fingerprint": {
+        "identity_permutation_null": {
+          "null_mean": 0.7533881851335749,
+          "null_percentile_95": [
+            0.6297128345898301,
+            0.8291563208654515
+          ],
+          "p_value": 0.005,
+          "replicates": 199
+        },
+        "macro_standardized_rmse": 0.31553454678393283,
+        "mean_wrong_minus_correct_distance": 0.4686457257691881,
+        "real_feature_scale_floor_db": 0.05204812789011573,
+        "same_panel_strict_nearest_subject_fraction": 0.95
+      },
+      "subject_panel_counts": {
+        "0": 25,
+        "1": 25,
+        "10": 25,
+        "11": 25,
+        "12": 25,
+        "13": 25,
+        "14": 25,
+        "15": 25,
+        "16": 25,
+        "17": 25,
+        "18": 25,
+        "19": 25,
+        "2": 25,
+        "3": 25,
+        "4": 25,
+        "5": 25,
+        "6": 25,
+        "7": 25,
+        "8": 25,
+        "9": 25
+      }
+    },
+    "model": "g8_memory",
+    "sampler": "Euler",
+    "steps": 100
+  },
+  "report_sha256": "b6dacc220cf63e3c8f9d253d88981d63b444254c3157e131765146f6effe7b62"
+}

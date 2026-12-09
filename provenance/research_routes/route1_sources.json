@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-10-25",
+  "status": "implementation_drafted_static_review_only_not_executed",
+  "scope": "Route 1 models only; no training, data access, asset download, or test-set access",
+  "implementation": "src/eeg_gaze/research_route1_models.py",
+  "sources": [
+    {
+      "id": "eegvit_paper_v1",
+      "title": "ViT2EEG: Leveraging Hybrid Pretrained Vision Transformers for EEG Data",
+      "url": "https://arxiv.org/html/2308.00454v1",
+      "architecture_sections": ["3.1", "3.2.1", "3.2.2", "Tables 2 and 3"],
+      "training_section": "3.3",
+      "priority": "paper text takes precedence over conflicting author code"
+    },
+    {
+      "id": "eegvit_author_code",
+      "repository": "https://github.com/ruiqiRichard/EEGViT",
+      "commit": "03a4730f2fde195e3d1f68091b6a0f5be39a603d",
+      "local_root": "provenance/reference_sources/eegvit_03a4730",
+      "source_manifest": "provenance/reference_sources/eegvit_03a4730/sources.json",
+      "reviewed_files": [
+        {
+          "path": "models/EEGViT_pretrained.py",
+          "sha256_from_existing_manifest": "35200b265e98bf94aff581b2246e1182a94d83eff80297574b7205b77255d6d3"
+        },
+        {
+          "path": "models/EEGViT.py",
+          "sha256_from_existing_manifest": "f6dfd16e72026515b698f99ddcef53a59d4108f7050eae84ba473530f73ecd5f"
+        }
+      ],
+      "hashes_recomputed_in_this_review": false
+    },
+    {
+      "id": "tcnet_paper_v2",
+      "title": "Fusing Pretrained ViTs with TCNet for Enhanced EEG Regression",
+      "url": "https://arxiv.org/html/2404.15311v2",
+      "architecture_section": "3.2",
+      "training_section": "3.3"
+    },
+    {
+      "id": "tcnet_author_repository",
+      "url": "https://github.com/ModeEric/EEGViT-TCNet",
+      "file_url": "https://github.com/ModeEric/EEGViT-TCNet/blob/master/models/EEGVit_TCNet.py",
+      "verified": "repository and file listing only",
+      "source_content_retrieval": "repeated web cache misses; source implementation was not reviewed",
+      "pinned_commit": null,
+      "parity_status": "unresolved; current model is paper-derived, not verified author-code reproduction"
+    },
+    {
+      "id": "existing_spatial_filter_control",
+      "local_path": "src/eeg_gaze/part_b_models.py",
+      "class": "SpatialFilterCNN",
+      "source_paper": "https://arxiv.org/html/2303.06039v1",
+      "reuse": "unchanged existing model; wrapper converts its xy dict entry into a tensor"
+    },
+    {
+      "id": "pretrained_asset",
+      "model_id": "google/vit-base-patch16-224",
+      "url": "https://huggingface.co/google/vit-base-patch16-224",
+      "weights_present_or_loaded_in_this_review": false,
+      "policy": "explicit local directory only; local_files_only=True for config and model; safetensors required; no automatic download or pickle fallback",
+      "provenance_binding": "caller must bind audited asset file hashes; dimensional compatibility alone is not identity verification"
+    }
+  ],
+  "input_contract": {
+    "shape": ["batch", 128, 500],
+    "sample_rate_hz_expected": 500,
+    "window_seconds_expected": 1,
+    "strict_dimensions": true,
+    "channel_policy": "use the project's 128 retained channels in established order; never synthesize or restore a zero reference channel",
+    "preprocessing": "none inside models; externally registered preprocessing only",
+    "output": "unconstrained xy screen pixels; no target centering or px-to-mm conversion in model"
+  },
+  "registered_architecture_shapes": {
+    "eegvit_original": {
+      "temporal_conv": {"input_channels": 1, "output_channels": 256, "kernel": [1, 36], "stride": [1, 36], "padding": [0, 2], "bias": false},
+      "batchnorm": {"channels": 256, "eps": 0.00001, "momentum": 0.1, "affine": true},
+      "spatial_conv": {"input_channels": 256, "output_channels": 768, "kernel": [8, 1], "stride": [8, 1], "groups": 256, "bias": true},
+      "grid": [16, 14],
+      "patch_tokens": 224,
+      "cls_plus_patch_tokens": 225
+    },
+    "eegvit_compact_control": {
+      "frontend": "identical to eegvit_original",
+      "compression": "mean over the 16 spatial patch positions, independently per temporal position and feature",
+      "patch_tokens": 14,
+      "cls_plus_patch_tokens": 15,
+      "claim": "new controlled pooling experiment, not a paper model",
+      "parameter_difference": "only positional table has 210 fewer rows; convolution, encoder and head weights have identical shapes"
+    },
+    "tcnet": {
+      "widths": [64, 128, 256],
+      "kernel": 3,
+      "dropout": 0.75,
+      "weight_normalization": true,
+      "causal": true,
+      "dilations": [1, 2, 4],
+      "convolutions_per_residual_block": 2,
+      "temporal_bridge": {"input_channels": 1, "output_channels": 256, "kernel": [1, 36], "stride": [1, 36], "padding": [0, 2], "bias": false},
+      "bridge_activation": "BatchNorm2d then ReLU",
+      "spatial_bridge": {"input_channels": 256, "output_channels": 768, "kernel": [256, 1], "stride": [256, 1], "groups": 1, "bias": true},
+      "patch_projection": {"type": "Conv1d", "input_channels": 768, "output_channels": 768, "kernel": 1, "bias": true},
+      "patch_tokens": 14,
+      "cls_plus_patch_tokens": 15,
+      "code_parity": "unresolved"
+    },
+    "tcnet_no_tcn_control": {
+      "replacement": "single learned Conv1d(128, 256, kernel_size=1), no temporal mixing, no dropout",
+      "unchanged": "both bridge convolutions, pointwise projection, encoder and head",
+      "claim": "TCN-removal control with explicit dimensional adapter; not parameter matched"
+    },
+    "shared_transformer_and_head": {
+      "hidden_size": 768,
+      "layers": 12,
+      "heads": 12,
+      "mlp_size": 3072,
+      "activation": "gelu",
+      "qkv_bias": true,
+      "layernorm_eps": 1e-12,
+      "encoder_and_attention_dropout": 0.0,
+      "head": "Linear(768,1000), Dropout(0.1), Linear(1000,2)",
+      "positions": "new trainable normal(mean=0,std=0.02) table of N+1 rows in every variant; never interpolated or transferred",
+      "pretrained_transfer": ["encoder", "final_layernorm", "cls_token"],
+      "never_transfer": ["image_patch_projection", "image_positional_embedding", "ImageNet_classifier"],
+      "attention": "default torch scaled_dot_product_attention using the original HF Q/K/V parameters; eager HF computation can be explicitly requested",
+      "scratch_pretrained_control": "same module class and shape; same frontend/head/position random stream with paired external seed; only listed transferred weights differ"
+    }
+  },
+  "decisions_and_discrepancies": [
+    {
+      "issue": "128 versus 129 input channels",
+      "evidence": "ViT2EEG paper describes 128 x 500; author code config uses 129; TCNet paper describes 129",
+      "decision": "strict 128 x 500 project contract; no fabricated reference channel; TCNet first convolution adapts to 128",
+      "classification": "documented operational adaptation"
+    },
+    {
+      "issue": "pretrained versus scratch architecture differs in original EEGViT code",
+      "evidence": "scratch uses pooler plus 768-to-2 and encoder dropout 0.1; pretrained uses 768-to-1000-to-2 and Google's encoder defaults",
+      "decision": "same pretrained-style head and 0.0 encoder dropout for both initialization controls",
+      "classification": "controlled research comparison; not byte-for-byte reproduction of both author classes"
+    },
+    {
+      "issue": "positional embedding shape",
+      "evidence": "ViT2EEG Section 3.2.1 explicitly says to reinitialize positions; its text mentions 192 image patches although the actual Google checkpoint uses 14 x 14 = 196",
+      "decision": "always reinitialize positions for 225 or 15 total tokens; no implicit interpolation or silently loaded image positions",
+      "classification": "paper intent with explicit implementation; TCNet positional policy not fully specified in its paper"
+    },
+    {
+      "issue": "BatchNorm positional argument",
+      "evidence": "pinned author code uses BatchNorm2d(256, False), which sets eps to 0 rather than disabling affine",
+      "decision": "eps 1e-5, momentum 0.1, affine True in all route variants",
+      "classification": "explicit numerical stability choice where paper is silent"
+    },
+    {
+      "issue": "TCNet source unavailable and incomplete low-level paper specification",
+      "decision": "three two-convolution residual blocks, dilations 1/2/4, left causal padding, learned 1x1 width-changing skips, normal std 0.01 TCN convolution initialization; bridge stride/padding inherited from EEGViT; spatial bridge dense; Conv1d projection interpreted as 768-to-768 pointwise",
+      "classification": "declared implementation choices requiring later source verification; not experimentally validated"
+    },
+    {
+      "issue": "token-layout controls",
+      "decision": "EEGViT original/average-compressed are supported; TCNet original 224-token mode is rejected because changing its spatial kernel would confound capacity and token count",
+      "classification": "scope constraint"
+    },
+    {
+      "issue": "training schedule disagreement",
+      "evidence": "ViT2EEG text: 15 epochs, Adam 1e-4, scratch constant, pretrained factor 0.9 every 6 epochs; pinned runner uses StepLR gamma 0.1",
+      "decision": "model module does not choose optimizer or schedule; caller must keep paper-profile and extended controlled-profile results separate and follow text for paper profile",
+      "classification": "must be recorded in trainer protocol"
+    },
+    {
+      "issue": "TCNet evaluation protocol ambiguity",
+      "evidence": "Section 3.3 describes 70/30 train/validation, Section 4 discusses unseen subject test groups; exact subject list and selection pipeline are not reconstructed",
+      "decision": "do not claim paper split replication; use the project's frozen subject-disjoint development protocol and sealed test",
+      "classification": "unresolved external reproducibility detail"
+    },
+    {
+      "issue": "filter descriptions in papers",
+      "evidence": "both papers reverse the 0.5 Hz/40 Hz high-pass and low-pass terms in prose",
+      "decision": "do not execute that contradictory wording or filter again inside the model; retain audited dataset/preprocessing policy",
+      "classification": "paper typo requiring source-dataset interpretation"
+    }
+  ],
+  "dependencies": {
+    "existing_lock": "provenance/development_requirements_lock.txt",
+    "reviewed_transformers_version": "4.40.2",
+    "torch_in_existing_lock": "2.11.0+cu128",
+    "safetensors_in_existing_lock": "0.8.0",
+    "new_dependency_required": false,
+    "runtime_compatibility_tested": false
+  },
+  "pending_before_training": [
+    "User authorization for execution",
+    "Local trusted ViT safetensors/config availability and provenance hash binding",
+    "Authorized shape/gradient/paired-initialization and offline-loader checks",
+    "Authorized AMP/microbatch memory and timing check",
+    "TCNet author-code content retrieval and comparison if it becomes available",
+    "Protocol registration retaining subject groups and duplicate constraints, with no test opening"
+  ]
+}

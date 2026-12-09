@@ -1,0 +1,146 @@
+{
+  "checks": {
+    "all_registered_test_runs_complete": true,
+    "all_citations_resolve_in_bibliography": true,
+    "five_page_target": true,
+    "seven_page_absolute_maximum": true,
+    "no_unplanned_placeholders": true,
+    "author_names_in_pdf": true,
+    "a4_pages": true,
+    "main_table_32_three_seed_aggregates": true,
+    "main_table_matches_audited_rounding": true,
+    "no_undefined_references": true,
+    "no_overfull_boxes": true,
+    "word_contains_every_first_page_content_block": true,
+    "pdf_first_page_contains_matching_content": true,
+    "word_companion_renders_to_one_page": true,
+    "all_twenty_references_used": true,
+    "acknowledgment_present": true,
+    "apostrophe_typo_fixed": true,
+    "all_pdf_fonts_embedded": true,
+    "no_type3_fonts": true
+  },
+  "pdf_pages": 5,
+  "cited_reference_count": 20,
+  "cited_keys": [
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "R10",
+    "R11",
+    "R12",
+    "R13",
+    "R14",
+    "R15",
+    "R16",
+    "R17",
+    "R18",
+    "R19",
+    "R20"
+  ],
+  "hashes": {
+    "main.tex": "913128c68841e238f00226a35ad74f3be685c06219fbda67de3abe9693e2e2d7",
+    "references.bib": "cd970c24cf32f1b8d49659457905f4f89ed1045356aaf1e1669c0d42cefe7b98",
+    "ICEE2027_Manuscript.pdf": "6c906963708558735929096ab8e97953b22863f1317ae61b110bea93f32da2a9",
+    "ICEE2027_First_Page.docx": "c9a68d0f8c8ff6473bfd42a0ebd82336c9e5e023601cd3fadc5f0380c0e956e5",
+    "figures\\architecture.pdf": "6fb0de27883cba5566afdb1874107203d696b21095c7fb95ce76da6f9c774d65",
+    "figures\\data_efficiency.pdf": "81348779c81fbe2c16ddcecd968f1c5d94ecb8cc9183dfa53ebbfc43d6e4d550"
+  },
+  "fonts": {
+    "/QSIAIQ+NimbusRomNo9L-Regu": {
+      "type": "/Type1",
+      "embedded": true
+    },
+    "/GKAPAD+CMSY8": {
+      "type": "/Type1",
+      "embedded": true
+    },
+    "/PJCEBU+CMSY7": {
+      "type": "/Type1",
+      "embedded": true
+    },
+    "/LREKMX+NimbusRomNo9L-MediItal": {
+      "type": "/Type1",
+      "embedded": true
+    },
+    "/MVRZQF+NimbusRomNo9L-Medi": {
+      "type": "/Type1",
+      "embedded": true
+    },
+    "/PSPJBC+NimbusRomNo9L-ReguItal": {
+      "type": "/Type1",
+      "embedded": true
+    },
+    "/ODXSKD+CMMI10": {
+      "type": "/Type1",
+      "embedded": true
+    },
+    "/ELDBOP+CMR10": {
+      "type": "/Type1",
+      "embedded": true
+    },
+    "/XNNTXE+CMSY10": {
+      "type": "/Type1",
+      "embedded": true
+    },
+    "/QZNCMK+CMMI7": {
+      "type": "/Type1",
+      "embedded": true
+    },
+    "/CLFKSB+CMR7": {
+      "type": "/Type1",
+      "embedded": true
+    },
+    "/RAZVEJ+MSBM10": {
+      "type": "/Type1",
+      "embedded": true
+    },
+    "/HREJVN+CMEX10": {
+      "type": "/Type1",
+      "embedded": true
+    },
+    "/GCWXDV+DejaVuSans-Oblique": {
+      "type": "/Type0",
+      "embedded": true
+    },
+    "/BMQQDV+DejaVuSans": {
+      "type": "/Type0",
+      "embedded": true
+    },
+    "/EUPODS+STIXNonUnicode-Italic": {
+      "type": "/Type0",
+      "embedded": true
+    },
+    "/CFEKEO+ArialMT": {
+      "type": "/Type0",
+      "embedded": true
+    },
+    "/CFEKEO+Arial-BoldMT": {
+      "type": "/Type0",
+      "embedded": true
+    },
+    "/NFNMIT+CMR8": {
+      "type": "/Type1",
+      "embedded": true
+    },
+    "/TFFCKA+CMMI8": {
+      "type": "/Type1",
+      "embedded": true
+    },
+    "/BYJABP+TimesNewRomanPSMT": {
+      "type": "/Type0",
+      "embedded": true
+    },
+    "/PJZRLC+CMR6": {
+      "type": "/Type1",
+      "embedded": true
+    }
+  },
+  "release_statement": "Public code and experiment-artifact release upon publication; no visible URL placeholder."
+}

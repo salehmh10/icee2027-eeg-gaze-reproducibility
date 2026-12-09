@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "protocol_id": "c_g8_memory_epoch032_append_historical_ratios_v1",
+  "parent_output": "artifacts/c_g8_predictor_utility_v1",
+  "output_root": "artifacts/c_g8_ratio_utility_v1",
+  "new_ratio_jobs": 12,
+  "combined_jobs": 16,
+  "seed": 11,
+  "predictors": [
+    "pyramidal_cnn",
+    "sf_raw",
+    "tcnet_no_tcn",
+    "population_readout"
+  ],
+  "arms_in_order": [
+    "mixed_r10_g8_memory_epoch032",
+    "mixed_r20_g8_memory_epoch032",
+    "mixed_r30_g8_memory_epoch032"
+  ],
+  "samples_per_arm": 13793,
+  "validation_samples": 3009,
+  "work_seconds": 3600,
+  "rest_seconds": 600,
+  "test_evaluation": false,
+  "calibration": false,
+  "parent_code_sha256": {
+    "configs/c_g8_predictor_utility_v1.json": "867573f31f5f7e30de3a23006f6657a92e30a38aa02ecd03da30c8a12a700ac8",
+    "scripts/c_40_train_g8_predictors.py": "86ca19c5b53b467400796bf5bccde49b3ca8a3a1d06904d92c24898b211aac22",
+    "src/eeg_gaze/c_g8_predictor_utility.py": "52a9c4b50546a9f543bb545bb768218565bbb3663600d4c0e021efb9b82bf96a",
+    "src/eeg_gaze/c_g8_utility_data.py": "a38b03bf12054ebd0b963c50b7815f49571dccb260f988f189a09de7272367ae",
+    "src/eeg_gaze/c_g8_utility_training.py": "2cf3de51396d4e6b2eafe28022bcdb8ca152f36aab1d6571cf4524548e224b3f"
+  },
+  "selection_policy": "Reuse the exact historical nested subject/nominal-cell row selections. Original outer TRAIN real rows; measured continuous gaze labels. Total13793 per mixture.",
+  "preprocessing_policy": "Original units; population RMS and gaze anchors fitted on this mixture TRAIN only. All other settings match G6.",
+  "stopping_policy": "Unchanged G6: max500, patience10, SF minimum30; pyramidal reports last and other three best.",
+  "queue_policy": "Finish/resume the four unchanged pure-synthetic G8 jobs; append twelve mixture jobs in separate output. Never retrain a verified completed job. Shared hourly cooling and parent output lock.",
+  "references_policy": "Reuse four full-real baselines, twelve matched real-only controls, and sixteen G6 synthetic/mixture references; no reference retraining."
+}

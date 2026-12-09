@@ -1,0 +1,27 @@
+/.build/
+/.venv*/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.mat
+*.log
+*.aux
+*.blg
+*.out
+*.synctex.gz
+.env
+.env.*
+/data/
+/private/
+
+# Standalone conference template is an external build input.
+/paper/**/template/*.docx

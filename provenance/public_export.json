@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "base_private_commit": "13dd9d932ca73d56a64a5d29618d1bf8c6cfb4c3",
+  "public_repository": "https://github.com/salehmh10/icee2027-eeg-gaze-reproducibility",
+  "history_policy": "Fresh public history; complete pre-release history retained in a private archive and local Git bundle. No source files are transformed.",
+  "excluded_from_public_payload_and_history": [
+    {
+      "path": "paper/icee2027_manuscript_v5/template/english_a4_transitional.docx",
+      "sha256": "cdbc9750e1fcdcc490055e04751a00123b04702ab35803efdc7055cd83a0fcd7",
+      "bytes": 35285,
+      "reason": "Standalone conference instructional Word template; public redistribution terms not established."
+    }
+  ],
+  "retained_metadata_review": "Historical D:/F: archive paths, published pseudonymous test identifiers and document authors/editors reviewed. No credential matches in all 823 pre-release blobs. No additional mass redaction applied.",
+  "public_content_authorization": "User authorized public distribution after bank-condition verification; MIT remains scoped to own code and package documentation.",
+  "research_executed": false,
+  "manuscript_refresh": {
+    "reason": "Concurrent completed and verified v5 bibliography correction for reference17; scientific text/results unchanged",
+    "delivery_verification_checks_pass": true,
+    "files": [
+      {
+        "path": "paper/icee2027_manuscript_v5/DELIVERY_MANIFEST.json",
+        "previous_package_sha256": "97c3f76a6373a70828cac1a6f1589a3d1eb37a6c03ac0342af3d8e1311f23c7d",
+        "approved_source_sha256": "69290a029a91c77e37fd4a592cdad90c7fde4a1d7f9d563d8eafa1b2023a7c57"
+      },
+      {
+        "path": "paper/icee2027_manuscript_v5/ICEE2027_Manuscript.pdf",
+        "previous_package_sha256": "098e8163b720c72099c91ed642f3328ca784ed6213a2d7688af1b0e46de6fa9e",
+        "approved_source_sha256": "6c906963708558735929096ab8e97953b22863f1317ae61b110bea93f32da2a9"
+      },
+      {
+        "path": "paper/icee2027_manuscript_v5/README_SOURCE.txt",
+        "previous_package_sha256": "5b1a31787302ad6b1b81e13cb4ca79b720790d7ef7b75ac91ffa6fd5e2b9c680",
+        "approved_source_sha256": "fd6cd697914ae26e9bd9dfa84333a32d3bd7e3eec734a40d7a117771300a6dd6"
+      },
+      {
+        "path": "paper/icee2027_manuscript_v5/VERIFICATION.json",
+        "previous_package_sha256": "bb02a96cdc7ef11bced7d7e21188ff8781f03c8c1dc60eec69d1ce1316fe715c",
+        "approved_source_sha256": "bd2b889e35951f10d031ec0ebf99f27d0c20a9c62449dfe2966e754e3a7af652"
+      },
+      {
+        "path": "paper/icee2027_manuscript_v5/build/main.bbl",
+        "previous_package_sha256": "2945e97f140dea3e238ab6473d32ef87ab88d995c8f4f793ee360adf160147d3",
+        "approved_source_sha256": "e934dd08ee14da75bbb3cdaad269480bf8173c2fdcb8d97ae97d2b4f548bce42"
+      },
+      {
+        "path": "paper/icee2027_manuscript_v5/references.bib",
+        "previous_package_sha256": "f436ff180c76fc89254811bd79db16ca4ec0f9cd509f93f5e5a47c7e9d9ae113",
+        "approved_source_sha256": "cd970c24cf32f1b8d49659457905f4f89ed1045356aaf1e1669c0d42cefe7b98"
+      },
+      {
+        "path": "paper/icee2027_manuscript_v5/review/source_package_check.json",
+        "previous_package_sha256": "df1a69aca51641db141847f3019eea83c7fd953c5544f9ff805fe7300e5671c8",
+        "approved_source_sha256": "b99e97d1ee827c61f6d3aaafd7abaacc3143d445cffac441b088062ee47fa2d5"
+      },
+      {
+        "path": "paper/icee2027_manuscript_v5/review/reference17_check.json",
+        "previous_package_sha256": null,
+        "approved_source_sha256": "8303a6991dbceb357e5a03f3d4176ff56a238b5c6db82117f97bd1e4681dab30"
+      }
+    ]
+  },
+  "bank_condition_audit": "provenance/bank_conditions_audit.json",
+  "bank_audit_checks": 56,
+  "private_history_bundle_sha256": "d2796b66fc174dee75bd8d4090fc772150e99fe050b6946807ce0baa783e1fc4",
+  "public_commit_contact_policy": "GitHub verified account id198814091 + salehmh10 noreply address; manuscript author contacts retained unchanged"
+}

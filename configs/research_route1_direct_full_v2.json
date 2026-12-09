@@ -1,0 +1,35 @@
+{
+  "schema_version": 2,
+  "route": "route1",
+  "protocol_id": "route1_direct_full_top_two_screen_v2_20261027",
+  "decision_date": "2026-10-27",
+  "decision_origin": "Explicit user decision after inspecting all six screen models; this amends the earlier mandatory-EEGViT/group-CV plan.",
+  "scope": "Full-development comparison of the two lowest mean best-checkpoint screen-MSE models. Observed development ranking, not proof of final-test superiority.",
+  "preprocessing": "raw",
+  "asset_dir": "assets/research_routes/vit_base_patch16_224",
+  "asset_repository": "google/vit-base-patch16-224",
+  "network_access": "Offline only; reuse the verified Route1 assets. No downloads or installation.",
+  "profiles": {
+    "full": {"seeds": [11, 22, 33, 44, 55], "max_epochs": 500, "patience": 10, "split": "original_development"}
+  },
+  "training": {"optimizer": "AdamW", "learning_rate": 0.0001, "weight_decay": 0.0005, "gradient_clip_norm": 5.0, "effective_batch_size": 64, "micro_batch_size": 8, "amp": true, "amp_dtype": "float16", "amp_init_scale": 128.0, "cpu_threads": 4, "num_workers": 0},
+  "experiments": {
+    "tcnet_pretrained": {"family": "eegvit_tcnet", "pretrained": true, "temporal_frontend": true, "token_layout": "compressed"},
+    "tcnet_no_tcn": {"family": "eegvit_tcnet", "pretrained": true, "temporal_frontend": false, "token_layout": "compressed"}
+  },
+  "selection": {
+    "selected_experiments": ["tcnet_pretrained", "tcnet_no_tcn"],
+    "metric": "mean_best_validation_mse_px2",
+    "required_screen_models": ["sf_control", "eegvit_pretrained", "tcnet_pretrained", "eegvit_scratch", "eegvit_compact", "tcnet_no_tcn"],
+    "source_seeds": [11, 22],
+    "require_top_two_by_mse": true,
+    "cv_status": "skipped_by_explicit_user_decision",
+    "mandatory_eegvit_reference": false,
+    "interpretation": "Both selected models had the lowest observed mean MSE/RMSE and MEE among the six screen candidates; two seeds and one inner holdout do not establish population superiority."
+  },
+  "initialization": "Each model/seed starts independently from the registered pretrained asset and its seeded new layers. Never continue a screen or CV checkpoint; resume only the same v2 full run.",
+  "reporting": {"checkpoint": "best_validation_mse", "primary_metric": "coordinate_rmse_mm", "secondary_metrics": ["mean_euclidean_mm", "radial_rmse_mm"], "pooled_and_macro_subject": true, "sd_ddof": 0, "no_test": true},
+  "cooling_seconds": 300,
+  "cooling_policy": "At least 300 seconds between training attempts, including model boundaries. Persist the remaining cooldown across clean restarts; after an unclean exit wait a fresh 300 seconds. No simultaneous GPU runs.",
+  "implementation_status": "Prepared and statically reviewed; full training and runtime validation have not been executed by the assistant."
+}

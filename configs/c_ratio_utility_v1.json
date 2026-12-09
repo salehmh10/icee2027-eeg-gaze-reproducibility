@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "protocol_id": "c_fixed_size_ratios_with_matched_real_controls_v1",
+  "seed": 11,
+  "selection_seed": 20261130,
+  "samples_per_bank": 13793,
+  "predictors": ["pyramidal_cnn", "sf_raw", "tcnet_no_tcn", "population_readout"],
+  "real_budget_percent": [10, 20, 30],
+  "real_counts": [1379, 2759, 4138],
+  "synthetic_counts": [12414, 11034, 9655],
+  "mixed_jobs": 48,
+  "real_control_jobs": 12,
+  "new_jobs": 60,
+  "validation_samples": 3009,
+  "test_evaluation": false,
+  "calibration": false,
+  "output_root": "artifacts/c_ratio_utility_v1",
+  "work_seconds": 3600,
+  "rest_seconds": 600,
+  "checkpoint_policy": {"pyramidal_cnn": "last", "sf_raw": "best", "tcnet_no_tcn": "best", "population_readout": "best"},
+  "minimum_epochs": {"pyramidal_cnn": 0, "sf_raw": 30, "tcnet_no_tcn": 0, "population_readout": 0},
+  "completed_sources": [
+    {
+      "root": "artifacts/c_predictor_utility_sf_min30_v1",
+      "predictors": ["pyramidal_cnn", "sf_raw", "tcnet_no_tcn"],
+      "summary_sha256": "0dffdf548acce792b524aa2722c8d4477b388643457b3c20acc898b736145c68",
+      "manifest_sha256": "fd8733917de0c848854d7e940acc28ab2d4260d9b6893e352e6673d041efe340"
+    },
+    {
+      "root": "artifacts/c_population_utility_v1",
+      "predictors": ["population_readout"],
+      "summary_sha256": "c3e6102c831cd7556e1cb293fcda6994e6a2c23e1e49dfb256c774833437fb0a",
+      "manifest_sha256": "b8842fda4a0c6f73cb61add67a06fe6a5f3060dafcc8a36e17d22610a40dcd2c"
+    }
+  ],
+  "selection_policy": "Nested, seeded proportional subject-by-nominal-gaze selection with spread over source order; same real rows for the matched control and all four generators; same synthetic condition rows across banks. Actual continuous XY targets remain unchanged.",
+  "preprocessing_policy": "Raw archive units for Pyramidal/SF/TC. Population RMS and anchors are fitted on each current training arm only, matching its historical pipeline.",
+  "stopping_policy": "Maximum500 epochs, patience10. SF minimum30 for all15 new arms; stale epochs count from epoch1. Other predictors minimum0. Fresh EEG model initialization for every run.",
+  "reference_policy": "Reuse four full-real and sixteen pure-synthetic validation results; no repeat training or new generation. Outer validation and test splits remain frozen. Test is not evaluated by this training queue.",
+  "interpretation": "Real fractions describe direct predictor training data. Existing generator weights already saw9656 real training samples. Real-only controls have fewer updates per epoch than the13793-row mixtures.",
+  "estimated_active_hours": [13, 19],
+  "estimated_hours_with_cooling": [15, 22]
+}

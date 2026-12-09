@@ -1,0 +1,9 @@
+{
+  "input_files_byte_identical": true,
+  "pages": 5,
+  "all_page_text_matches_delivery": true,
+  "no_overfull_boxes": true,
+  "no_undefined_references": true,
+  "zip_sha256": "8410110ac6923e34982e20ad07b630506bb726b543b0bb1e9c36742ff6afdb6d",
+  "extracted_build": "build/source_package_reference17"
+}

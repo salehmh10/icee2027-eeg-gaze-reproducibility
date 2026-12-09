@@ -1,0 +1,47 @@
+{
+  "algorithm": "c_inner_train_global_channel_population_moments_float64_v1",
+  "archive_path": "D:\\SHARIF\\PROJECT\\EEGEYENET DATA\\Position_task_with_dots_synchronised_min.npz",
+  "archive_sha256": "d7cba573c392b1824003faca73bfb4ef09b460f3e5bc44e2ca75c9d9e2526dbd",
+  "code_sha256": {
+    "scripts/data/c_01_fit_generator_normalization.py": "99602120738301a65658a52ff2ef32085f2083068935d5018bb33fd0d64ebf1b",
+    "src/eeg_gaze/c_generator_data.py": "0a5807fad05570a9e654bb17bc15b6385b808c274a0f53c73718c848e300ad2f",
+    "src/eeg_gaze/data/io.py": "ba10cde9256f4edb243e1d84c31053f1ef0e3a8ddbfc0bcc2e7e9e30be276470",
+    "src/eeg_gaze/development_data.py": "3f8c02990256d33dd51b7e52d6ca67afa8439e6a97f09218e2115cec7149bdb9"
+  },
+  "created_at_utc": "2026-11-03T23:05:39.490068+00:00",
+  "input_sha256": {
+    "artifacts/a0_20261022/deduplication_certificate.json": "6c38740a9bae7a875fe76630377c70643292095de03aad81aba35d7a965f2f3c",
+    "artifacts/a0_20261022/overlap_summary.json": "60ece23c2f362cd02337e7de3a188b2f7399f621f86edef9596d698feff993aa",
+    "artifacts/a0_20261022/overlap_window_edges.npz": "771464def9ae7981573078d02e6c27ad59bd68e74ea3256d681de7a29db7b88a",
+    "artifacts/a0_20261022/sample_source_mapping.json": "4b6307805f0c931e2e353bbae0e20625d03259bfcf5e90b4aae2e212d6b57b7f",
+    "artifacts/a0_20261022/source_identity_evidence.json": "231fabcf718ce279d0fc26c5463f751ad17da7e2a22672fa74570a19f0bc9a0c",
+    "artifacts/a0_20261022/source_records.json": "851976890a3cb981e2952b8fc82d63d4fffc344294269e9f0404fe5efd9b13b1",
+    "artifacts/a0_20261022/split_indices.npz": "75e72eeb2e9ed6b64b132081cd509fa7f85a959bce73f7f3f44078bb50449922",
+    "artifacts/a0_20261022/split_manifest.json": "870b8ce2764866c6e67a792fe977bb630247270ec3ece2d250b6530b42161f9f",
+    "artifacts/a0_20261022/validation.json": "4a0952999a0ea0b699b7f8b2af352f6125e45016aee5df432e170682110b5510",
+    "artifacts/c_generator_split_v1/assignments.csv": "5f00fd9dbae525114a9a2cf7c0e6373600225a1a00baf594e63f4fb1c951b58b",
+    "artifacts/c_generator_split_v1/build_manifest.json": "3e1185a357176b9675a1bb1e3624576c7c117dcdca81d5b31c6ab6bfd0f22ea0",
+    "artifacts/c_generator_split_v1/coverage.json": "f0ade6d934d0c563c863b0712bb540857ff20b8bbcc5c683532c98f41a5ce7a2",
+    "artifacts/c_generator_split_v1/indices.npz": "a263a4df9bffc19a4a9fd68f6d5700fefa9d5f8b2ef931bb915ca79685e548a4",
+    "artifacts/c_generator_split_v1/summary.json": "06ccdb2026d363504e5ac4f57b085e394b7eda395e722edf112d1197b08f2c4a",
+    "artifacts/c_generator_split_v1/validation.json": "34234534087446830d80488e6906a0f9741bc4a258f21c351dbce4254da7c159",
+    "scripts/data/c_00a_build_generator_split.py": "267fe06cd2d6e89a34399a288c383536fbda95b0179a9743f74023e97a0ffd41",
+    "scripts/data/c_00b_validate_generator_split.py": "80e5d4e8b45ada42d3f66228ec082fc855636f8b2ea05e0ea823e9db66e6b086",
+    "src/eeg_gaze/data/clean_split.py": "853201a769e9e5d0027b63c07a3f56c84b3a801287fb353efb276a9101d5b717",
+    "src/eeg_gaze/data/deduplicate.py": "c370f523d522e3376102e4dd172016bf153b3f245e351ea907f9a4166161a2f0",
+    "src/eeg_gaze/data/split_validation.py": "f93dbf3a9ad57fd4c0c5e2bbc93c416d6e02e51fdd031dd0dfc04b68328b2884",
+    "src/eeg_gaze/research_bplus_sampling.py": "1aa2ae9d1285606ed1258893b65eddd648824fe7924a338de01f7f3a8bb6666f"
+  },
+  "output_sha256": {
+    "normalization.json": "171f2e12ea36d14eb0f759794165a19a9d61b20dd0d3d8f5b67809cb3836e105"
+  },
+  "schema_version": 1,
+  "signal_passes": 1,
+  "software": {
+    "numpy": "2.5.2",
+    "python": "3.12.3 (tags/v3.12.3:f6650f9, Apr  9 2024, 14:05:25) [MSC v.1938 64 bit (AMD64)]"
+  },
+  "source_hash_scope": "Full archive bytes for identity only; only inner TRAIN signal/label rows decoded",
+  "status": "complete",
+  "training_steps": 0
+}

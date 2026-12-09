@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "protocol_id": "c_three_g5_banks_four_predictors_ratios_only_v1",
+  "seed": 11,
+  "pool": "none",
+  "training_families": ["mixed_r10", "mixed_r20", "mixed_r30"],
+  "new_jobs": 36,
+  "samples_per_bank": 13793,
+  "validation_samples": 3009,
+  "work_seconds": 3600,
+  "rest_seconds": 600,
+  "test_evaluation": false,
+  "output_root": "artifacts/c_g5_predictor_utility_v1",
+  "reference_sources": [
+    {"root": "artifacts/c_predictor_utility_sf_min30_v1", "summary_sha256": "0dffdf548acce792b524aa2722c8d4477b388643457b3c20acc898b736145c68", "manifest_sha256": "fd8733917de0c848854d7e940acc28ab2d4260d9b6893e352e6673d041efe340"},
+    {"root": "artifacts/c_population_utility_v1", "summary_sha256": "c3e6102c831cd7556e1cb293fcda6994e6a2c23e1e49dfb256c774833437fb0a", "manifest_sha256": "b8842fda4a0c6f73cb61add67a06fe6a5f3060dafcc8a36e17d22610a40dcd2c"},
+    {"root": "artifacts/c_ratio_utility_v1", "summary_sha256": "b977f33063fea7380a70e659fc896039a06e14824958e2a84d498e5370448118", "manifest_sha256": "0d30ebc8cbcebd22bcb2172c8479e7ab517058d6a5dcd7987250d7b13c1ff2e9"}
+  ],
+  "selection_policy": "Train only10/90,20/80,30/70 real/synthetic mixtures. Reuse exact historical nested ratio selections, actual continuous gaze, original outer TRAIN only. Same rows across all G5 banks and predictors. No pooled, pure-synthetic, full-real augmentation or half-bank training arms.",
+  "preprocessing_policy": "Original archive units and 128 channels; raw for Pyramidal/SF/TC. Population uses the same current-arm TRAIN-only RMS/anchor fit as before. No additional inverse normalization or per-window standardization.",
+  "stopping_policy": "500 maximum, patience10 strict validation MSE; SF minimum30, stale counted from epoch1; other models retain minimum0. CNN reports last epoch and other predictors report best, matching completed references.",
+  "scope": "Exactly36 fresh jobs: three G5 checkpoints x three real/synthetic ratios x four predictors. Fresh EEG model weights per job; same verified image initialization for TC. Reuse the60 completed ratio/control results and four full-real references. Evaluate only frozen real outer VALIDATION; no TEST or calibration."
+}

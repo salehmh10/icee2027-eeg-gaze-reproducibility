@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "panel_count": 500,
+  "panel_seed": 20261109,
+  "reference_seed": 20261110,
+  "sampling_seed": 20261111,
+  "statistics_seed": 20261112,
+  "sampling_steps": 100,
+  "batch_size": 4,
+  "feature_batch_size": 32,
+  "cpu_threads": 4,
+  "permutations": 199,
+  "bootstrap": 199,
+  "precision": "float32",
+  "sampler": "ddim_velocity_eta0_no_clipping",
+  "rest_seconds": 0,
+  "training_steps": 0,
+  "candidates": [
+    {"model": "g1", "epoch": 80, "file": "milestone_epoch_080.pt"},
+    {"model": "g1", "epoch": 90, "file": "milestone_epoch_090.pt"},
+    {"model": "g1", "epoch": 100, "file": "milestone_epoch_100.pt"},
+    {"model": "g2", "epoch": 60, "file": "milestone_epoch_060.pt"},
+    {"model": "g2", "epoch": 99, "file": "best_denoising.pt"},
+    {"model": "g2", "epoch": 100, "file": "milestone_epoch_100.pt"},
+    {"model": "g3", "epoch": 40, "file": "milestone_epoch_040.pt"},
+    {"model": "g3", "epoch": 50, "file": "milestone_epoch_050.pt"},
+    {"model": "g3", "epoch": 53, "file": "best_denoising.pt"},
+    {"model": "g3", "epoch": 60, "file": "milestone_epoch_060.pt"}
+  ],
+  "purpose": "Expanded inner-validation comparison; no automatic winner, predictor training or test evaluation",
+  "candidate_rationale": {
+    "g1": "80 preserves the strongest observed gaze diagnostic; 90 and 100 compare late improvements.",
+    "g2": "60 preserves the strongest observed gaze diagnostic; 99 leads several absolute fidelity measures and denoising; 100 leads spectral shape.",
+    "g3": "40 leads amplitude/gaze/absolute spectrum; 50 leads channel correlation; 53 leads spectral shape and denoising; 60 leads identity/balanced fidelity."
+  }
+}

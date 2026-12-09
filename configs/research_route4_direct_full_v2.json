@@ -1,0 +1,62 @@
+{
+  "schema_version": 2,
+  "route": "route4",
+  "protocol_id": "research_route4_direct_full_v2_20261028",
+  "decision_date": "2026-10-28",
+  "decision_origin": "Explicit user decision before Route4 results: retain all six models and two screening seeds, skip grouped CV, and directly repeat the matched concat reference and the strongest other screening model with five full-development seeds.",
+  "scope": "Experimental full-EEG multiscale temporal models with amplitude/proxy controls and conditional interaction. Development evidence only; no established SOTA or physiological source/gain-field claim.",
+  "output_root": "artifacts/research_route4_direct_full_v2",
+  "requires_completed_route": "route1",
+  "requires_completed_protocol": "route1_direct_full_top_two_screen_v2_20261027",
+  "requires_completed_summary": "artifacts/research_route1_direct_full_v2/summary.json",
+  "preprocessing": "train_rms",
+  "preprocessing_policy": "Uncentered per-channel scale fitted on at most 512 balanced training windows; retain temporal mean, all channels and 500 Hz. No per-subject calibration.",
+  "pretrained_assets": "None. All Route4 models use fresh seeded initialization; no asset download or transferred Route1 checkpoint.",
+  "network_access": "Offline only. No downloads, installation, or pretrained assets.",
+  "profiles": {
+    "screen": {"seeds": [11, 22], "max_epochs": 150, "patience": 10, "split": "inner"},
+    "full": {"seeds": [11, 22, 33, 44, 55], "max_epochs": 500, "patience": 10, "split": "original_development"}
+  },
+  "training": {"optimizer": "AdamW", "learning_rate": 0.0001, "weight_decay": 0.0005, "gradient_clip_norm": 5.0, "effective_batch_size": 64, "micro_batch_size": 8, "amp": true, "amp_dtype": "float16", "amp_init_scale": 128.0, "cpu_threads": 4, "num_workers": 0},
+  "model_defaults": {"width": 64, "embedding_dim": 128, "dropout": 0.1, "kernels": [31, 15, 7]},
+  "experiments": {
+    "temporal_backbone": {"variant": "backbone", "stage": 2},
+    "amplitude_bypass": {"variant": "amplitude", "stage": 3},
+    "concat_control": {"variant": "concat", "stage": 3},
+    "offset_control": {"variant": "offset", "stage": 4},
+    "conditional_gain": {"variant": "gain", "stage": 4},
+    "population_readout": {"variant": "population", "stage": 4}
+  },
+  "preflight": {
+    "data": "synthetic_only",
+    "experiments": ["temporal_backbone", "amplitude_bypass", "concat_control", "offset_control", "conditional_gain", "population_readout"],
+    "updates_per_experiment": 4,
+    "record_actual_parameter_counts": true,
+    "matched_experiments": ["concat_control", "offset_control", "conditional_gain"],
+    "require_equal_matched_parameter_counts": true,
+    "require_equal_matched_initial_function": true,
+    "require_finite_loss_gradients_parameters": true,
+    "no_eeg_or_gaze_archive_access": true
+  },
+  "selection": {
+    "mandatory_reference": "concat_control",
+    "candidate_experiments": ["temporal_backbone", "amplitude_bypass", "offset_control", "conditional_gain", "population_readout"],
+    "required_screen_models": ["temporal_backbone", "amplitude_bypass", "concat_control", "offset_control", "conditional_gain", "population_readout"],
+    "source_seeds": [11, 22],
+    "metric": "mean_best_validation_mse_px2",
+    "finalist_count": 2,
+    "tie_breaker": "experiment_id",
+    "execution_order": "lower_mean_screen_best_mse_first_then_id",
+    "selection_timing": "before_route4_screen_results",
+    "cv_status": "skipped_by_explicit_user_decision",
+    "interpretation": "Freeze the mandatory concat control and the lowest mean best-checkpoint screening MSE among all five other registered models. If concat is the overall winner, the other finalist is the next-ranked model. Run the lower-MSE finalist first, with experiment ID breaking exact ties. Two screening seeds describe development ranking, not population superiority or a biological mechanism."
+  },
+  "population_head": {"grid_shape": [5, 5], "anchor_source": "Per-axis quantiles of current FIT measured gaze only", "quantiles": [0.05, 0.275, 0.5, 0.725, 0.95], "continuous_residual": true, "interpretation": "Learned spatial basis readout, not 25 stimulus classes and not calibrated uncertainty."},
+  "diagnostics": {"features": ["temporal_mean", "mean_std_rms", "low_frequency_band_means"], "ridge_alpha": 100.0, "alpha_tuned": false, "partition": "inner", "causal_claim": "None: predictive signal summaries do not identify ocular or cortical sources."},
+  "cv_policy": "Grouped CV is skipped by explicit user decision. No CV profiles, runs, scores or winner are produced; the two finalists are frozen from complete inner-screen evidence before full development.",
+  "initialization": "Every new experiment/profile/seed starts independently with fresh seeded model, optimizer and RNG state. Full development never continues a screening checkpoint; resume is permitted only for the same v2 run. Refit preprocessing and any anchors using that run's permitted fit partition only.",
+  "reporting": {"checkpoint": "best_validation_mse", "primary_metric": "coordinate_rmse_mm", "secondary_metrics": ["mean_euclidean_mm", "radial_rmse_mm"], "pooled_and_macro_subject": true, "sd_ddof": 0, "no_test": true},
+  "cooling_seconds": 480,
+  "cooling_policy": "At least 480 seconds between training attempts globally, including seed and model boundaries and the transition from screen to full. After the combined synthetic preflight and Ridge diagnostic setup, wait one additional 480-second cooldown before the first screen training run. For an uninterrupted fresh queue, the 21 rests between 22 main training runs total 168 minutes; the additional setup cooldown makes 176 minutes. Persist remaining cooldown across clean restarts; after an unclean exit wait a fresh 480 seconds. No simultaneous GPU runs.",
+  "implementation_status": "Prepared for static review. No Route4 preflight, diagnostic fit, training, inference or runtime validation has been executed by the assistant."
+}

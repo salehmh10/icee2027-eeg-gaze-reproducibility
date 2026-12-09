@@ -1,0 +1,16 @@
+{
+  "count": 9656,
+  "created_at_utc": "2026-11-13T01:00:47.812680+00:00",
+  "feature_version": "g6_fixed_statistics_and_all_channel_correlations_v1",
+  "notes": [
+    "Five equally weighted feature families; scale floor 0.05.",
+    "Signed means, RMS, log band power, ten spatial covariance modes and all channel correlations.",
+    "Scales standardize features only; EEG and gaze normalization remain unchanged."
+  ],
+  "optimizer_updates": 0,
+  "role": "inner_train",
+  "sha256": "bda801d51031628374e519ebdfd4095252f463866318e179a1b693aa755a2e6d",
+  "signature": "24f16cf7fa60276efbf764aa98211e013b349235cd4c6e525304d569466d2bc4",
+  "test_used": false,
+  "validation_used": false
+}
